@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-14T03:06:54Z",
+  "generated_utc": "2026-12-14T03:22:51Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -21,7 +21,7 @@
         "port": 8765,
         "role": "moe",
         "alive": true,
-        "pid": 79828,
+        "pid": 137688,
         "health": "",
         "via": "127.0.0.1"
       },
@@ -188,6 +188,12 @@
   ],
   "proofs": [
     {
+      "ts": "2026-12-14T03:13:00Z",
+      "title": "living-ascii-art repurpose closeout",
+      "hash": "eb2fb100fc3c",
+      "status": "restored"
+    },
+    {
       "ts": "2026-12-13T18:46:20",
       "title": "llm hardened swap closeout (marker consumption, lane passes 1-5, :28954 restoration)",
       "hash": "f6a145174b6c",
@@ -299,12 +305,6 @@
       "ts": "2026-12-06T21:47:29",
       "title": "recover",
       "hash": "227feac9fb5b",
-      "status": ""
-    },
-    {
-      "ts": "2026-12-06T19:09:05",
-      "title": "fail",
-      "hash": "d9e16528124e",
       "status": ""
     }
   ],
