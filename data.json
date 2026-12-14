@@ -191,10 +191,10 @@
     "schema": 1,
     "status": "live",
     "counts": {
-      "vital_up": 6,
+      "vital_up": 7,
       "vital_total": 7,
-      "blocks_total": 0,
-      "blocks_last_24h": 0
+      "blocks_total": 5,
+      "blocks_last_24h": 5
     },
     "courier": "swarm_pages_courier"
   },
@@ -224,5 +224,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-14T02:51:04.579446+00:00"
+  "timestamp": "2026-12-14T03:19:55.849573+00:00"
 }
