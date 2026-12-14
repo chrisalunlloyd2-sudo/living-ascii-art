@@ -189,7 +189,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "stale",
+    "status": "live",
     "counts": {
       "vital_up": 6,
       "vital_total": 7,
@@ -202,7 +202,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "stale"
+    "swarm_status": "live"
   },
   "seo": {},
   "workflow_cards": [],
@@ -224,5 +224,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-14T14:17:40.285274+00:00"
+  "timestamp": "2026-12-14T15:45:52.569163+00:00"
 }
