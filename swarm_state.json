@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-14T02:35:45Z",
+  "generated_utc": "2026-12-14T03:06:54Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -12,7 +12,7 @@
         "port": 7766,
         "role": "core-solo",
         "alive": true,
-        "pid": 59756,
+        "pid": 119460,
         "health": "",
         "via": "127.0.0.1"
       },
@@ -38,10 +38,10 @@
         "name": "llm_primary",
         "port": 28954,
         "role": "llm",
-        "alive": false,
-        "pid": null,
+        "alive": true,
+        "pid": 131372,
         "health": "",
-        "via": ""
+        "via": "127.0.0.1"
       },
       {
         "name": "llm_backup",
@@ -58,7 +58,7 @@
         "role": "vitals",
         "alive": true,
         "pid": 12604,
-        "health": "no-resp",
+        "health": "404-alive",
         "via": "100.126.6.101"
       },
       {
@@ -66,7 +66,7 @@
         "port": 8800,
         "role": "gateway",
         "alive": true,
-        "pid": 18024,
+        "pid": 5900,
         "health": "",
         "via": "100.126.6.101"
       }
@@ -134,7 +134,58 @@
       "status": "unknown"
     }
   ],
-  "blocks": [],
+  "blocks": [
+    {
+      "title": "vital llm_primary back UP",
+      "kind": "transition",
+      "agent": "swarm_pages_courier",
+      "ts": "2026-12-14T03:06:54Z",
+      "hash": "519009d826bd",
+      "status": "auto",
+      "detail": "llm_primary :28954 via 127.0.0.1 -> up",
+      "ref": "supervisor.py run"
+    },
+    {
+      "title": "data.json stabilized: byte-stable body (no per-run churn)",
+      "kind": "build",
+      "ts": "2026-12-14T02:53:00Z",
+      "detail": "f713a41c: compare excludes timestamp; last_watchdog_pass dropped from metrics; data.json timestamp set only on real change -> Actions watchdog now idempotent (rebuild-commit only when bytes change)",
+      "ref": "scripts/fetch_data.py",
+      "agent": "hermes",
+      "status": "queued",
+      "hash": "a9f9759c88d0"
+    },
+    {
+      "title": "LLM primary :28954 relaunched (6/7 -> 7/7 vitals)",
+      "kind": "transition",
+      "ts": "2026-12-14T02:51:36Z",
+      "detail": "pid 21792 died (RAM pressure trough, 121 MB free); relaunch via supervisor ensure llm_server, explicit Py314 binder; /health 200 'ready' at 02:51:36Z; marker stayed DISARMED (safe path, no wedge-consumer kills)",
+      "ref": "supervisor.py ensure llm_server",
+      "agent": "hermes",
+      "status": "queued",
+      "hash": "d3349d09f022"
+    },
+    {
+      "title": "Swarm Watchdog & Pages Data workflow shipped",
+      "kind": "build",
+      "ts": "2026-12-14T02:40:00Z",
+      "agent": "hermes",
+      "status": "landed",
+      "detail": "cron */10, build job commit-guarded, watchdog RED if snapshot stale >75min",
+      "ref": ".github/workflows/update.yml",
+      "hash": "a9f116f82603"
+    },
+    {
+      "title": "swarm.html interactive view shipped (vitals grid, seats, blocks)",
+      "kind": "build",
+      "ts": "2026-12-14T02:30:00Z",
+      "agent": "hermes",
+      "status": "landed",
+      "detail": "Pages repurposed from idle ascii page to live swarm view; self-contained JS, palette dark-green",
+      "ref": "swarm.html",
+      "hash": "38794281b91a"
+    }
+  ],
   "proofs": [
     {
       "ts": "2026-12-13T18:46:20",
@@ -258,9 +309,9 @@
     }
   ],
   "counts": {
-    "vital_up": 6,
+    "vital_up": 7,
     "vital_total": 7,
-    "blocks_total": 0,
-    "blocks_last_24h": 0
+    "blocks_total": 5,
+    "blocks_last_24h": 5
   }
 }
