@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "generated_utc": "2026-12-14T02:35:45Z",
+  "courier": {
+    "name": "swarm_pages_courier",
+    "host": "viper-main"
+  },
+  "house": {
+    "services": [
+      {
+        "name": "hexflow",
+        "port": 7766,
+        "role": "core-solo",
+        "alive": true,
+        "pid": 59756,
+        "health": "",
+        "via": "127.0.0.1"
+      },
+      {
+        "name": "moe_server",
+        "port": 8765,
+        "role": "moe",
+        "alive": true,
+        "pid": 79828,
+        "health": "",
+        "via": "127.0.0.1"
+      },
+      {
+        "name": "wave_server",
+        "port": 8788,
+        "role": "wave",
+        "alive": true,
+        "pid": 71952,
+        "health": "",
+        "via": "127.0.0.1"
+      },
+      {
+        "name": "llm_primary",
+        "port": 28954,
+        "role": "llm",
+        "alive": false,
+        "pid": null,
+        "health": "",
+        "via": ""
+      },
+      {
+        "name": "llm_backup",
+        "port": 8767,
+        "role": "llm",
+        "alive": true,
+        "pid": 75936,
+        "health": "",
+        "via": "127.0.0.1"
+      },
+      {
+        "name": "vitals",
+        "port": 9444,
+        "role": "vitals",
+        "alive": true,
+        "pid": 12604,
+        "health": "no-resp",
+        "via": "100.126.6.101"
+      },
+      {
+        "name": "gateway",
+        "port": 8800,
+        "role": "gateway",
+        "alive": true,
+        "pid": 18024,
+        "health": "",
+        "via": "100.126.6.101"
+      }
+    ]
+  },
+  "seats": [
+    {
+      "name": "hermes",
+      "role": "orchestrator t1",
+      "status": "dormant"
+    },
+    {
+      "name": "overseer",
+      "role": "heartbeat-agent t1",
+      "status": "dormant"
+    },
+    {
+      "name": "trinity",
+      "role": "heartbeat-agent t1",
+      "status": "dormant"
+    },
+    {
+      "name": "kai",
+      "role": "watchdog t1",
+      "status": "dormant"
+    },
+    {
+      "name": "alice",
+      "role": "memory-sync t1",
+      "status": "dormant"
+    },
+    {
+      "name": "avatarAlive",
+      "role": "phase-tracker t1",
+      "status": "dormant"
+    },
+    {
+      "name": "local_brain_daemon",
+      "role": "bot t1",
+      "status": "unknown"
+    },
+    {
+      "name": "seed_autonomous_agents",
+      "role": "bot t1",
+      "status": "unknown"
+    },
+    {
+      "name": "viper_coder",
+      "role": "bot t1",
+      "status": "unknown"
+    },
+    {
+      "name": "chriss-a13",
+      "role": "device t2",
+      "status": "unknown"
+    },
+    {
+      "name": "desktop-46k80qd",
+      "role": "device t2",
+      "status": "unknown"
+    },
+    {
+      "name": "muse",
+      "role": "device t2",
+      "status": "unknown"
+    }
+  ],
+  "blocks": [],
+  "proofs": [
+    {
+      "ts": "2026-12-13T18:46:20",
+      "title": "llm hardened swap closeout (marker consumption, lane passes 1-5, :28954 restoration)",
+      "hash": "f6a145174b6c",
+      "status": "restored"
+    },
+    {
+      "ts": "2026-12-13T17:42:29",
+      "title": "viper_llm_server.py scaffold selftest harden 2026-12-13 (Qwen handoff)",
+      "hash": "442d240f6093",
+      "status": "restored"
+    },
+    {
+      "ts": "2026-12-13T17:39:41",
+      "title": "fail",
+      "hash": "39204023eda7",
+      "status": ""
+    },
+    {
+      "ts": "2026-12-13T16:09:00",
+      "title": "CORRECTS 16:06:57 row: compactor/graduation were NEVER down after the wedge window",
+      "hash": "89ad7d8fccde",
+      "status": "restored"
+    },
+    {
+      "ts": "2026-12-13T16:06:57",
+      "title": "compactor+graduation sitter relaunches died silently (pollution class-2, buffered stdout m",
+      "hash": "aedd2bdf434e",
+      "status": "restored"
+    },
+    {
+      "ts": "2026-12-13T15:37:30",
+      "title": "gateway down 14:41-15:30; sitter relaunch pollution; default-model POST 197.9s",
+      "hash": "1f32fa01245c",
+      "status": "restored"
+    },
+    {
+      "ts": "2026-12-13T14:07:04",
+      "title": "change_ledger selftest battery red 2026-12-13",
+      "hash": "dfe525faef8f",
+      "status": "restored"
+    },
+    {
+      "ts": "2026-12-13T14:00:05",
+      "title": "ollama 11434 restoration 2026-12-13",
+      "hash": "a650387e5d5d",
+      "status": "restored"
+    },
+    {
+      "ts": "2026-12-13T14:00:05",
+      "title": "gateway 8800 restoration 2026-12-13",
+      "hash": "e009daf34a53",
+      "status": "restored"
+    },
+    {
+      "ts": "2026-12-12T14:57:43",
+      "title": "fail",
+      "hash": "c212ef4880e2",
+      "status": ""
+    },
+    {
+      "ts": "2026-12-12T09:11:19",
+      "title": "fail",
+      "hash": "aa8410b1f6da",
+      "status": ""
+    },
+    {
+      "ts": "2026-12-12T04:22:03",
+      "title": "fail",
+      "hash": "c8d11a97a31b",
+      "status": ""
+    },
+    {
+      "ts": "2026-12-11T14:57:48",
+      "title": "recover",
+      "hash": "a91d6297aee7",
+      "status": ""
+    },
+    {
+      "ts": "2026-12-11T10:51:58",
+      "title": "fail",
+      "hash": "4c3c571b4418",
+      "status": ""
+    },
+    {
+      "ts": "2026-12-11T06:41:28",
+      "title": "recover",
+      "hash": "75572b42c6a1",
+      "status": ""
+    },
+    {
+      "ts": "2026-12-11T01:57:16",
+      "title": "fail",
+      "hash": "fb2c36065098",
+      "status": ""
+    },
+    {
+      "ts": "2026-12-09T20:34:29",
+      "title": "recover",
+      "hash": "7b8686f35ac6",
+      "status": ""
+    },
+    {
+      "ts": "2026-12-09T18:30:48",
+      "title": "fail",
+      "hash": "24218f08d07d",
+      "status": ""
+    },
+    {
+      "ts": "2026-12-06T21:47:29",
+      "title": "recover",
+      "hash": "227feac9fb5b",
+      "status": ""
+    },
+    {
+      "ts": "2026-12-06T19:09:05",
+      "title": "fail",
+      "hash": "d9e16528124e",
+      "status": ""
+    }
+  ],
+  "counts": {
+    "vital_up": 6,
+    "vital_total": 7,
+    "blocks_total": 0,
+    "blocks_last_24h": 0
+  }
+}
