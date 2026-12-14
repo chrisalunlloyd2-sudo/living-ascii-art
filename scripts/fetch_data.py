@@ -77,9 +77,10 @@ def load_swarm_state():
         "view": "swarm.html",
         "data": "swarm_state.json",
         "schema": snap.get("schema"),
+        # NOTE 12-13: no volatile fields (age_min/generated_utc) here — data.json
+        # is byte-compared upstream to prevent commit spam; live age lives in
+        # swarm_state.json which the page fetches directly.
         "status": "live" if 0 <= age_min <= 45 else "stale",
-        "age_min": age_min,
-        "generated_utc": snap.get("generated_utc"),
         "counts": snap.get("counts", {}),
         "courier": snap.get("courier", {}).get("name"),
     }
@@ -139,9 +140,11 @@ def load_cached_data():
         "contact": contact,
         "forums": forums,
         "reviews": load_reviews(),
-        "swarm": load_swarm_state(),
-        "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat()
+        "swarm": load_swarm_state()
     }
+    # NOTE 12-13: no build-time timestamp here — data.json must be byte-stable
+    # across runs or the Actions commit guard can never prevent commit spam.
+    # "timestamp" is set below only when the body actually changed.
 
 
 if __name__ == "__main__":
@@ -185,20 +188,24 @@ if __name__ == "__main__":
     # keep metrics in sync
     if "metrics" in report:
         report["metrics"]["cards_count"] = len(report.get("workflow_cards", []))
-        report["metrics"]["last_watchdog_pass"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        report["metrics"].pop("last_watchdog_pass", None)  # 12-13: per-run churn field, removed
         report["metrics"]["swarm_status"] = report["swarm"]["status"]
 
-    payload = json.dumps(report, indent=2) + "\n"
+    body = json.dumps(report, indent=2) + "\n"
     if os.path.exists(output_path):
         try:
             with open(output_path, "r", encoding="utf-8") as f:
-                if f.read() == payload:
-                    logger.info("data.json unchanged - no commit")
-                    raise SystemExit(0)
+                old = json.load(f)
+            old.pop("timestamp", None)  # 12-13: compare body only, timestamp = last-change time
+            if json.dumps(old, indent=2) + "\n" == body:
+                logger.info("data.json unchanged - no write, no commit")
+                raise SystemExit(0)
         except SystemExit:
             raise
         except Exception:
             pass
+    report["timestamp"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    payload = json.dumps(report, indent=2) + "\n"
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(payload)
-    logger.info("data.json written: swarm=%s age_min=%s", report["swarm"]["status"], report["swarm"].get("age_min"))
+    logger.info("data.json written: swarm=%s", report["swarm"]["status"])
