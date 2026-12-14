@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<title>SWARM LIVE — Interactive Swarm View</title>
+<meta name="description" content="Auto-updating interactive view of the Viper swarm: vital services, quorum seats, training blocks built by the swarm's own regime, landed proofs and votes.">
+<style>
+:root{
+  --bg:#0a0e12; --fg:#c8ffe0; --dim:#5c8f74; --line:#133324;
+  --ok:#3dff9f; --down:#ff5470; --warn:#ffd166; --link:#7ae0ff;
+  --card:#0d151c; --accent:#b18cff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font-family:"Cascadia Mono","Consolas",ui-monospace,monospace;font-size:14px;line-height:1.45;padding:18px;max-width:1280px;margin:0 auto}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+h1{font-size:20px;letter-spacing:2px;color:var(--ok)}
+h2{font-size:13px;letter-spacing:3px;color:var(--dim);border-bottom:1px solid var(--line);padding-bottom:4px;margin:26px 0 12px}
+.sub{color:var(--dim);font-size:12px;margin-top:4px}
+#banner{position:fixed;top:0;left:0;right:0;background:var(--down);color:#14040a;font-weight:bold;text-align:center;padding:6px;display:none;z-index:9}
+#banner.show{display:block}
+#banner.warn{background:var(--warn)}
+#preglyph{white-space:pre;color:var(--dim);font-size:11px;line-height:1.1;overflow:hidden;max-height:6.6em}
+.grid{display:flex;flex-wrap:wrap;gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:10px 12px;min-width:180px;flex:1}
+.card .k{color:var(--dim);font-size:11px;letter-spacing:1px}
+.card .v{font-size:14px;margin-top:4px}
+.up .v{color:var(--ok)} .dn .v{color:var(--down)}
+.seat{min-width:150px}
+.seat .role{color:var(--accent);font-size:11px}
+.block{min-width:230px;cursor:pointer;transition:border-color .15s}
+.block:hover{border-color:var(--ok)}
+.block .t{font-size:13px;color:var(--fg)}
+.block .m{font-size:11px;color:var(--dim);margin-top:4px}
+.block.landed{border-left:3px solid var(--warn)}
+.block.proven{border-left:3px solid var(--ok)}
+.block.queued{border-left:3px solid var(--dim)}
+.block .detail{display:none;margin-top:6px;color:var(--dim);font-size:11px;white-space:pre-wrap}
+.block.open .detail{display:block}
+.feed{font-size:12px}
+.feed .row{padding:4px 0;border-bottom:1px dotted var(--line);display:flex;gap:10px}
+.feed .ts{color:var(--dim);white-space:nowrap}
+.feed .hash{color:var(--accent)}
+#stats{color:var(--dim);font-size:11px;margin-top:2px}
+footer{margin-top:30px;color:var(--dim);font-size:11px;border-top:1px solid var(--line);padding-top:10px}
+.legend span{display:inline-block;margin-right:12px;font-size:11px}
+.sw{display:inline-block;width:9px;height:9px;margin-right:3px;vertical-align:middle}
+</style>
+</head>
+<body>
+<div id="banner"></div>
+<h1>&gt; SWARM LIVE VIEW</h1>
+<div class="sub">interactive auto-updating swarm map — the swarm's training regime builds new blocks for this page; source of truth <a href="https://github.com/chrisalunlloyd2-sudo/living-ascii-art">living-ascii-art</a> · <a href="index.html">foundry launchpad</a></div>
+<pre id="preglyph">loading glyphs…</pre>
+<div id="stats"></div>
+
+<h2>vital services (house)</h2>
+<div class="grid" id="services"></div>
+
+<h2>quorum seats</h2>
+<div class="grid" id="seats"></div>
+
+<h2>training blocks <span class="sub" id="blocknote"></span></h2>
+<div class="grid" id="blocks"></div>
+<div class="legend" style="margin-top:10px">
+  <span><i class="sw" style="background:var(--ok)"></i>proven</span>
+  <span><i class="sw" style="background:var(--warn)"></i>landed</span>
+  <span><i class="sw" style="background:var(--dim)"></i>queued/built</span>
+</div>
+
+<h2>landed proofs &amp; events</h2>
+<div class="feed" id="feed"></div>
+
+<footer>
+  data plane: <span id="provenance"></span> · refreshed <span id="asof"></span><br>
+  courier contract: agents drop JSON blocks to C:/Viper/state/pages_blocks/ — the swarm's training regime (probes, proofs, hardens, landings) auto-builds blocks every pass
+</footer>
+
+<script>
+const STALE_S = 2700;           // 45 min -> banner; watchdog action fails slower (75)
+let data = null;
+
+function el(id){return document.getElementById(id)}
+function esc(s){return (s==null?'':String(s)).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function fmtTs(iso){try{return new Date(iso).toLocaleString()}catch(e){return iso}}
+
+function render(d){
+  // staleness banner
+  const age = (Date.now() - new Date(d.generated_utc).getTime())/1000;
+  const b = el('banner');
+  if (age > STALE_S){ b.textContent = '! SWARM DATA STALE — age ' + Math.round(age/60) + ' min (courier may be down)'; b.className='show warn'; }
+  else if (age > 600){ b.textContent = 'last update ' + Math.round(age/60) + ' min ago'; b.className='show'; }
+  else b.className='';
+  el('stats').textContent = 'house up ' + d.counts.vital_up + '/' + d.counts.vital_total + ' · blocks ' + d.counts.blocks_total + ' (+' + d.counts.blocks_last_24h + ' last 24h) · age ' + Math.max(0,Math.round(age/60)) + ' min';
+
+  // services
+  el('services').innerHTML = (d.house.services||[]).map(s=>(
+    '<div class="card '+(s.alive?'up':'dn')+'"><div class="k">'+esc(s.port)+' · '+esc(s.role||'')+'</div><div class="v">'+esc(s.name)+(s.alive?' ✓':' ✗')+'</div><div class="m">'+esc(s.pid?('pid '+s.pid):'down')+(s.health?' · '+esc(s.health):'')+'</div></div>'
+  )).join('');
+
+  // seats
+  el('seats').innerHTML = (d.seats||[]).length ? (d.seats||[]).map(s=>(
+    '<div class=" card seat"><div class="k">'+esc(s.status||'seat')+'</div><div class="v">'+esc(s.name)+'</div><div class="role">'+esc(s.role||'')+'</div></div>'
+  )).join('') : '<div class="card dim"><div class="m">no seat data — courier will seed next pass</div></div>';
+
+  // blocks (newest first)
+  const blocks = (d.blocks||[]).slice().sort((a,b)=>String(b.ts||'').localeCompare(String(a.ts||'')));
+  el('blocknote').textContent = '— built by the training regime, not humans';
+  el('blocks').innerHTML = blocks.map(k=>(
+    '<div class="block '+(k.status||'queued')+'"><div class="t">'+esc(k.title)+'</div><div class="m">'+esc(k.kind)+' · '+esc(k.agent||'swarm')+' · '+fmtTs(k.ts)+(k.hash?' · '+esc(k.hash) : '')+'</div><div class="detail">'+esc(k.detail||'')+(k.ref?'\nref: '+k.ref:'')+'</div></div>'
+  )).join('') || '<div class="card"><div class="m">no blocks yet — training regime will land the first ones here</div></div>';
+  document.querySelectorAll('.block').forEach(n=>n.addEventListener('click',()=>n.classList.toggle('open')));
+
+  // proofs feed
+  el('feed').innerHTML = (d.proofs||[]).map(p=>(
+    '<div class="row"><span class="ts">'+fmtTs(p.ts)+'</span><span>'+esc(p.title)+'</span>'+(p.hash?'<span class="hash">'+esc(p.hash)+'</span>':'')+'<span class="ts">'+esc(p.status||'')+'</span></div>'
+  )).join('') || '<div class="m">—</div>';
+
+  // ascii glyph field seeded from real data (deterministic, evolves with swarm)
+  el('preglyph').textContent = glyph(d);
+  el('provenance').textContent = 'swarm_state.json schema ' + (d.schema||0) + ' via ' + esc(d.courier && d.courier.name || 'courier');
+  el('asof').textContent = fmtTs(d.generated_utc);
+}
+
+function glyph(d){
+  const chars = '·+=*#';
+  const n = Math.max(6, (d.counts.blocks_total||0) % 90);
+  const up = d.counts.vital_up||0, tot = d.counts.vital_total||8;
+  let out = '';
+  for (let r=0;r<6;r++){
+    let line='', seed=(r+1)*(up+2)+n;
+    for (let c=0;c<118;c++){
+      seed = (seed*73 + 11) % 997;
+      line += chars[seed % chars.length];
+    }
+    out += line + '\n';
+  }
+  // a 'living' frame marker: block count drives glyph density in header line
+  const head = 'swarm ' + String(n).padStart(3,'0') + ' blocks · ' + up + '/' + tot + ' vitals · ' + new Date(d.generated_utc).toISOString().slice(11,19) + 'Z';
+  return head + '\n' + out;
+}
+
+async function load(){
+  try{
+    const r = await fetch('swarm_state.json?t=' + Date.now(), {cache:'no-store'});
+    if (!r.ok) throw new Error(r.status);
+    data = await r.json();
+    render(data);
+  }catch(e){
+    const b = el('banner');
+    b.textContent = '! swarm_state.json unavailable (' + e.message + ') — courier push pending';
+    b.className = 'show';
+  }
+}
+load();
+setInterval(load, 90000);
+</script>
+</body>
+</html>

@@ -1,29 +1,54 @@
-name: Update Living ASCII Art
+name: Swarm Watchdog & Pages Data
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '*/10 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 1
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Run fetch script
+      - name: Rebuild data.json from swarm truth
         run: python3 scripts/fetch_data.py
       - name: Commit changes
         run: |
           git config user.name "Aegis Bot"
           git config user.email "aegis@local"
           git add data.json
-          git commit -m "Update data $(date -u)" || echo "No changes"
+          git diff --cached --quiet || git commit -m "swarm watchdog: rebuild data.json $(date -u +%FT%TZ)"
           git push
+
+  watchdog:
+    runs-on: ubuntu-latest
+    # Offsite monitor: RED run = the swarm courier stalled > 75 min.
+    # The build job above still deploys; pages always stay fresh.
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Check swarm_state.json freshness
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, datetime
+          if not os.path.exists("swarm_state.json"):
+              print("WATCHDOG PASS: swarm_state.json not on main yet (courier grace period)")
+              sys.exit(0)
+          snap = json.load(open("swarm_state.json", encoding="utf-8"))
+          gen = datetime.datetime.fromisoformat(str(snap["generated_utc"]).replace("Z", "+00:00"))
+          age_min = (datetime.datetime.now(datetime.timezone.utc) - gen).total_seconds() / 60
+          print("courier snapshot age: %.0f min" % age_min)
+          if age_min > 75:
+              print("WATCHDOG FAIL: swarm courier stalled (%.0f min > 75 min threshold)" % age_min)
+              sys.exit(1)
+          print("WATCHDOG PASS: courier fresh")
+          PY
