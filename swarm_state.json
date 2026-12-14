@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-14T04:26:50Z",
+  "generated_utc": "2026-12-14T04:38:37Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -12,7 +12,7 @@
         "port": 7766,
         "role": "core-solo",
         "alive": true,
-        "pid": 119460,
+        "pid": 41472,
         "health": "",
         "via": "127.0.0.1"
       },
@@ -66,12 +66,18 @@
         "port": 8800,
         "role": "gateway",
         "alive": true,
-        "pid": 5900,
+        "pid": 103404,
         "health": "",
         "via": "100.126.6.101"
       }
     ]
   },
+  "vitals_history": [
+    {
+      "ts": "2026-12-14T04:38:37Z",
+      "up": 7
+    }
+  ],
   "seats": [
     {
       "name": "hermes",
