@@ -189,12 +189,12 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "stale",
+    "status": "live",
     "counts": {
-      "vital_up": 7,
+      "vital_up": 6,
       "vital_total": 7,
-      "blocks_total": 5,
-      "blocks_last_24h": 5
+      "blocks_total": 6,
+      "blocks_last_24h": 6
     },
     "courier": "swarm_pages_courier"
   },
@@ -202,7 +202,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "stale"
+    "swarm_status": "live"
   },
   "seo": {},
   "workflow_cards": [],
@@ -224,5 +224,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-14T06:36:34.499979+00:00"
+  "timestamp": "2026-12-14T09:16:31.365775+00:00"
 }
