@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-14T04:10:51Z",
+  "generated_utc": "2026-12-14T04:26:50Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -188,6 +188,12 @@
   ],
   "proofs": [
     {
+      "ts": "2026-12-13T21:07:MST",
+      "title": "audit row",
+      "hash": "f8c72300c3a3",
+      "status": "restored"
+    },
+    {
       "ts": "2026-12-14T03:13:00Z",
       "title": "living-ascii-art repurpose closeout",
       "hash": "eb2fb100fc3c",
@@ -299,12 +305,6 @@
       "ts": "2026-12-09T18:30:48",
       "title": "fail",
       "hash": "24218f08d07d",
-      "status": ""
-    },
-    {
-      "ts": "2026-12-06T21:47:29",
-      "title": "recover",
-      "hash": "227feac9fb5b",
       "status": ""
     }
   ],
