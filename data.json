@@ -188,18 +188,27 @@
   "swarm": {
     "view": "swarm.html",
     "data": "swarm_state.json",
-    "status": "missing",
-    "note": "courier has not pushed a snapshot yet"
+    "schema": 1,
+    "status": "live",
+    "age_min": 7,
+    "generated_utc": "2026-12-14T02:35:45Z",
+    "counts": {
+      "vital_up": 6,
+      "vital_total": 7,
+      "blocks_total": 0,
+      "blocks_last_24h": 0
+    },
+    "courier": "swarm_pages_courier"
   },
-  "timestamp": "2026-12-14T02:23:09.263910+00:00",
+  "timestamp": "2026-12-14T02:43:06.413799+00:00",
   "title": "Aegis Foundry Launchpad",
   "tagline": "The first page you open before writing any code.",
   "metrics": {
     "page_views": 0,
     "last_flex_change": "2026-12-14",
     "cards_count": 1,
-    "last_watchdog_pass": "2026-12-14T02:23:09Z",
-    "swarm_status": "missing"
+    "last_watchdog_pass": "2026-12-14T02:43:06Z",
+    "swarm_status": "live"
   },
   "seo": {
     "description": "Terminal-first guides to install Claude Code CLI, Aider, Ollama, GGUF quantization, and every tool you actually need. Daily ASCII flex + foundry forums.",
