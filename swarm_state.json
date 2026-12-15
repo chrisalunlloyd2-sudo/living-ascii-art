@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-15T03:22:48Z",
+  "generated_utc": "2026-12-15T03:38:47Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -56,10 +56,10 @@
         "name": "vitals",
         "port": 9444,
         "role": "vitals",
-        "alive": false,
+        "alive": true,
         "pid": 12604,
-        "health": "",
-        "via": ""
+        "health": "no-resp",
+        "via": "100.126.6.101"
       },
       {
         "name": "gateway",
@@ -88,6 +88,10 @@
     {
       "ts": "2026-12-15T03:22:48Z",
       "up": 6
+    },
+    {
+      "ts": "2026-12-15T03:38:47Z",
+      "up": 7
     }
   ],
   "seats": [
@@ -153,6 +157,16 @@
     }
   ],
   "blocks": [
+    {
+      "title": "vital vitals back UP",
+      "kind": "transition",
+      "agent": "swarm_pages_courier",
+      "ts": "2026-12-15T03:38:46Z",
+      "hash": "4a92a688ac51",
+      "status": "auto",
+      "detail": "vitals :9444 via 100.126.6.101 -> up",
+      "ref": "supervisor.py run"
+    },
     {
       "title": "vital vitals DOWN",
       "kind": "transition",
@@ -357,9 +371,9 @@
     }
   ],
   "counts": {
-    "vital_up": 6,
+    "vital_up": 7,
     "vital_total": 7,
-    "blocks_total": 8,
-    "blocks_last_24h": 2
+    "blocks_total": 9,
+    "blocks_last_24h": 3
   }
 }
