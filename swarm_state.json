@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-15T03:54:44Z",
+  "generated_utc": "2026-12-15T04:26:52Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -11,10 +11,10 @@
         "name": "hexflow",
         "port": 7766,
         "role": "core-solo",
-        "alive": true,
-        "pid": 41472,
+        "alive": false,
+        "pid": null,
         "health": "",
-        "via": "127.0.0.1"
+        "via": ""
       },
       {
         "name": "moe_server",
@@ -92,6 +92,10 @@
     {
       "ts": "2026-12-15T03:38:47Z",
       "up": 7
+    },
+    {
+      "ts": "2026-12-15T04:26:52Z",
+      "up": 6
     }
   ],
   "seats": [
@@ -157,6 +161,16 @@
     }
   ],
   "blocks": [
+    {
+      "title": "vital hexflow DOWN",
+      "kind": "transition",
+      "agent": "swarm_pages_courier",
+      "ts": "2026-12-15T04:26:52Z",
+      "hash": "2c88d569fba4",
+      "status": "auto",
+      "detail": "hexflow :7766 via  -> down",
+      "ref": "supervisor.py run"
+    },
     {
       "title": "vital vitals back UP",
       "kind": "transition",
@@ -371,9 +385,9 @@
     }
   ],
   "counts": {
-    "vital_up": 7,
+    "vital_up": 6,
     "vital_total": 7,
-    "blocks_total": 9,
-    "blocks_last_24h": 3
+    "blocks_total": 10,
+    "blocks_last_24h": 4
   }
 }
