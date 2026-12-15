@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-15T02:02:44Z",
+  "generated_utc": "2026-12-15T03:22:48Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -56,10 +56,10 @@
         "name": "vitals",
         "port": 9444,
         "role": "vitals",
-        "alive": true,
+        "alive": false,
         "pid": 12604,
-        "health": "404-alive",
-        "via": "100.126.6.101"
+        "health": "",
+        "via": ""
       },
       {
         "name": "gateway",
@@ -84,6 +84,10 @@
     {
       "ts": "2026-12-15T01:45:17Z",
       "up": 7
+    },
+    {
+      "ts": "2026-12-15T03:22:48Z",
+      "up": 6
     }
   ],
   "seats": [
@@ -149,6 +153,16 @@
     }
   ],
   "blocks": [
+    {
+      "title": "vital vitals DOWN",
+      "kind": "transition",
+      "agent": "swarm_pages_courier",
+      "ts": "2026-12-15T03:22:48Z",
+      "hash": "4ef67b6d9181",
+      "status": "auto",
+      "detail": "vitals :9444 via  -> down",
+      "ref": "supervisor.py run"
+    },
     {
       "title": "vital llm_backup back UP",
       "kind": "transition",
@@ -343,9 +357,9 @@
     }
   ],
   "counts": {
-    "vital_up": 7,
+    "vital_up": 6,
     "vital_total": 7,
-    "blocks_total": 7,
-    "blocks_last_24h": 1
+    "blocks_total": 8,
+    "blocks_last_24h": 2
   }
 }

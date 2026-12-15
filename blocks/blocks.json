@@ -1,5 +1,15 @@
 [
   {
+    "title": "vital vitals DOWN",
+    "kind": "transition",
+    "agent": "swarm_pages_courier",
+    "ts": "2026-12-15T03:22:48Z",
+    "hash": "4ef67b6d9181",
+    "status": "auto",
+    "detail": "vitals :9444 via  -> down",
+    "ref": "supervisor.py run"
+  },
+  {
     "title": "vital llm_backup back UP",
     "kind": "transition",
     "agent": "swarm_pages_courier",
