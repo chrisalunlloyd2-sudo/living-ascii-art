@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-15T23:06:45Z",
+  "generated_utc": "2026-12-16T00:09:49Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -402,6 +402,6 @@
     "vital_up": 7,
     "vital_total": 7,
     "blocks_total": 11,
-    "blocks_last_24h": 5
+    "blocks_last_24h": 0
   }
 }
