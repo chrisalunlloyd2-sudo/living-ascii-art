@@ -209,10 +209,10 @@
   "walkthroughs": [],
   "daily_flex": {
     "type": "stats",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "title": "Kernel // Live Stats Board",
     "description": "Programmatic flex: live BDI-FSM fleet stats rendered as ASCII, pulled from the real agent state. No static sine wave - this board reads what the fleet actually did.",
-    "seed": 20261218,
+    "seed": 20261219,
     "vote_options": [
       "ascii_sine",
       "fractal_tree",
@@ -224,5 +224,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-18T10:45:10.643190+00:00"
+  "timestamp": "2026-12-19T00:20:53.225722+00:00"
 }
