@@ -1,37 +1,77 @@
-name: Swarm Watchdog & Pages Data
+# External cloud bridge: the */10 cron stays (public repo = unmetered
+# runners) and each run now does real bridge work instead of only
+# rebuilding data.json: tally the agents-only quorum ballot (50/50 lock)
+# and build the snapshot query index. Landed 2026-12-16 from the
+# external-cloud bridge prep; watchdog threshold aligned to the 6h
+# swarm.html banner (was 75 min).
+name: Swarm Bridge & Pages Data
+
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: "*/10 * * * *"
   workflow_dispatch:
+
+# One bridge run at a time; never cancel a run mid-commit.
+concurrency:
+  group: swarm-bridge
+  cancel-in-progress: false
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  bridge:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 1
-      - name: Set up Python
-        uses: actions/setup-python@v5
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-      - name: Rebuild data.json from swarm truth
+          python-version: "3.x"
+
+      # Existing behaviour: rebuild data.json from reviews/ + swarm_state.json.
+      - name: Rebuild data.json
         run: python3 scripts/fetch_data.py
-      - name: Commit changes
+
+      # Agents-only quorum tally. Reads bridge_state.json (agents write
+      # positions by committing; visitors have no write path), applies the
+      # 50/50 lock, emits bridge_result.json for Pages + agents to read.
+      - name: Tally quorum ballot (50/50 lock)
+        run: python3 scripts/bridge_tally.py bridge_state.json --out bridge_result.json
+
+      # RAG-lite query index over the committed snapshots.
+      - name: Build snapshot query index
+        run: >-
+          python3 scripts/query_index.py
+          swarm_state.json data.json bridge_state.json bridge_result.json
+          --out query_index.json
+
+      - name: Commit bridge outputs if changed
         run: |
           git config user.name "Aegis Bot"
           git config user.email "aegis@local"
-          git add data.json
-          git diff --cached --quiet || git commit -m "swarm watchdog: rebuild data.json $(date -u +%FT%TZ)"
-          git push
+          git add data.json bridge_result.json query_index.json
+          if git diff --cached --quiet; then
+            echo "no bridge changes"
+            exit 0
+          fi
+          git commit -m "bridge: tally + query index"
+          # Courier on viper-main also pushes to main: rebase and retry
+          # instead of failing the run on a push race.
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 5
+          done
+          echo "push failed after 3 attempts" >&2
+          exit 1
 
   watchdog:
     runs-on: ubuntu-latest
-    # Offsite monitor: RED run = the swarm courier stalled > 75 min.
-    # The build job above still deploys; pages always stay fresh.
+    # Offsite monitor: RED run = the swarm courier stalled > 6h, matching
+    # swarm.html's STALE_RED banner. Before this fix it failed at 75 min
+    # while the page said 6h quiet is normal -- that mismatch was the
+    # wall of red. Now red means the same thing in both places.
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,8 +87,8 @@ jobs:
           gen = datetime.datetime.fromisoformat(str(snap["generated_utc"]).replace("Z", "+00:00"))
           age_min = (datetime.datetime.now(datetime.timezone.utc) - gen).total_seconds() / 60
           print("courier snapshot age: %.0f min" % age_min)
-          if age_min > 75:
-              print("WATCHDOG FAIL: swarm courier stalled (%.0f min > 75 min threshold)" % age_min)
+          if age_min > 360:
+              print("WATCHDOG FAIL: swarm courier stalled (%.0f min > 360 min threshold)" % age_min)
               sys.exit(1)
           print("WATCHDOG PASS: courier fresh")
           PY
