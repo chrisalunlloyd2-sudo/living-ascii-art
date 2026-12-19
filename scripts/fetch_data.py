@@ -11,11 +11,116 @@ import json
 import os
 import logging
 import datetime
+import urllib.request
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s %(message)s")
 logger = logging.getLogger("fetch_data")
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+UA = {"User-Agent": "living-ascii-art fetch_data (honest feeds, no fabrication)"}
+
+
+def _get_json(url, timeout=10):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def fetch_headlines(limit=8):
+    """Real tech headlines from the Hacker News API (free, no key).
+
+    Returns [{title, link}] for top stories that have a URL. Any failure
+    returns [] — honest empty, never fabricated (the 12-13 rule).
+    """
+    try:
+        ids = _get_json("https://hacker-news.firebaseio.com/v0/topstories.json")
+        out = []
+        for sid in ids[:30]:
+            if len(out) >= limit:
+                break
+            try:
+                item = _get_json("https://hacker-news.firebaseio.com/v0/item/%d.json" % sid)
+            except Exception:
+                continue
+            if not item or item.get("dead") or item.get("deleted"):
+                continue
+            title = (item.get("title") or "").strip()
+            url = item.get("url") or ("https://news.ycombinator.com/item?id=%d" % sid)
+            if title:
+                out.append({"title": title, "link": url})
+        return out
+    except Exception as e:
+        logger.warning("headlines fetch failed: %s", e)
+        return []
+
+
+WMO_LABELS = {
+    0: "Clear sky", 1: "Mainly clear", 2: "Partly cloudy", 3: "Overcast",
+    45: "Fog", 48: "Rime fog", 51: "Light drizzle", 53: "Drizzle", 55: "Dense drizzle",
+    56: "Freezing drizzle", 57: "Freezing drizzle", 61: "Light rain", 63: "Rain",
+    65: "Heavy rain", 66: "Freezing rain", 67: "Freezing rain", 71: "Light snow",
+    73: "Snow", 75: "Heavy snow", 77: "Snow grains", 80: "Light showers",
+    81: "Showers", 82: "Violent showers", 85: "Snow showers", 86: "Snow showers",
+    95: "Thunderstorm", 96: "Thunderstorm + hail", 99: "Thunderstorm + hail",
+}
+
+
+def fetch_weather():
+    """Edmonton weather. Primary: wttr.in (no key). Fallback: Open-Meteo
+    (no key; was 429ing the sandbox egress 2026-12-19). None on failure."""
+    try:
+        w = _get_json("https://wttr.in/Edmonton?format=j1")
+        cur = w["current_condition"][0]
+        days = []
+        for day in w.get("weather", [])[:4]:
+            label = "—"
+            hourly = day.get("hourly", [])
+            if hourly:
+                label = hourly[len(hourly) // 2]["weatherDesc"][0]["value"]
+            days.append({
+                "date": day["date"],
+                "label": label,
+                "high": float(day["maxtempC"]),
+                "low": float(day["mintempC"]),
+            })
+        return {
+            "place": "Edmonton, AB",
+            "now_c": float(cur["temp_C"]),
+            "label": cur["weatherDesc"][0]["value"],
+            "wind_kmh": float(cur["windspeedKmph"]),
+            "days": days,
+            "source": "wttr.in",
+        }
+    except Exception as e:
+        logger.warning("wttr.in weather failed: %s", e)
+    try:
+        w = _get_json(
+            "https://api.open-meteo.com/v1/forecast?latitude=53.5461&longitude=-113.4938"
+            "&current=temperature_2m,weather_code,wind_speed_10m"
+            "&daily=temperature_2m_max,temperature_2m_min,weather_code"
+            "&timezone=America%2FEdmonton&forecast_days=4")
+        cur = w.get("current", {})
+        daily = w.get("daily", {})
+        days = []
+        for i, d in enumerate(daily.get("time", [])[:4]):
+            days.append({
+                "date": d,
+                "label": WMO_LABELS.get(daily["weather_code"][i], "—"),
+                "high": daily["temperature_2m_max"][i],
+                "low": daily["temperature_2m_min"][i],
+            })
+        return {
+            "place": "Edmonton, AB",
+            "now_c": cur.get("temperature_2m"),
+            "label": WMO_LABELS.get(cur.get("weather_code"), "—"),
+            "wind_kmh": cur.get("wind_speed_10m"),
+            "days": days,
+            "source": "Open-Meteo",
+        }
+    except Exception as e:
+        logger.warning("weather fetch failed: %s", e)
+        return None
 
 
 def load_reviews():
@@ -130,8 +235,11 @@ def load_cached_data():
     return {
         # fabricated feeds removed 12-13: headlines/repos/next_steps/
         # incomplete_tasks/email_updates were hard-coded fiction.
-        # Keys kept (empty, honest) so the foundry UI renders without KeyError.
-        "headlines": [],
+        # 12-19: headlines + weather are REAL feeds again (Hacker News API,
+        # Open-Meteo Edmonton) — fetched live at build time, honest empty
+        # on failure. repos/next_steps stay empty (no real source wired).
+        "headlines": fetch_headlines(),
+        "weather": fetch_weather(),
         "repos": [],
         "next_steps": [],
         "incomplete_tasks": [],

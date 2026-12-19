@@ -1,5 +1,65 @@
 {
-  "headlines": [],
+  "headlines": [
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "link": "https://news.ycombinator.com/item?id=50968353"
+    },
+    {
+      "title": "Brilliant computer chip Din\u00e9 weaving",
+      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
+    },
+    {
+      "title": "What code looks like when you're blind",
+      "link": "https://quin.fyi/posts/what-code-looks-like.html"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "link": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497"
+    },
+    {
+      "title": "City Wikis could make the internet kinda fun again",
+      "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+    },
+    {
+      "title": "The law of leaky abstractions (2002)",
+      "link": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
+    }
+  ],
+  "weather": {
+    "place": "Edmonton, AB",
+    "now_c": -4.0,
+    "label": "Sunny",
+    "wind_kmh": 13.0,
+    "days": [
+      {
+        "date": "2026-12-19",
+        "label": "Sunny",
+        "high": -2.0,
+        "low": -6.0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "Sunny",
+        "high": -5.0,
+        "low": -10.0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "Light snow",
+        "high": -9.0,
+        "low": -11.0
+      }
+    ],
+    "source": "wttr.in"
+  },
   "repos": [],
   "next_steps": [],
   "incomplete_tasks": [],
@@ -224,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-19T00:20:53.225722+00:00"
+  "timestamp": "2026-12-19T21:22:25.712174+00:00"
 }

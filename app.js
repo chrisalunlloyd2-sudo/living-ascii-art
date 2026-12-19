@@ -55,6 +55,7 @@ function normalizeData(data) {
     if (!data.metrics) data.metrics = { page_views: 0 };
     if (!data.seo) data.seo = {};
     if (!Array.isArray(data.reviews)) data.reviews = [];
+    if (!('weather' in data)) data.weather = null;
 
     return data;
 }
@@ -745,6 +746,42 @@ function createContact(data) {
 }
 
 // ===== MAIN UPDATE =====
+
+function createWeather(data) {
+    const w = data.weather;
+    if (!w) return '<p>Weather unavailable right now — the feed is honest about it.</p>';
+    const days = (w.days || []).map(d => {
+        const dt = new Date(d.date + 'T12:00:00');
+        const name = dt.toLocaleDateString('en-CA', { weekday: 'short' });
+        return `<tr><td>${name}</td><td>${escapeHtml(d.label)}</td><td>${Math.round(d.high)}° / ${Math.round(d.low)}°</td></tr>`;
+    }).join('');
+    return `
+        <p style="font-size:20px;"><strong>${Math.round(w.now_c)}°C</strong> — ${escapeHtml(w.label)}</p>
+        <p>${escapeHtml(w.place)} · wind ${Math.round(w.wind_kmh)} km/h · source: ${escapeHtml(w.source || '')}</p>
+        <table class="weather-days" style="margin:0 auto;text-align:left;">${days}</table>`;
+}
+
+async function loadArtVault() {
+    try {
+        const r = await fetch('art.json?v=' + Date.now());
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const art = await r.json();
+        return Array.isArray(art.pieces) ? art.pieces : [];
+    } catch (e) {
+        return [];
+    }
+}
+
+function createArtVault(pieces) {
+    if (!pieces.length) return '<p>The vault is empty — the generators have not hung anything yet.</p>';
+    return pieces.map(p => `
+        <div class="art-piece">
+            <h3>${escapeHtml(p.title || 'Untitled')}</h3>
+            <pre class="ascii-art">${escapeHtml(p.art || '')}</pre>
+            <p style="color:#666;font-size:11px;">by ${escapeHtml(p.artist || 'unknown')} · ${escapeHtml(p.date || '')}</p>
+        </div>`).join('');
+}
+
 async function updatePage() {
     console.log('[ASCII] updatePage starting...');
     try {
@@ -772,6 +809,16 @@ async function updatePage() {
         const feedContainer = document.getElementById('live-feed');
         if (feedContainer) {
             feedContainer.innerHTML = createLiveFeed(data);
+        }
+
+        const weatherContainer = document.getElementById('weather-content');
+        if (weatherContainer) {
+            weatherContainer.innerHTML = createWeather(data);
+        }
+
+        const artContainer = document.getElementById('art-vault-content');
+        if (artContainer) {
+            loadArtVault().then(pieces => { artContainer.innerHTML = createArtVault(pieces); });
         }
 
         // Static sections (render once on load)
