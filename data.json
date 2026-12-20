@@ -9,6 +9,10 @@
       "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
     },
     {
+      "title": "A 17 year old macOS bug",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+    },
+    {
       "title": "Ask HN: What are your predictions for 2027?",
       "link": "https://news.ycombinator.com/item?id=50977627"
     },
@@ -17,27 +21,23 @@
       "link": "https://news.ycombinator.com/item?id=50975131"
     },
     {
-      "title": "A 17 year old macOS bug",
-      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles"
     },
     {
-      "title": "Block Anthropic traffic from your websites",
-      "link": "https://github.com/LEXUGE/robotic"
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "link": "https://luxir.org/"
     },
     {
       "title": "TypeScript's new Content Mapper API is a big deal",
       "link": "https://colinhacks.com/essays/typescript-content-mappers"
-    },
-    {
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -8.0,
+    "now_c": -6.0,
     "label": "Sunny",
-    "wind_kmh": 9.0,
+    "wind_kmh": 8.0,
     "days": [
       {
         "date": "2026-12-20",
@@ -49,12 +49,12 @@
         "date": "2026-12-21",
         "label": "Light snow",
         "high": -9.0,
-        "low": -10.0
+        "low": -9.0
       },
       {
         "date": "2026-12-22",
-        "label": "Cloudy ",
-        "high": -9.0,
+        "label": "Overcast ",
+        "high": -10.0,
         "low": -14.0
       }
     ],
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-20T19:04:54.051598+00:00"
+  "timestamp": "2026-12-20T20:40:41.294426+00:00"
 }
