@@ -1,61 +1,61 @@
 {
   "headlines": [
     {
-      "title": "Don't Pay Claude API Rates",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+      "title": "3FS: High Performance Distributed Filesystem",
+      "link": "https://github.com/deepseek-ai/3fs"
     },
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
-      "link": "https://news.ycombinator.com/item?id=50968353"
+      "title": "Mistral 5 Architecture Notes",
+      "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
     },
     {
-      "title": "What code looks like when you're blind",
-      "link": "https://quin.fyi/posts/what-code-looks-like.html"
+      "title": "Ask HN: What are your predictions for 2027?",
+      "link": "https://news.ycombinator.com/item?id=50977627"
     },
     {
-      "title": "City Wikis could make the internet kinda fun again",
-      "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "link": "https://news.ycombinator.com/item?id=50975131"
     },
     {
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"
+      "title": "A 17 year old macOS bug",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
     },
     {
-      "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
+      "title": "Block Anthropic traffic from your websites",
+      "link": "https://github.com/LEXUGE/robotic"
     },
     {
-      "title": "Notes from atop the A.I. summit",
-      "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "link": "https://colinhacks.com/essays/typescript-content-mappers"
     },
     {
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "link": "https://github.com/marcoarment/flame"
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -4.0,
-    "label": "Clear ",
-    "wind_kmh": 13.0,
+    "now_c": -8.0,
+    "label": "Sunny",
+    "wind_kmh": 9.0,
     "days": [
       {
-        "date": "2026-12-19",
-        "label": "Sunny",
-        "high": -2.0,
-        "low": -6.0
-      },
-      {
         "date": "2026-12-20",
-        "label": "Partly Cloudy ",
+        "label": "Sunny",
         "high": -5.0,
-        "low": -10.0
+        "low": -9.0
       },
       {
         "date": "2026-12-21",
         "label": "Light snow",
-        "high": -10.0,
-        "low": -11.0
+        "high": -9.0,
+        "low": -10.0
+      },
+      {
+        "date": "2026-12-22",
+        "label": "Cloudy ",
+        "high": -9.0,
+        "low": -14.0
       }
     ],
     "source": "wttr.in"
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "stale",
+    "status": "live",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "stale"
+    "swarm_status": "live"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-20T00:05:10.780878+00:00"
+  "timestamp": "2026-12-20T19:04:54.051598+00:00"
 }
