@@ -1,42 +1,42 @@
 {
   "headlines": [
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "link": "https://news.ycombinator.com/item?id=50968353"
+      "title": "Don't Pay Claude API Rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
     },
     {
-      "title": "Brilliant computer chip Din\u00e9 weaving",
-      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
+      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+      "link": "https://news.ycombinator.com/item?id=50968353"
     },
     {
       "title": "What code looks like when you're blind",
       "link": "https://quin.fyi/posts/what-code-looks-like.html"
     },
     {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "link": "https://github.com/the-shop/mitnc"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "link": "https://twitter.com/mark_k/status/2134189805395120497"
-    },
-    {
       "title": "City Wikis could make the internet kinda fun again",
       "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
     },
     {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"
     },
     {
-      "title": "The law of leaky abstractions (2002)",
-      "link": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
+      "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
+    },
+    {
+      "title": "Notes from atop the A.I. summit",
+      "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
+    },
+    {
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "link": "https://github.com/marcoarment/flame"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -4.0,
-    "label": "Sunny",
+    "label": "Clear ",
     "wind_kmh": 13.0,
     "days": [
       {
@@ -47,14 +47,14 @@
       },
       {
         "date": "2026-12-20",
-        "label": "Sunny",
+        "label": "Partly Cloudy ",
         "high": -5.0,
         "low": -10.0
       },
       {
         "date": "2026-12-21",
         "label": "Light snow",
-        "high": -9.0,
+        "high": -10.0,
         "low": -11.0
       }
     ],
@@ -269,10 +269,10 @@
   "walkthroughs": [],
   "daily_flex": {
     "type": "stats",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "title": "Kernel // Live Stats Board",
     "description": "Programmatic flex: live BDI-FSM fleet stats rendered as ASCII, pulled from the real agent state. No static sine wave - this board reads what the fleet actually did.",
-    "seed": 20261219,
+    "seed": 20261220,
     "vote_options": [
       "ascii_sine",
       "fractal_tree",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-19T21:22:25.712174+00:00"
+  "timestamp": "2026-12-20T00:05:10.780878+00:00"
 }
