@@ -1,6 +1,10 @@
 {
   "headlines": [
     {
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds"
+    },
+    {
       "title": "Working on Servo and improving the web platform for everyone",
       "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/"
     },
@@ -17,26 +21,22 @@
       "link": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/"
     },
     {
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
-    },
-    {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "link": "https://news.ycombinator.com/item?id=50977627"
+      "title": "Meta Spies on Muse Conversations",
+      "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"
     },
     {
       "title": "Good Rag: Typography details and meticulous typesetting",
       "link": "https://goodrag.design/"
     },
     {
-      "title": "Unexpected goal drift during use of an internal model",
-      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+      "title": "Ask HN: What are your predictions for 2027?",
+      "link": "https://news.ycombinator.com/item?id=50977627"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -8.0,
-    "label": "Light freezing rain",
+    "now_c": -9.0,
+    "label": "Light snow",
     "wind_kmh": 10.0,
     "days": [
       {
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-21T13:05:02.223086+00:00"
+  "timestamp": "2026-12-21T14:16:35.668716+00:00"
 }
