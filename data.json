@@ -5,39 +5,39 @@
       "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     },
     {
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "link": "https://www.jonat.li/writing/share-your-traces"
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "link": "https://commontraces.org/"
+    },
+    {
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "link": "https://www.cgd.pt/"
+    },
+    {
       "title": "Pi Roam",
       "link": "https://pi.dev/roam"
+    },
+    {
+      "title": "Starship Flight 16",
+      "link": "https://www.spacex.com/launches/starship-flight-16"
     },
     {
       "title": "Google Antigravity on Android and iOS",
       "link": "https://antigravity.google/blog/antigravity-mobile/"
     },
     {
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-      "link": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
-    },
-    {
       "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
       "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"
-    },
-    {
-      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-      "link": "https://micjm.com/blog/fable-5-2-and-opus-5-5/"
-    },
-    {
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
-    },
-    {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "link": "https://www.jonat.li/writing/share-your-traces"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -9.0,
     "label": "Light snow",
-    "wind_kmh": 13.0,
+    "wind_kmh": 12.0,
     "days": [
       {
         "date": "2026-12-21",
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-21T21:04:53.867818+00:00"
+  "timestamp": "2026-12-21T23:35:38.876689+00:00"
 }
