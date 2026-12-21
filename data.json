@@ -1,43 +1,43 @@
 {
   "headlines": [
     {
-      "title": "3FS: High Performance Distributed Filesystem",
-      "link": "https://github.com/deepseek-ai/3fs"
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles"
     },
     {
       "title": "Mistral 5 Architecture Notes",
       "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
     },
     {
-      "title": "A 17 year old macOS bug",
-      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
-    },
-    {
       "title": "Ask HN: What are your predictions for 2027?",
       "link": "https://news.ycombinator.com/item?id=50977627"
     },
     {
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "link": "https://news.ycombinator.com/item?id=50975131"
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "link": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer"
     },
     {
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+      "title": "Iskierka \u2013 programming language for synthetic data generation",
+      "link": "https://github.com/wojfil/iskierka"
     },
     {
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "link": "https://luxir.org/"
+      "title": "A 17 year old macOS bug",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
     },
     {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "link": "https://colinhacks.com/essays/typescript-content-mappers"
+      "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
+      "link": "https://www.petervijeh.com/projects/hacks-and-outages"
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -6.0,
     "label": "Sunny",
-    "wind_kmh": 8.0,
+    "wind_kmh": 4.0,
     "days": [
       {
         "date": "2026-12-20",
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "stale",
+    "status": "live",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,17 +262,17 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "stale"
+    "swarm_status": "live"
   },
   "seo": {},
   "workflow_cards": [],
   "walkthroughs": [],
   "daily_flex": {
     "type": "stats",
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "title": "Kernel // Live Stats Board",
     "description": "Programmatic flex: live BDI-FSM fleet stats rendered as ASCII, pulled from the real agent state. No static sine wave - this board reads what the fleet actually did.",
-    "seed": 20261220,
+    "seed": 20261221,
     "vote_options": [
       "ascii_sine",
       "fractal_tree",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-20T20:40:41.294426+00:00"
+  "timestamp": "2026-12-21T00:05:18.311210+00:00"
 }
