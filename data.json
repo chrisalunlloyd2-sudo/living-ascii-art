@@ -1,8 +1,16 @@
 {
   "headlines": [
     {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+      "title": "Working on Servo and improving the web platform for everyone",
+      "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/"
+    },
+    {
+      "title": "Formal Methods Theater",
+      "link": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/"
+    },
+    {
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "link": "https://twitter.com/arthurmensch/status/2134902728568774739"
     },
     {
       "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
@@ -13,8 +21,8 @@
       "link": "https://news.ycombinator.com/item?id=50977627"
     },
     {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+      "title": "Unexpected goal drift during use of an internal model",
+      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
     },
     {
       "title": "Mistral 5 Architecture Notes",
@@ -23,39 +31,31 @@
     {
       "title": "It took me 13 years to build a successor to Excel VBA",
       "link": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor"
-    },
-    {
-      "title": "Unexpected goal drift during use of an internal model",
-      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
-    },
-    {
-      "title": "The rise and fall of hallucinated citations",
-      "link": "https://paperpile.com/blog/rise-and-fall-hallucinations/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -9.0,
-    "label": "Overcast ",
-    "wind_kmh": 8.0,
+    "now_c": -8.0,
+    "label": "Light freezing rain",
+    "wind_kmh": 10.0,
     "days": [
       {
-        "date": "2026-12-20",
-        "label": "Sunny",
-        "high": -5.0,
-        "low": -10.0
-      },
-      {
         "date": "2026-12-21",
-        "label": "Moderate snow",
+        "label": "Light snow",
         "high": -8.0,
         "low": -10.0
       },
       {
         "date": "2026-12-22",
-        "label": "Cloudy ",
-        "high": -9.0,
-        "low": -15.0
+        "label": "Partly Cloudy ",
+        "high": -10.0,
+        "low": -14.0
+      },
+      {
+        "date": "2026-12-23",
+        "label": "Partly Cloudy ",
+        "high": -10.0,
+        "low": -16.0
       }
     ],
     "source": "wttr.in"
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "stale",
+    "status": "live",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "stale"
+    "swarm_status": "live"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-21T08:16:24.647794+00:00"
+  "timestamp": "2026-12-21T11:04:49.516591+00:00"
 }
