@@ -1,6 +1,10 @@
 {
   "headlines": [
     {
+      "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
+      "link": "https://www.petervijeh.com/projects/hacks-and-outages"
+    },
+    {
       "title": "I got a live feed of everyone's Gemini chat titles",
       "link": "https://paul.koeck.dev/writeups/gemini-chat-titles"
     },
@@ -17,26 +21,22 @@
       "link": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer"
     },
     {
-      "title": "Iskierka \u2013 programming language for synthetic data generation",
-      "link": "https://github.com/wojfil/iskierka"
-    },
-    {
       "title": "A 17 year old macOS bug",
       "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
     },
     {
-      "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
-      "link": "https://www.petervijeh.com/projects/hacks-and-outages"
+      "title": "Iskierka \u2013 programming language for synthetic data generation",
+      "link": "https://github.com/wojfil/iskierka"
     },
     {
-      "title": "Unexpected goal drift during use of an internal model",
-      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+      "title": "Mixture-of-Loops Transformer",
+      "link": "https://arxiv.org/abs/2611.34923"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -6.0,
-    "label": "Sunny",
+    "now_c": -9.0,
+    "label": "Cloudy ",
     "wind_kmh": 4.0,
     "days": [
       {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-21T00:05:18.311210+00:00"
+  "timestamp": "2026-12-21T01:05:06.021438+00:00"
 }
