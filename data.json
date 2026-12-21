@@ -21,16 +21,16 @@
       "link": "https://news.ycombinator.com/item?id=50977627"
     },
     {
-      "title": "Unexpected goal drift during use of an internal model",
-      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
-    },
-    {
       "title": "Mistral 5 Architecture Notes",
       "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
     },
     {
-      "title": "It took me 13 years to build a successor to Excel VBA",
-      "link": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor"
+      "title": "Unexpected goal drift during use of an internal model",
+      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    {
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "link": "https://words.filippo.io/yubikey-agent-pqc/"
     }
   ],
   "weather": {
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-21T11:04:49.516591+00:00"
+  "timestamp": "2026-12-21T12:05:18.465869+00:00"
 }
