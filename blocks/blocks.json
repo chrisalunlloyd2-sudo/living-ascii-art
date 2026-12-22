@@ -1,5 +1,15 @@
 [
   {
+    "title": "vital hexflow DOWN",
+    "kind": "transition",
+    "agent": "swarm_pages_courier",
+    "ts": "2026-12-22T10:58:42Z",
+    "hash": "df75a6db26a5",
+    "status": "auto",
+    "detail": "hexflow :7766 via  -> down",
+    "ref": "supervisor.py run"
+  },
+  {
     "title": "vital hexflow back UP",
     "kind": "transition",
     "agent": "swarm_pages_courier",
