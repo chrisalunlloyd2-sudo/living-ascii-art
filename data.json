@@ -35,9 +35,9 @@
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -12.0,
+    "now_c": -13.0,
     "label": "Overcast ",
-    "wind_kmh": 8.0,
+    "wind_kmh": 7.0,
     "days": [
       {
         "date": "2026-12-22",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-22T11:17:52.316720+00:00"
+  "timestamp": "2026-12-22T12:05:03.644567+00:00"
 }
