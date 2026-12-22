@@ -1,50 +1,44 @@
 {
   "headlines": [
     {
-      "title": "Opus 5.6 can't write a tokenizer",
+      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+    },
+    {
+      "title": "\"I can't give you that tokenizer\"",
       "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "link": "https://news.ycombinator.com/item?id=51004044"
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "link": "https://news.ycombinator.com/item?id=51002896"
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "link": "https://news.ycombinator.com/item?id=51002983"
     },
     {
       "title": "Opus 5.6 and Sonnet 5.6",
       "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "link": "https://www.jonat.li/writing/share-your-traces"
-    },
-    {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "link": "https://commontraces.org/"
-    },
-    {
-      "title": "Apple Container",
-      "link": "https://github.com/apple/container"
-    },
-    {
-      "title": "Pi Roam",
-      "link": "https://pi.dev/roam"
-    },
-    {
-      "title": "Google Antigravity on Android and iOS",
-      "link": "https://antigravity.google/blog/antigravity-mobile/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -10.0,
-    "label": "Light snow",
-    "wind_kmh": 11.0,
+    "now_c": -12.0,
+    "label": "Overcast ",
+    "wind_kmh": 8.0,
     "days": [
-      {
-        "date": "2026-12-21",
-        "label": "Light snow",
-        "high": -8.0,
-        "low": -10.0
-      },
       {
         "date": "2026-12-22",
         "label": "Cloudy ",
@@ -56,6 +50,12 @@
         "label": "Partly Cloudy ",
         "high": -10.0,
         "low": -15.0
+      },
+      {
+        "date": "2026-12-24",
+        "label": "Cloudy ",
+        "high": -4.0,
+        "low": -11.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-22T02:06:29.589211+00:00"
+  "timestamp": "2026-12-22T10:58:49.808193+00:00"
 }
