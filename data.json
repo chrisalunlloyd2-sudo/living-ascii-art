@@ -1,60 +1,60 @@
 {
   "headlines": [
     {
+      "title": "Linux on Apple Silicon M1-M6",
+      "link": "https://aurorasilicon.org/"
+    },
+    {
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "link": "https://www.intechopen.com/chapters/1241764"
+    },
+    {
       "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
       "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
     },
     {
-      "title": "\"I can't give you that tokenizer\"",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "link": "https://developer.bosch-homecomfortgroup.com/"
     },
     {
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "link": "https://news.ycombinator.com/item?id=51004044"
     },
     {
+      "title": "\"I can't give you that tokenizer\"",
+      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+    },
+    {
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
     },
     {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "link": "https://news.ycombinator.com/item?id=51002896"
-    },
-    {
-      "title": "Kimi K3.2 Flash",
-      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash"
-    },
-    {
       "title": "I'm canceling my Anthropic Max subscription",
       "link": "https://news.ycombinator.com/item?id=51002983"
-    },
-    {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -13.0,
-    "label": "Overcast ",
-    "wind_kmh": 7.0,
+    "label": "Light freezing rain",
+    "wind_kmh": 5.0,
     "days": [
       {
         "date": "2026-12-22",
         "label": "Cloudy ",
-        "high": -10.0,
-        "low": -14.0
+        "high": -9.0,
+        "low": -13.0
       },
       {
         "date": "2026-12-23",
-        "label": "Partly Cloudy ",
+        "label": "Sunny",
         "high": -10.0,
         "low": -15.0
       },
       {
         "date": "2026-12-24",
-        "label": "Cloudy ",
-        "high": -4.0,
+        "label": "Overcast ",
+        "high": -6.0,
         "low": -11.0
       }
     ],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-22T12:05:03.644567+00:00"
+  "timestamp": "2026-12-22T15:05:57.717619+00:00"
 }
