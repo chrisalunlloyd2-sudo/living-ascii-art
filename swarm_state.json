@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-23T08:16:42Z",
+  "generated_utc": "2026-12-23T08:48:34Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -21,7 +21,7 @@
         "port": 8765,
         "role": "moe",
         "alive": true,
-        "pid": 68572,
+        "pid": 52692,
         "health": "",
         "via": "127.0.0.1"
       },
@@ -30,7 +30,7 @@
         "port": 8788,
         "role": "wave",
         "alive": true,
-        "pid": 71952,
+        "pid": 36816,
         "health": "",
         "via": "127.0.0.1"
       },
@@ -58,7 +58,7 @@
         "role": "vitals",
         "alive": true,
         "pid": 12604,
-        "health": "no-resp",
+        "health": "404-alive",
         "via": "100.126.6.101"
       },
       {
@@ -306,6 +306,12 @@
   ],
   "proofs": [
     {
+      "ts": "2026-12-23T01:40:34",
+      "title": "fail",
+      "hash": "e4148dae326f",
+      "status": ""
+    },
+    {
       "ts": "2026-12-22T07:31:34",
       "title": "recover",
       "hash": "df2b7e261cff",
@@ -418,12 +424,6 @@
       "title": "gateway 8800 restoration 2026-12-13",
       "hash": "e009daf34a53",
       "status": "restored"
-    },
-    {
-      "ts": "2026-12-12T14:57:43",
-      "title": "fail",
-      "hash": "c212ef4880e2",
-      "status": ""
     }
   ],
   "counts": {
