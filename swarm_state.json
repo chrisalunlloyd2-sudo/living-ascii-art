@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-23T09:52:37Z",
+  "generated_utc": "2026-12-23T10:56:38Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -58,7 +58,7 @@
         "role": "vitals",
         "alive": true,
         "pid": 12604,
-        "health": "404-alive",
+        "health": "no-resp",
         "via": "100.126.6.101"
       },
       {
@@ -306,6 +306,12 @@
   ],
   "proofs": [
     {
+      "ts": "2026-12-23T03:41:38",
+      "title": "recover",
+      "hash": "9e62725cb0ed",
+      "status": ""
+    },
+    {
       "ts": "2026-12-23T01:40:34",
       "title": "fail",
       "hash": "e4148dae326f",
@@ -417,12 +423,6 @@
       "ts": "2026-12-13T14:00:05",
       "title": "ollama 11434 restoration 2026-12-13",
       "hash": "a650387e5d5d",
-      "status": "restored"
-    },
-    {
-      "ts": "2026-12-13T14:00:05",
-      "title": "gateway 8800 restoration 2026-12-13",
-      "hash": "e009daf34a53",
       "status": "restored"
     }
   ],
