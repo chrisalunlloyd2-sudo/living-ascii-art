@@ -5,38 +5,38 @@
       "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
     },
     {
-      "title": "Starship Caught",
-      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "link": "https://news.ycombinator.com/item?id=51019938"
     },
     {
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
+      "title": "Starship Caught",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
     },
     {
       "title": "Tell HN: Upvote interesting stories on /newest",
       "link": "https://news.ycombinator.com/item?id=51008888"
     },
     {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "link": "https://news.ycombinator.com/item?id=51019938"
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
     },
     {
-      "title": "Baldur's Gate II",
-      "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/"
-    },
-    {
-      "title": "Microsoft's 1.4B Buildings",
-      "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html"
+      "title": "The PhD System in Mathematics",
+      "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/"
     },
     {
       "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
       "link": "https://news.ycombinator.com/item?id=51020354"
+    },
+    {
+      "title": "Microsoft's 1.4B Buildings",
+      "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -13.0,
-    "label": "Partly Cloudy ",
+    "now_c": -14.0,
+    "label": "Clear ",
     "wind_kmh": 7.0,
     "days": [
       {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-23T10:18:31.367202+00:00"
+  "timestamp": "2026-12-23T11:04:39.593303+00:00"
 }
