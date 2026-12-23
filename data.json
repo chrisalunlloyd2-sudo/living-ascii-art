@@ -9,28 +9,28 @@
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/"
     },
     {
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+      "title": "We are entering the software singularity",
+      "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+    },
+    {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
       "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"
+    },
+    {
+      "title": "Paged Out Issue #10 [pdf]",
+      "link": "https://pagedout.institute/download/PagedOut_010.pdf"
     },
     {
       "title": "Beating optimized CUDA with ordinary Rust",
       "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
     },
     {
-      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "link": "https://github.com/erfanzar/inferrex"
-    },
-    {
-      "title": "What happened to SkyMall's IP addresses?",
-      "link": "https://quin.fyi/posts/skymall.html"
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "link": "https://news.ycombinator.com/item?id=51027707"
     },
     {
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
-    },
-    {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "link": "https://news.ycombinator.com/item?id=51027707"
     }
   ],
   "weather": {
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "stale",
+    "status": "live",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "stale"
+    "swarm_status": "live"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-23T21:05:08.205234+00:00"
+  "timestamp": "2026-12-23T22:04:59.543942+00:00"
 }
