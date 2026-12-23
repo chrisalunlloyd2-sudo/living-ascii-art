@@ -5,6 +5,10 @@
       "link": "https://eieio.games/shellvetica/"
     },
     {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+    },
+    {
       "title": "Beating optimized CUDA with ordinary Rust",
       "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
     },
@@ -17,25 +21,21 @@
       "link": "https://news.ycombinator.com/item?id=51019938"
     },
     {
-      "title": "Undocumented Hacker News Features",
-      "link": "https://github.com/minimaxir/hacker-news-undocumented"
+      "title": "What the hell happened to SkyMall's IP addresses?",
+      "link": "https://quin.fyi/posts/skymall.html"
     },
     {
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+      "title": "Anthropic doesn't need you forever",
+      "link": "https://news.ycombinator.com/item?id=51025030"
     },
     {
-      "title": "OSS Scanner: Early results and updates",
-      "link": "https://www.anthropic.com/research/oss-scanner-dec-2026"
-    },
-    {
-      "title": "The UK Web Archive: continuing our work behind the scenes",
-      "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes"
+      "title": "Inference Engineering for Decision Models",
+      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -15.0,
+    "now_c": -14.0,
     "label": "Sunny",
     "wind_kmh": 6.0,
     "days": [
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-23T17:46:04.547559+00:00"
+  "timestamp": "2026-12-23T19:03:28.833755+00:00"
 }
