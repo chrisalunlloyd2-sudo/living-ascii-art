@@ -9,16 +9,12 @@
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/"
     },
     {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"
+    },
+    {
       "title": "Beating optimized CUDA with ordinary Rust",
       "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
-    },
-    {
-      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "link": "https://gpumart.com/listings"
-    },
-    {
-      "title": "No human or AI has collected our security bounty yet",
-      "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/"
     },
     {
       "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
@@ -29,15 +25,19 @@
       "link": "https://quin.fyi/posts/skymall.html"
     },
     {
-      "title": "Inference Engineering for Decision Models",
-      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+    },
+    {
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "link": "https://news.ycombinator.com/item?id=51027707"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -14.0,
-    "label": "Sunny",
-    "wind_kmh": 6.0,
+    "now_c": -10.0,
+    "label": "Partly Cloudy ",
+    "wind_kmh": 8.0,
     "days": [
       {
         "date": "2026-12-23",
@@ -47,14 +47,14 @@
       },
       {
         "date": "2026-12-24",
-        "label": "Light snow",
+        "label": "Overcast ",
         "high": -5.0,
         "low": -11.0
       },
       {
         "date": "2026-12-25",
-        "label": "Partly Cloudy ",
-        "high": -3.0,
+        "label": "Sunny",
+        "high": -4.0,
         "low": -9.0
       }
     ],
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-23T20:04:54.525458+00:00"
+  "timestamp": "2026-12-23T21:05:08.205234+00:00"
 }
