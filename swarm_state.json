@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-23T16:36:23Z",
+  "generated_utc": "2026-12-23T16:52:22Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -306,6 +306,12 @@
   ],
   "proofs": [
     {
+      "ts": "2026-12-23T09:45:57",
+      "title": "recover",
+      "hash": "b83a5f77cf24",
+      "status": ""
+    },
+    {
       "ts": "2026-12-23T07:43:27",
       "title": "fail",
       "hash": "0cb808ab3841",
@@ -417,12 +423,6 @@
       "ts": "2026-12-13T15:37:30",
       "title": "gateway down 14:41-15:30; sitter relaunch pollution; default-model POST 197.9s",
       "hash": "1f32fa01245c",
-      "status": "restored"
-    },
-    {
-      "ts": "2026-12-13T14:07:04",
-      "title": "change_ledger selftest battery red 2026-12-13",
-      "hash": "dfe525faef8f",
       "status": "restored"
     }
   ],
