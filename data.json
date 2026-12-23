@@ -1,50 +1,44 @@
 {
   "headlines": [
     {
+      "title": "Moonshot Kimi 3.2 Flash",
+      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+    },
+    {
       "title": "Starship Caught",
       "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
     },
     {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "link": "https://openrouter.ai/blog/announcements/verified-zdr/"
-    },
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "link": "https://mistral.ai/news/mistral-discovery/"
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
     },
     {
       "title": "Tell HN: Upvote interesting stories on /newest",
       "link": "https://news.ycombinator.com/item?id=51008888"
     },
     {
-      "title": "I do not consent to be governed by AI corporations",
-      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/"
+      "title": "Microsoft's 1.4B Buildings",
+      "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html"
     },
     {
-      "title": "New York governor vetoes threat to the open web",
-      "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+      "title": "Baldur's Gate II",
+      "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/"
     },
     {
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "link": "https://mistral.ai/pricing/"
+      "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
     },
     {
-      "title": "The Blood programming language",
-      "link": "https://github.com/anomalyco/blood"
+      "title": "Using GitHub from IPv6-only hosts",
+      "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -9.0,
+    "now_c": -13.0,
     "label": "Partly Cloudy ",
-    "wind_kmh": 4.0,
+    "wind_kmh": 7.0,
     "days": [
-      {
-        "date": "2026-12-22",
-        "label": "Cloudy ",
-        "high": -9.0,
-        "low": -13.0
-      },
       {
         "date": "2026-12-23",
         "label": "Sunny",
@@ -56,6 +50,12 @@
         "label": "Overcast ",
         "high": -5.0,
         "low": -11.0
+      },
+      {
+        "date": "2026-12-25",
+        "label": "Sunny",
+        "high": -4.0,
+        "low": -8.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-23T00:05:23.186726+00:00"
+  "timestamp": "2026-12-23T09:39:34.944974+00:00"
 }
