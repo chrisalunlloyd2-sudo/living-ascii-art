@@ -13,20 +13,20 @@
       "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
     },
     {
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "link": "https://gpumart.com/listings"
+    },
+    {
+      "title": "No human or AI has collected our security bounty yet",
+      "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/"
+    },
+    {
       "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "link": "https://github.com/erfanzar/inferrex"
     },
     {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "link": "https://news.ycombinator.com/item?id=51019938"
-    },
-    {
-      "title": "What the hell happened to SkyMall's IP addresses?",
+      "title": "What happened to SkyMall's IP addresses?",
       "link": "https://quin.fyi/posts/skymall.html"
-    },
-    {
-      "title": "Anthropic doesn't need you forever",
-      "link": "https://news.ycombinator.com/item?id=51025030"
     },
     {
       "title": "Inference Engineering for Decision Models",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-23T19:03:28.833755+00:00"
+  "timestamp": "2026-12-23T20:04:54.525458+00:00"
 }
