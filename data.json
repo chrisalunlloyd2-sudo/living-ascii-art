@@ -1,16 +1,16 @@
 {
   "headlines": [
     {
+      "title": "We are entering the software singularity",
+      "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+    },
+    {
       "title": "Shellvetica",
       "link": "https://eieio.games/shellvetica/"
     },
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/"
-    },
-    {
-      "title": "We are entering the software singularity",
-      "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
     },
     {
       "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
@@ -21,23 +21,23 @@
       "link": "https://pagedout.institute/download/PagedOut_010.pdf"
     },
     {
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
-    },
-    {
       "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "link": "https://news.ycombinator.com/item?id=51027707"
     },
     {
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e"
+    },
+    {
+      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -10.0,
-    "label": "Partly Cloudy ",
-    "wind_kmh": 8.0,
+    "label": "Cloudy ",
+    "wind_kmh": 9.0,
     "days": [
       {
         "date": "2026-12-23",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-23T22:04:59.543942+00:00"
+  "timestamp": "2026-12-23T23:50:12.327585+00:00"
 }
