@@ -1,6 +1,10 @@
 {
   "headlines": [
     {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "link": "https://micjm.com/blog/opus-5.6-most-condescending/"
+    },
+    {
       "title": "We are entering the software singularity",
       "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
     },
@@ -9,28 +13,24 @@
       "link": "https://eieio.games/shellvetica/"
     },
     {
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+    },
+    {
+      "title": "I Stand with ASML",
+      "link": "https://lithowar.com/stand-with-asml/"
+    },
+    {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/"
     },
     {
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"
-    },
-    {
-      "title": "Paged Out Issue #10 [pdf]",
-      "link": "https://pagedout.institute/download/PagedOut_010.pdf"
-    },
-    {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "link": "https://news.ycombinator.com/item?id=51027707"
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "link": "https://devin.ai/blog/neon-vs-opus"
     },
     {
       "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
       "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e"
-    },
-    {
-      "title": "Exercise does not cause Atrial Fibrillation in men",
-      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/"
     }
   ],
   "weather": {
@@ -269,10 +269,10 @@
   "walkthroughs": [],
   "daily_flex": {
     "type": "stats",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "title": "Kernel // Live Stats Board",
     "description": "Programmatic flex: live BDI-FSM fleet stats rendered as ASCII, pulled from the real agent state. No static sine wave - this board reads what the fleet actually did.",
-    "seed": 20261223,
+    "seed": 20261224,
     "vote_options": [
       "ascii_sine",
       "fractal_tree",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-23T23:50:12.327585+00:00"
+  "timestamp": "2026-12-24T01:26:12.107383+00:00"
 }
