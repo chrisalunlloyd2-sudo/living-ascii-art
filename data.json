@@ -5,6 +5,10 @@
       "link": "https://micjm.com/blog/opus-5.6-most-condescending/"
     },
     {
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+    },
+    {
       "title": "We are entering the software singularity",
       "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
     },
@@ -13,20 +17,16 @@
       "link": "https://eieio.games/shellvetica/"
     },
     {
-      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
-      "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
-    },
-    {
       "title": "I Stand with ASML",
       "link": "https://lithowar.com/stand-with-asml/"
     },
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/"
-    },
-    {
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "link": "https://devin.ai/blog/neon-vs-opus"
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/"
     },
     {
       "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
@@ -35,9 +35,9 @@
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -10.0,
+    "now_c": -11.0,
     "label": "Cloudy ",
-    "wind_kmh": 9.0,
+    "wind_kmh": 13.0,
     "days": [
       {
         "date": "2026-12-23",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-24T01:26:12.107383+00:00"
+  "timestamp": "2026-12-24T02:04:48.591836+00:00"
 }
