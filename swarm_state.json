@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-24T18:44:35Z",
+  "generated_utc": "2026-12-24T22:48:27Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -12,7 +12,7 @@
         "port": 7766,
         "role": "core-solo",
         "alive": true,
-        "pid": 62480,
+        "pid": 7376,
         "health": "",
         "via": "127.0.0.1"
       },
@@ -21,7 +21,7 @@
         "port": 8765,
         "role": "moe",
         "alive": true,
-        "pid": 46088,
+        "pid": 696,
         "health": "",
         "via": "127.0.0.1"
       },
@@ -30,7 +30,7 @@
         "port": 8788,
         "role": "wave",
         "alive": true,
-        "pid": 49932,
+        "pid": 15932,
         "health": "",
         "via": "127.0.0.1"
       },
@@ -39,7 +39,7 @@
         "port": 28954,
         "role": "llm",
         "alive": true,
-        "pid": 131372,
+        "pid": 14860,
         "health": "",
         "via": "127.0.0.1"
       },
@@ -48,7 +48,7 @@
         "port": 8767,
         "role": "llm",
         "alive": true,
-        "pid": 27016,
+        "pid": 9176,
         "health": "",
         "via": "127.0.0.1"
       },
@@ -57,7 +57,7 @@
         "port": 9444,
         "role": "vitals",
         "alive": true,
-        "pid": 25992,
+        "pid": 10140,
         "health": "404-alive",
         "via": "100.126.6.101"
       },
@@ -66,7 +66,7 @@
         "port": 8800,
         "role": "gateway",
         "alive": true,
-        "pid": 103404,
+        "pid": 10448,
         "health": "",
         "via": "100.126.6.101"
       }
