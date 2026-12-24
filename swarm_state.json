@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-24T08:18:59Z",
+  "generated_utc": "2026-12-24T09:06:45Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -306,6 +306,12 @@
   ],
   "proofs": [
     {
+      "ts": "2026-12-24T01:58:43",
+      "title": "fail",
+      "hash": "fe40ebd8265d",
+      "status": ""
+    },
+    {
       "ts": "2026-12-23T09:45:57",
       "title": "recover",
       "hash": "b83a5f77cf24",
@@ -417,12 +423,6 @@
       "ts": "2026-12-13T16:06:57",
       "title": "compactor+graduation sitter relaunches died silently (pollution class-2, buffered stdout m",
       "hash": "aedd2bdf434e",
-      "status": "restored"
-    },
-    {
-      "ts": "2026-12-13T15:37:30",
-      "title": "gateway down 14:41-15:30; sitter relaunch pollution; default-model POST 197.9s",
-      "hash": "1f32fa01245c",
       "status": "restored"
     }
   ],
