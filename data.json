@@ -1,7 +1,7 @@
 {
   "headlines": [
     {
-      "title": "A Sonnet for Another Machine",
+      "title": "A sonnet for another machine",
       "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
     },
     {
@@ -13,16 +13,16 @@
       "link": "https://eieio.games/shellvetica/"
     },
     {
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "link": "https://micjm.com/blog/opus-5.6-most-condescending/"
-    },
-    {
-      "title": "I Stand with ASML",
-      "link": "https://lithowar.com/stand-with-asml/"
+      "title": "The PalmPilot was a software wonderland\u2013no app store required",
+      "link": "https://www.fastcompany.com/91648185/palmpilot-apps"
     },
     {
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "link": "https://devin.ai/blog/neon-vs-opus"
+    },
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "link": "https://micjm.com/blog/opus-5.6-most-condescending/"
     },
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
@@ -36,8 +36,8 @@
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -11.0,
-    "label": "Cloudy ",
-    "wind_kmh": 13.0,
+    "label": "Overcast ",
+    "wind_kmh": 14.0,
     "days": [
       {
         "date": "2026-12-23",
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "stale",
+    "status": "live",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "stale"
+    "swarm_status": "live"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-24T03:04:37.047729+00:00"
+  "timestamp": "2026-12-24T06:04:56.500243+00:00"
 }
