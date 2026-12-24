@@ -9,6 +9,10 @@
       "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
     },
     {
+      "title": "Getting Started with Open Models",
+      "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+    },
+    {
       "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
       "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records"
     },
@@ -17,27 +21,23 @@
       "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html"
     },
     {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
-    },
-    {
       "title": "The App Store and the end of software scarcity",
       "link": "https://www.manton.org/2026/12/24/the-app-store-and-the.html"
     },
     {
-      "title": "Getting Started with Open Models",
-      "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
     },
     {
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html"
+      "title": "Show HN: Say Sans \u2013 see how English sounds",
+      "link": "https://adam.am/saysans/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -7.0,
+    "now_c": -6.0,
     "label": "Overcast ",
-    "wind_kmh": 9.0,
+    "wind_kmh": 7.0,
     "days": [
       {
         "date": "2026-12-24",
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-24T19:04:48.918917+00:00"
+  "timestamp": "2026-12-24T20:04:56.984667+00:00"
 }
