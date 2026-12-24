@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-24T01:07:39Z",
+  "generated_utc": "2026-12-24T01:23:43Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -58,7 +58,7 @@
         "role": "vitals",
         "alive": true,
         "pid": 12604,
-        "health": "404-alive",
+        "health": "no-resp",
         "via": "100.126.6.101"
       },
       {
