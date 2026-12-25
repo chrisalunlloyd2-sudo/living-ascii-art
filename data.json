@@ -9,20 +9,16 @@
       "link": "https://grugbrain.dev/"
     },
     {
-      "title": "The Grug Brained AI-Developer: An LLM Appendix",
-      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
-    },
-    {
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "link": "https://japan.kfc.co.jp/news_release/8208"
+      "title": "Inference Cooperative is AI under users' control",
+      "link": "https://docs.inference.coop/"
     },
     {
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "link": "https://news.ycombinator.com/item?id=51050528"
     },
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "link": "https://japan.kfc.co.jp/news_release/8208"
     },
     {
       "title": "Opus disagreed with my decisions changed my project and lied about it",
@@ -31,6 +27,10 @@
     {
       "title": "France suspends online fine payments after ANSSI confirms compromise",
       "link": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended"
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
     }
   ],
   "weather": {
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "stale",
+    "status": "live",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "stale"
+    "swarm_status": "live"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-25T16:04:54.432484+00:00"
+  "timestamp": "2026-12-25T17:04:49.755038+00:00"
 }
