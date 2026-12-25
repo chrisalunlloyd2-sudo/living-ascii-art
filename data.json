@@ -1,42 +1,42 @@
 {
   "headlines": [
     {
-      "title": "The Grug Brained Developer",
+      "title": "Found a backdoor on my NixOS laptop",
+      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+    },
+    {
+      "title": "The Grug Brained Developer (2022)",
       "link": "https://grugbrain.dev/"
     },
     {
-      "title": "Ruby 4.1.0 Released",
-      "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
+      "title": "The Grug Brained AI-Developer: An LLM Appendix",
+      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
     },
     {
       "title": "KFC Japan breach exposes up to 17.45M app accounts",
       "link": "https://japan.kfc.co.jp/news_release/8208"
     },
     {
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "link": "https://twitter.com/ky__zo/status/2136193907243286847"
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "link": "https://news.ycombinator.com/item?id=51050528"
     },
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
       "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
     },
     {
-      "title": "Getting Started with Open Models",
-      "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "link": "https://twitter.com/ky__zo/status/2136193907243286847"
     },
     {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "link": "https://twitter.com/wufang40615703/status/2136311263143874671"
-    },
-    {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "link": "https://pixelart.studio/"
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "link": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -8.0,
-    "label": "Clear ",
+    "now_c": -9.0,
+    "label": "Partly Cloudy ",
     "wind_kmh": 10.0,
     "days": [
       {
@@ -48,12 +48,12 @@
       {
         "date": "2026-12-26",
         "label": "Cloudy ",
-        "high": -4.0,
+        "high": -3.0,
         "low": -9.0
       },
       {
         "date": "2026-12-27",
-        "label": "Partly Cloudy ",
+        "label": "Sunny",
         "high": -1.0,
         "low": -6.0
       }
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-25T15:05:06.355773+00:00"
+  "timestamp": "2026-12-25T16:04:54.432484+00:00"
 }
