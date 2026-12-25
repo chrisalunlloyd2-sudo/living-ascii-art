@@ -1,36 +1,36 @@
 {
   "headlines": [
     {
-      "title": "Ruby 4.1.0 Released",
-      "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
-    },
-    {
       "title": "The Grug Brained Developer",
       "link": "https://grugbrain.dev/"
+    },
+    {
+      "title": "Ruby 4.1.0 Released",
+      "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
     },
     {
       "title": "KFC Japan breach exposes up to 17.45M app accounts",
       "link": "https://japan.kfc.co.jp/news_release/8208"
     },
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
-    },
-    {
       "title": "Opus disagreed with my decisions changed my project and lied about it",
       "link": "https://twitter.com/ky__zo/status/2136193907243286847"
     },
     {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "link": "https://pixelart.studio/"
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+    },
+    {
+      "title": "Getting Started with Open Models",
+      "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
     },
     {
       "title": "Opus had silently removed full protein sequences from our mutation SFT data",
       "link": "https://twitter.com/wufang40615703/status/2136311263143874671"
     },
     {
-      "title": "Getting Started with Open Models",
-      "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "link": "https://pixelart.studio/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-25T14:04:45.655796+00:00"
+  "timestamp": "2026-12-25T15:05:06.355773+00:00"
 }
