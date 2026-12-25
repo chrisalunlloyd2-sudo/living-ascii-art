@@ -5,46 +5,40 @@
       "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
     },
     {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "link": "https://twitter.com/wufang40615703/status/2136311263143874671"
+    },
+    {
       "title": "Getting Started with Open Models",
       "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+    },
+    {
+      "title": "What's New in Ruby 4.1",
+      "link": "https://nithinbekal.com/posts/ruby-4-1/"
     },
     {
       "title": "Backdoor in upstream anacron since Dec 2025",
       "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
     },
     {
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "link": "https://regolith-desktop.com/"
+    },
+    {
       "title": "A full 0-click AirDrop chain from a TLS bug",
       "link": "https://calif.io/research/airdrop"
     },
     {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "link": "https://news.ycombinator.com/item?id=51039205"
-    },
-    {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
-    },
-    {
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness"
+      "title": "Evenlab, a new color space",
+      "link": "https://meetevenlab.vercel.app/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -6.0,
     "label": "Partly Cloudy ",
-    "wind_kmh": 7.0,
+    "wind_kmh": 12.0,
     "days": [
-      {
-        "date": "2026-12-24",
-        "label": "Light snow",
-        "high": -6.0,
-        "low": -10.0
-      },
       {
         "date": "2026-12-25",
         "label": "Sunny",
@@ -53,9 +47,15 @@
       },
       {
         "date": "2026-12-26",
+        "label": "Cloudy ",
+        "high": -4.0,
+        "low": -9.0
+      },
+      {
+        "date": "2026-12-27",
         "label": "Partly Cloudy ",
-        "high": -3.0,
-        "low": -8.0
+        "high": -1.0,
+        "low": -6.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-25T03:05:18.228669+00:00"
+  "timestamp": "2026-12-25T09:57:17.311948+00:00"
 }
