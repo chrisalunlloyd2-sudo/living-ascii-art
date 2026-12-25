@@ -21,12 +21,12 @@
       "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
     },
     {
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "link": "https://regolith-desktop.com/"
-    },
-    {
       "title": "A full 0-click AirDrop chain from a TLS bug",
       "link": "https://calif.io/research/airdrop"
+    },
+    {
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "link": "https://regolith-desktop.com/"
     },
     {
       "title": "Tell HN: Merry Christmas",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-25T10:48:04.882008+00:00"
+  "timestamp": "2026-12-25T11:04:33.258305+00:00"
 }
