@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-25T04:39:48Z",
+  "generated_utc": "2026-12-25T04:56:20Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -39,7 +39,7 @@
         "port": 28954,
         "role": "llm",
         "alive": true,
-        "pid": 14860,
+        "pid": 4492,
         "health": "",
         "via": "127.0.0.1"
       },
@@ -58,7 +58,7 @@
         "role": "vitals",
         "alive": true,
         "pid": 10140,
-        "health": "no-resp",
+        "health": "404-alive",
         "via": "100.126.6.101"
       },
       {
@@ -306,6 +306,12 @@
   ],
   "proofs": [
     {
+      "ts": "2026-12-24T21:52:22",
+      "title": "recover",
+      "hash": "fa87efc9d316",
+      "status": ""
+    },
+    {
       "ts": "2026-12-24T19:51:28",
       "title": "fail",
       "hash": "5da888c8f936",
@@ -418,12 +424,6 @@
       "title": "viper_llm_server.py scaffold selftest harden 2026-12-13 (Qwen handoff)",
       "hash": "442d240f6093",
       "status": "restored"
-    },
-    {
-      "ts": "2026-12-13T17:39:41",
-      "title": "fail",
-      "hash": "39204023eda7",
-      "status": ""
     }
   ],
   "counts": {
