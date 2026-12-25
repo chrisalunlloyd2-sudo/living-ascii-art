@@ -21,22 +21,22 @@
       "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
     },
     {
-      "title": "Roc is sans-io",
-      "link": "https://arjunbajaj.com/roc-is-sans-io/"
-    },
-    {
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records"
-    },
-    {
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+    },
+    {
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness"
+    },
+    {
+      "title": "Roc is sans-io",
+      "link": "https://arjunbajaj.com/roc-is-sans-io/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -5.0,
-    "label": "Overcast ",
+    "now_c": -7.0,
+    "label": "Partly Cloudy ",
     "wind_kmh": 4.0,
     "days": [
       {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-25T00:05:02.481791+00:00"
+  "timestamp": "2026-12-25T01:04:49.546970+00:00"
 }
