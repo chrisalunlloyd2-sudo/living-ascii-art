@@ -13,16 +13,16 @@
       "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
     },
     {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "link": "https://calif.io/research/airdrop"
+    },
+    {
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
     },
     {
       "title": "Roc is sans-io",
       "link": "https://arjunbajaj.com/roc-is-sans-io/"
-    },
-    {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "link": "https://calif.io/research/airdrop"
     },
     {
       "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
@@ -269,10 +269,10 @@
   "walkthroughs": [],
   "daily_flex": {
     "type": "stats",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "title": "Kernel // Live Stats Board",
     "description": "Programmatic flex: live BDI-FSM fleet stats rendered as ASCII, pulled from the real agent state. No static sine wave - this board reads what the fleet actually did.",
-    "seed": 20261224,
+    "seed": 20261225,
     "vote_options": [
       "ascii_sine",
       "fractal_tree",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-24T23:05:32.971830+00:00"
+  "timestamp": "2026-12-25T00:05:02.481791+00:00"
 }
