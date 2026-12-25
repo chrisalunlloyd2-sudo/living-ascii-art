@@ -29,14 +29,14 @@
       "link": "https://calif.io/research/airdrop"
     },
     {
-      "title": "Evenlab, a new color space",
-      "link": "https://meetevenlab.vercel.app/"
+      "title": "Tell HN: Merry Christmas",
+      "link": "https://news.ycombinator.com/item?id=51039205"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -6.0,
-    "label": "Partly Cloudy ",
+    "now_c": -7.0,
+    "label": "Clear ",
     "wind_kmh": 12.0,
     "days": [
       {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-25T09:57:17.311948+00:00"
+  "timestamp": "2026-12-25T10:48:04.882008+00:00"
 }
