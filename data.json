@@ -9,10 +9,6 @@
       "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
     },
     {
-      "title": "/visualize (open-source skill to visualize anything)",
-      "link": "https://aaryan1524.github.io/Visualize/"
-    },
-    {
       "title": "Inference Cooperative",
       "link": "https://docs.inference.coop/"
     },
@@ -21,23 +17,27 @@
       "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
     },
     {
-      "title": "Post-Millennium Problem 1",
-      "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/"
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox"
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51053147"
     },
     {
       "title": "World's largest telescope dome perform its first half-turn",
       "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912"
     },
     {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "link": "https://github.com/daedlock/hyperbox"
+      "title": "Post-Millennium Problem 1",
+      "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -5.0,
     "label": "Sunny",
-    "wind_kmh": 6.0,
+    "wind_kmh": 8.0,
     "days": [
       {
         "date": "2026-12-25",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-25T22:05:07.339190+00:00"
+  "timestamp": "2026-12-25T23:04:43.532924+00:00"
 }
