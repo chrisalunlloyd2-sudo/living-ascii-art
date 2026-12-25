@@ -21,23 +21,23 @@
       "link": "https://japan.kfc.co.jp/news_release/8208"
     },
     {
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "link": "https://twitter.com/ky__zo/status/2136193907243286847"
-    },
-    {
       "title": "France suspends online fine payments after ANSSI confirms compromise",
       "link": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended"
     },
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+      "title": "Show HN: Kiri \u2013 macOS text editor with SSH, GB files, and live Markdown preview",
+      "link": "https://github.com/ErikHellman/kiri/"
+    },
+    {
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "link": "https://twitter.com/ky__zo/status/2136193907243286847"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -9.0,
-    "label": "Partly Cloudy ",
-    "wind_kmh": 10.0,
+    "now_c": -8.0,
+    "label": "Sunny",
+    "wind_kmh": 9.0,
     "days": [
       {
         "date": "2026-12-25",
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-25T17:04:49.755038+00:00"
+  "timestamp": "2026-12-25T18:04:48.230560+00:00"
 }
