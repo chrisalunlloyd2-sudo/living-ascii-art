@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-25T02:16:25Z",
+  "generated_utc": "2026-12-25T03:04:28Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -39,7 +39,7 @@
         "port": 28954,
         "role": "llm",
         "alive": true,
-        "pid": 4492,
+        "pid": 14860,
         "health": "",
         "via": "127.0.0.1"
       },
@@ -58,7 +58,7 @@
         "role": "vitals",
         "alive": true,
         "pid": 10140,
-        "health": "404-alive",
+        "health": "no-resp",
         "via": "100.126.6.101"
       },
       {
@@ -306,6 +306,12 @@
   ],
   "proofs": [
     {
+      "ts": "2026-12-24T19:51:28",
+      "title": "fail",
+      "hash": "5da888c8f936",
+      "status": ""
+    },
+    {
       "ts": "2026-12-24T17:50:26",
       "title": "recover",
       "hash": "cd937bb75f5b",
@@ -418,12 +424,6 @@
       "title": "fail",
       "hash": "39204023eda7",
       "status": ""
-    },
-    {
-      "ts": "2026-12-13T16:09:00",
-      "title": "CORRECTS 16:06:57 row: compactor/graduation were NEVER down after the wedge window",
-      "hash": "89ad7d8fccde",
-      "status": "restored"
     }
   ],
   "counts": {
