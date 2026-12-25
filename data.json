@@ -9,28 +9,28 @@
       "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
     },
     {
-      "title": "Inference Cooperative",
-      "link": "https://docs.inference.coop/"
+      "title": "/visualize (open-source skill to visualize anything)",
+      "link": "https://aaryan1524.github.io/Visualize/"
     },
     {
-      "title": "Found a backdoor on my NixOS laptop",
-      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+      "title": "Inference Cooperative",
+      "link": "https://docs.inference.coop/"
     },
     {
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
     },
     {
-      "title": "The Grug Brained Developer (2022)",
-      "link": "https://grugbrain.dev/"
+      "title": "Post-Millennium Problem 1",
+      "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/"
     },
     {
-      "title": "Challenging projects every programmer should try (2019)",
-      "link": "https://austinhenley.com/blog/challengingprojects.html"
+      "title": "World's largest telescope dome perform its first half-turn",
+      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912"
     },
     {
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "link": "https://news.ycombinator.com/item?id=51050528"
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-25T21:04:49.842145+00:00"
+  "timestamp": "2026-12-25T22:05:07.339190+00:00"
 }
