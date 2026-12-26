@@ -5,8 +5,16 @@
       "link": "https://freenet.org/about/news/freenet-1-0/"
     },
     {
-      "title": "I Built a Ruby Compiler",
-      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+      "title": "150 Years of the Telephone",
+      "link": "https://spectrum.ieee.org/ieee-150-years-telephone"
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51053147"
+    },
+    {
+      "title": "End of an Era",
+      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
     },
     {
       "title": "Inference Cooperative",
@@ -17,20 +25,12 @@
       "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
     },
     {
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+    },
+    {
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "link": "https://github.com/daedlock/hyperbox"
-    },
-    {
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "link": "https://news.ycombinator.com/item?id=51053147"
-    },
-    {
-      "title": "World's largest telescope dome perform its first half-turn",
-      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912"
-    },
-    {
-      "title": "Post-Millennium Problem 1",
-      "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/"
     }
   ],
   "weather": {
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,17 +262,17 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
   "walkthroughs": [],
   "daily_flex": {
     "type": "stats",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "title": "Kernel // Live Stats Board",
     "description": "Programmatic flex: live BDI-FSM fleet stats rendered as ASCII, pulled from the real agent state. No static sine wave - this board reads what the fleet actually did.",
-    "seed": 20261225,
+    "seed": 20261226,
     "vote_options": [
       "ascii_sine",
       "fractal_tree",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-25T23:04:43.532924+00:00"
+  "timestamp": "2026-12-26T00:04:54.914582+00:00"
 }
