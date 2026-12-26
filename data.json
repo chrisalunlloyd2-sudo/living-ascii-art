@@ -5,20 +5,16 @@
       "link": "https://freenet.org/about/news/freenet-1-0/"
     },
     {
-      "title": "Bash is the only tool a coding agent needs",
-      "link": "https://ytimesy.com/blog/bash-only"
-    },
-    {
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "link": "https://news.ycombinator.com/item?id=51053147"
-    },
-    {
       "title": "Dolphin Progress Release 2612",
       "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/"
     },
     {
-      "title": "150 Years of the Telephone",
-      "link": "https://spectrum.ieee.org/ieee-150-years-telephone"
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51053147"
     },
     {
       "title": "Evil Attractor States in LLMs",
@@ -27,6 +23,10 @@
     {
       "title": "Inference Cooperative",
       "link": "https://docs.inference.coop/"
+    },
+    {
+      "title": "150 Years of the Telephone",
+      "link": "https://spectrum.ieee.org/ieee-150-years-telephone"
     },
     {
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-26T02:04:59.645221+00:00"
+  "timestamp": "2026-12-26T03:04:47.212097+00:00"
 }
