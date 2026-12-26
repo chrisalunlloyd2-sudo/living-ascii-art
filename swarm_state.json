@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-25T23:15:43Z",
+  "generated_utc": "2026-12-26T00:34:44Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -39,7 +39,7 @@
         "port": 28954,
         "role": "llm",
         "alive": true,
-        "pid": 4492,
+        "pid": 14860,
         "health": "",
         "via": "127.0.0.1"
       },
@@ -57,7 +57,7 @@
         "port": 9444,
         "role": "vitals",
         "alive": true,
-        "pid": 10972,
+        "pid": 3340,
         "health": "404-alive",
         "via": "100.126.6.101"
       },
