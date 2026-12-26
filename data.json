@@ -9,28 +9,28 @@
       "link": "https://github.com/MaxGramser/homeassistant_espscreen"
     },
     {
-      "title": "Freenet 1.0",
-      "link": "https://freenet.org/about/news/freenet-1-0/"
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "link": "https://twitter.com/Ansleysgarden/status/2135831753877016946"
     },
     {
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "link": "https://news.ycombinator.com/item?id=51053147"
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "link": "https://news.ycombinator.com/item?id=51061126"
+    },
+    {
+      "title": "Freenet 1.0",
+      "link": "https://freenet.org/about/news/freenet-1-0/"
     },
     {
       "title": "End of an Era",
       "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
     },
     {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51053147"
+    },
+    {
       "title": "Happy Eyeballs v3 in Firefox",
       "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00"
-    },
-    {
-      "title": "Lost our home in Georgia to eminent domain for a data center",
-      "link": "https://twitter.com/Ansleysgarden/status/2135831753877016946"
-    },
-    {
-      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-      "link": "https://9mothers.com/careers"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-26T14:04:54.457077+00:00"
+  "timestamp": "2026-12-26T15:04:59.531981+00:00"
 }
