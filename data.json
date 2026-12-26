@@ -9,42 +9,36 @@
       "link": "https://news.ycombinator.com/item?id=51053147"
     },
     {
-      "title": "Evil Attractor States in LLMs",
-      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
-    },
-    {
-      "title": "Inference Cooperative",
-      "link": "https://docs.inference.coop/"
-    },
-    {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
-    },
-    {
-      "title": "150 Years of the Telephone",
-      "link": "https://spectrum.ieee.org/ieee-150-years-telephone"
+      "title": "End of an Era",
+      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
     },
     {
       "title": "Thin NbP wires outperform copper in computer chips",
       "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
     },
     {
-      "title": "I Built a Ruby Compiler",
-      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+      "title": "Inference Cooperative",
+      "link": "https://docs.inference.coop/"
+    },
+    {
+      "title": "You Are Not Google",
+      "link": "https://thiesen.dev/posts/you-are-not-google/"
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
+    },
+    {
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "link": "https://github.com/rysana-os/ftlc"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -6.0,
+    "now_c": -5.0,
     "label": "Partly Cloudy ",
-    "wind_kmh": 10.0,
+    "wind_kmh": 14.0,
     "days": [
-      {
-        "date": "2026-12-25",
-        "label": "Sunny",
-        "high": -4.0,
-        "low": -9.0
-      },
       {
         "date": "2026-12-26",
         "label": "Partly Cloudy ",
@@ -56,6 +50,12 @@
         "label": "Sunny",
         "high": -1.0,
         "low": -7.0
+      },
+      {
+        "date": "2026-12-28",
+        "label": "Cloudy ",
+        "high": -0.0,
+        "low": -6.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-26T04:04:42.827903+00:00"
+  "timestamp": "2026-12-26T07:11:48.016331+00:00"
 }
