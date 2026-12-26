@@ -5,32 +5,32 @@
       "link": "https://freenet.org/about/news/freenet-1-0/"
     },
     {
-      "title": "150 Years of the Telephone",
-      "link": "https://spectrum.ieee.org/ieee-150-years-telephone"
-    },
-    {
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "link": "https://news.ycombinator.com/item?id=51053147"
     },
     {
-      "title": "End of an Era",
-      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
-    },
-    {
-      "title": "Inference Cooperative",
-      "link": "https://docs.inference.coop/"
+      "title": "150 Years of the Telephone",
+      "link": "https://spectrum.ieee.org/ieee-150-years-telephone"
     },
     {
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
     },
     {
-      "title": "I Built a Ruby Compiler",
-      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+      "title": "Inference Cooperative",
+      "link": "https://docs.inference.coop/"
     },
     {
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "link": "https://github.com/daedlock/hyperbox"
+    },
+    {
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+    },
+    {
+      "title": "World's largest telescope dome perform its first half-turn",
+      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912"
     }
   ],
   "weather": {
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "stale",
+    "status": "live",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "stale"
+    "swarm_status": "live"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-26T00:04:54.914582+00:00"
+  "timestamp": "2026-12-26T01:05:06.160324+00:00"
 }
