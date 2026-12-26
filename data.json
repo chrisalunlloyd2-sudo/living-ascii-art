@@ -1,36 +1,36 @@
 {
   "headlines": [
     {
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "link": "https://github.com/CyberTofue/Superintelligence-1"
+    },
+    {
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "link": "https://status.gem.com"
+    },
+    {
       "title": "Simpler, Faster, Alternative to Nix",
       "link": "https://namios.dev/#"
+    },
+    {
+      "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+      "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
     },
     {
       "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
       "link": "https://github.com/MaxGramser/homeassistant_espscreen"
     },
     {
-      "title": "Lost our home in Georgia to eminent domain for a data center",
-      "link": "https://twitter.com/Ansleysgarden/status/2135831753877016946"
-    },
-    {
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "link": "https://news.ycombinator.com/item?id=51061126"
+      "title": "Everyone is building something and no one is using anything",
+      "link": "https://news.ycombinator.com/item?id=51061881"
     },
     {
       "title": "Freenet 1.0",
       "link": "https://freenet.org/about/news/freenet-1-0/"
     },
     {
-      "title": "End of an Era",
-      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
-    },
-    {
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "link": "https://news.ycombinator.com/item?id=51053147"
-    },
-    {
-      "title": "Happy Eyeballs v3 in Firefox",
-      "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00"
+      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-26T15:04:59.531981+00:00"
+  "timestamp": "2026-12-26T16:04:47.550360+00:00"
 }
