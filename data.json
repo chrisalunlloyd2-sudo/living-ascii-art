@@ -5,39 +5,39 @@
       "link": "https://freenet.org/about/news/freenet-1-0/"
     },
     {
+      "title": "Bash is the only tool a coding agent needs",
+      "link": "https://ytimesy.com/blog/bash-only"
+    },
+    {
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "link": "https://news.ycombinator.com/item?id=51053147"
+    },
+    {
+      "title": "Dolphin Progress Release 2612",
+      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/"
     },
     {
       "title": "150 Years of the Telephone",
       "link": "https://spectrum.ieee.org/ieee-150-years-telephone"
     },
     {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
+      "title": "Evil Attractor States in LLMs",
+      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
     },
     {
       "title": "Inference Cooperative",
       "link": "https://docs.inference.coop/"
     },
     {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "link": "https://github.com/daedlock/hyperbox"
-    },
-    {
-      "title": "I Built a Ruby Compiler",
-      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
-    },
-    {
-      "title": "World's largest telescope dome perform its first half-turn",
-      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912"
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -5.0,
-    "label": "Sunny",
-    "wind_kmh": 8.0,
+    "now_c": -6.0,
+    "label": "Partly Cloudy ",
+    "wind_kmh": 10.0,
     "days": [
       {
         "date": "2026-12-25",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-26T01:05:06.160324+00:00"
+  "timestamp": "2026-12-26T02:04:59.645221+00:00"
 }
