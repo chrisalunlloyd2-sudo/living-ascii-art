@@ -1,60 +1,60 @@
 {
   "headlines": [
     {
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "link": "https://github.com/CyberTofue/Superintelligence-1"
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
     },
     {
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "link": "https://status.gem.com"
-    },
-    {
-      "title": "Simpler, Faster, Alternative to Nix",
-      "link": "https://namios.dev/#"
-    },
-    {
-      "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-      "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
-    },
-    {
-      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-      "link": "https://github.com/MaxGramser/homeassistant_espscreen"
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"
     },
     {
       "title": "Everyone is building something and no one is using anything",
       "link": "https://news.ycombinator.com/item?id=51061881"
     },
     {
-      "title": "Freenet 1.0",
-      "link": "https://freenet.org/about/news/freenet-1-0/"
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
     },
     {
-      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
+    },
+    {
+      "title": "Simpler, Faster, Alternative to Nix",
+      "link": "https://namios.dev/#"
+    },
+    {
+      "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
+      "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"
+    },
+    {
+      "title": "We Built the Saturn V",
+      "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -8.0,
+    "now_c": -6.0,
     "label": "Partly Cloudy ",
-    "wind_kmh": 8.0,
+    "wind_kmh": 12.0,
     "days": [
       {
         "date": "2026-12-26",
         "label": "Partly Cloudy ",
-        "high": -4.0,
-        "low": -9.0
+        "high": -3.0,
+        "low": -8.0
       },
       {
         "date": "2026-12-27",
-        "label": "Partly Cloudy ",
-        "high": -1.0,
-        "low": -7.0
+        "label": "Sunny",
+        "high": 0.0,
+        "low": -6.0
       },
       {
         "date": "2026-12-28",
-        "label": "Overcast ",
-        "high": 0.0,
+        "label": "Cloudy ",
+        "high": -0.0,
         "low": -6.0
       }
     ],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-26T16:04:47.550360+00:00"
+  "timestamp": "2026-12-26T19:41:41.916052+00:00"
 }
