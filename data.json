@@ -25,18 +25,18 @@
       "link": "https://events.ccc.de/congress/2026/infos/startpage.html"
     },
     {
-      "title": "Asahi Linux Progress Linux 7.4",
-      "link": "https://asahilinux.org/2026/12/progress-report-7-4/"
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
     },
     {
-      "title": "I spent 4 days trying to fake a human mouse",
-      "link": "https://sylvestre.dev/blog/human-mouse-movement"
+      "title": "Asahi Linux Progress Linux 7.4",
+      "link": "https://asahilinux.org/2026/12/progress-report-7-4/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -4.0,
-    "label": "Sunny",
+    "now_c": -2.0,
+    "label": "Partly Cloudy ",
     "wind_kmh": 13.0,
     "days": [
       {
@@ -47,15 +47,15 @@
       },
       {
         "date": "2026-12-28",
-        "label": "Cloudy ",
+        "label": "Overcast ",
         "high": -0.0,
         "low": -5.0
       },
       {
         "date": "2026-12-29",
         "label": "Partly Cloudy ",
-        "high": -1.0,
-        "low": -7.0
+        "high": 0.0,
+        "low": -5.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-27T19:05:06.541380+00:00"
+  "timestamp": "2026-12-27T20:05:04.318156+00:00"
 }
