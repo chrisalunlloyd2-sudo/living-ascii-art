@@ -21,16 +21,16 @@
       "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"
     },
     {
-      "title": "C/C++: Faster Than Light Compiler",
-      "link": "https://rysana.com/ftlc"
-    },
-    {
       "title": "The Art of the Holzhausen",
       "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html"
     },
     {
       "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
       "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
+    },
+    {
+      "title": "C/C++: Faster Than Light Compiler",
+      "link": "https://rysana.com/ftlc"
     }
   ],
   "weather": {
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-27T01:05:02.832399+00:00"
+  "timestamp": "2026-12-27T02:04:49.338831+00:00"
 }
