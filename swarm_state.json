@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-27T13:49:49Z",
+  "generated_utc": "2026-12-27T14:05:35Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -20,10 +20,10 @@
         "name": "moe_server",
         "port": 8765,
         "role": "moe",
-        "alive": false,
-        "pid": null,
+        "alive": true,
+        "pid": 56528,
         "health": "",
-        "via": ""
+        "via": "127.0.0.1"
       },
       {
         "name": "wave_server",
@@ -112,6 +112,10 @@
     {
       "ts": "2026-12-27T13:49:49Z",
       "up": 6
+    },
+    {
+      "ts": "2026-12-27T14:05:35Z",
+      "up": 7
     }
   ],
   "seats": [
@@ -177,6 +181,16 @@
     }
   ],
   "blocks": [
+    {
+      "title": "vital moe_server back UP",
+      "kind": "transition",
+      "agent": "swarm_pages_courier",
+      "ts": "2026-12-27T14:05:35Z",
+      "hash": "b03da6020de7",
+      "status": "auto",
+      "detail": "moe_server :8765 via 127.0.0.1 -> up",
+      "ref": "supervisor.py run"
+    },
     {
       "title": "vital moe_server DOWN",
       "kind": "transition",
@@ -441,9 +455,9 @@
     }
   ],
   "counts": {
-    "vital_up": 6,
+    "vital_up": 7,
     "vital_total": 7,
-    "blocks_total": 14,
-    "blocks_last_24h": 1
+    "blocks_total": 15,
+    "blocks_last_24h": 2
   }
 }
