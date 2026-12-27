@@ -13,8 +13,8 @@
       "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/"
     },
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      "title": "Agents write code faster than your pipeline can check it",
+      "link": "https://www.hackersandwizards.dev/blog/2026/verification-levels/"
     },
     {
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
@@ -25,12 +25,12 @@
       "link": "https://sylvestre.dev/blog/human-mouse-movement"
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "link": "https://www.nippon.com/en/articles/-/58275"
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone"
     },
     {
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "link": "https://www.nippon.com/en/articles/-/58275"
     }
   ],
   "weather": {
@@ -251,10 +251,10 @@
     "schema": 1,
     "status": "live",
     "counts": {
-      "vital_up": 7,
+      "vital_up": 6,
       "vital_total": 7,
-      "blocks_total": 13,
-      "blocks_last_24h": 0
+      "blocks_total": 14,
+      "blocks_last_24h": 1
     },
     "courier": "swarm_pages_courier"
   },
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-27T13:39:02.889798+00:00"
+  "timestamp": "2026-12-27T14:05:18.627253+00:00"
 }
