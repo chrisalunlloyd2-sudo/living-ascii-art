@@ -5,12 +5,12 @@
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
     },
     {
-      "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
-      "link": "https://ukpirateradio.co.uk/"
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
     },
     {
-      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
-      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
+      "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+      "link": "https://ukpirateradio.co.uk/"
     },
     {
       "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
@@ -25,8 +25,8 @@
       "link": "https://rysana.com/ftlc"
     },
     {
-      "title": "Embrace the suck",
-      "link": "https://arslan.io/2026/12/25/embrace-the-suck/"
+      "title": "The Art of the Holzhausen",
+      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html"
     },
     {
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
@@ -37,7 +37,7 @@
     "place": "Edmonton, AB",
     "now_c": -3.0,
     "label": "Overcast ",
-    "wind_kmh": 17.0,
+    "wind_kmh": 18.0,
     "days": [
       {
         "date": "2026-12-26",
@@ -269,10 +269,10 @@
   "walkthroughs": [],
   "daily_flex": {
     "type": "stats",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "title": "Kernel // Live Stats Board",
     "description": "Programmatic flex: live BDI-FSM fleet stats rendered as ASCII, pulled from the real agent state. No static sine wave - this board reads what the fleet actually did.",
-    "seed": 20261226,
+    "seed": 20261227,
     "vote_options": [
       "ascii_sine",
       "fractal_tree",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-26T23:05:04.227457+00:00"
+  "timestamp": "2026-12-27T00:05:13.420016+00:00"
 }
