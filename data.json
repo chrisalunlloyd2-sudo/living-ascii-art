@@ -9,16 +9,20 @@
       "link": "http://chunkofcoal.com/posts/gpu-json/"
     },
     {
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
-    },
-    {
       "title": "Everything I know about arithmetic tensor geometry",
       "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html"
     },
     {
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    },
+    {
       "title": "New Collision Attacks on SHA-512",
       "link": "https://eprint.iacr.org/2026/3595"
+    },
+    {
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028"
     },
     {
       "title": "Model_Citizens: 40th Chaos Communication Congress",
@@ -27,17 +31,13 @@
     {
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "link": "https://tinyapps.org/"
-    },
-    {
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -2.0,
     "label": "Partly Cloudy ",
-    "wind_kmh": 13.0,
+    "wind_kmh": 9.0,
     "days": [
       {
         "date": "2026-12-27",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-27T21:45:37.324513+00:00"
+  "timestamp": "2026-12-27T23:04:43.921206+00:00"
 }
