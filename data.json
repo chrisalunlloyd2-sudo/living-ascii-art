@@ -1,36 +1,36 @@
 {
   "headlines": [
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "link": "http://chunkofcoal.com/posts/gpu-json/"
-    },
-    {
       "title": "Pulling Up the Ladder, Locking Down the Future",
       "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "link": "http://chunkofcoal.com/posts/gpu-json/"
     },
     {
       "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
       "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
     },
     {
-      "title": "New Collision Attacks on SHA-512",
-      "link": "https://eprint.iacr.org/2026/3595"
+      "title": "Everything I know about arithmetic tensor geometry",
+      "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html"
     },
     {
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "link": "https://tinyapps.org/"
+      "title": "New Collision Attacks on SHA-512",
+      "link": "https://eprint.iacr.org/2026/3595"
     },
     {
       "title": "Model_Citizens: 40th Chaos Communication Congress",
       "link": "https://events.ccc.de/congress/2026/infos/startpage.html"
     },
     {
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "link": "https://tinyapps.org/"
     },
     {
-      "title": "Asahi Linux Progress Linux 7.4",
-      "link": "https://asahilinux.org/2026/12/progress-report-7-4/"
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-27T20:05:04.318156+00:00"
+  "timestamp": "2026-12-27T21:45:37.324513+00:00"
 }
