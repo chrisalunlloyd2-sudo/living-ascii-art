@@ -1,12 +1,20 @@
 {
   "headlines": [
     {
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "link": "https://eprint.iacr.org/2026/3595"
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "link": "http://chunkofcoal.com/posts/gpu-json/"
+    },
+    {
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
     },
     {
       "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
       "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    },
+    {
+      "title": "New Collision Attacks on SHA-512",
+      "link": "https://eprint.iacr.org/2026/3595"
     },
     {
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
@@ -21,23 +29,15 @@
       "link": "https://asahilinux.org/2026/12/progress-report-7-4/"
     },
     {
-      "title": "He was one of the World's most wanted men. So he bought a west African country",
-      "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone"
-    },
-    {
       "title": "I spent 4 days trying to fake a human mouse",
       "link": "https://sylvestre.dev/blog/human-mouse-movement"
-    },
-    {
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "link": "https://github.com/LewisOrton/tailremote"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -6.0,
-    "label": "Partly Cloudy ",
-    "wind_kmh": 11.0,
+    "now_c": -4.0,
+    "label": "Sunny",
+    "wind_kmh": 13.0,
     "days": [
       {
         "date": "2026-12-27",
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "stale",
+    "status": "live",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "stale"
+    "swarm_status": "live"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-27T17:04:44.822334+00:00"
+  "timestamp": "2026-12-27T19:05:06.541380+00:00"
 }
