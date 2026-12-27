@@ -21,23 +21,23 @@
       "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
     },
     {
+      "title": "I spent 4 days trying to fake a human mouse",
+      "link": "https://sylvestre.dev/blog/human-mouse-movement"
+    },
+    {
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "link": "https://www.nippon.com/en/articles/-/58275"
     },
     {
       "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
       "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
-    },
-    {
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "link": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -6.0,
-    "label": "Overcast ",
-    "wind_kmh": 9.0,
+    "now_c": -5.0,
+    "label": "Partly Cloudy ",
+    "wind_kmh": 12.0,
     "days": [
       {
         "date": "2026-12-27",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-27T11:32:30.578316+00:00"
+  "timestamp": "2026-12-27T13:39:02.889798+00:00"
 }
