@@ -1,7 +1,15 @@
 {
   "headlines": [
     {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "link": "https://axxzywastaken.github.io/aurora-feed/"
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "link": "https://status.ansible.community"
+    },
+    {
+      "title": "Pulling up the ladder, locking down the future",
       "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
     },
     {
@@ -9,28 +17,20 @@
       "link": "http://chunkofcoal.com/posts/gpu-json/"
     },
     {
-      "title": "Everything I know about arithmetic tensor geometry",
-      "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html"
-    },
-    {
       "title": "New Collision Attacks on SHA-512",
       "link": "https://eprint.iacr.org/2026/3595"
     },
     {
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "link": "https://echo.ls/smb1-ace/"
     },
     {
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "link": "https://tinyapps.org/"
+      "title": "Everything I know about arithmetic tensor geometry",
+      "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html"
     },
     {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "link": "https://events.ccc.de/congress/2026/infos/startpage.html"
-    },
-    {
-      "title": "Everything Wrong With Anubis's default configuration",
-      "link": "https://hackerdude.tech/vault/Anubis/"
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-28T01:04:49.511568+00:00"
+  "timestamp": "2026-12-28T02:04:54.833546+00:00"
 }
