@@ -1,61 +1,61 @@
 {
   "headlines": [
     {
+      "title": "OpenSSH 10.7 Released",
+      "link": "https://www.openssh.org/releasenotes.html"
+    },
+    {
+      "title": "I'm Exhausted",
+      "link": "https://news.ycombinator.com/item?id=51083345"
+    },
+    {
+      "title": "SomebodyGPT \u2013 Humans Replace AI",
+      "link": "https://somebodygpt.com/"
+    },
+    {
+      "title": "Writing Leads to Thinking",
+      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
+    },
+    {
       "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
       "link": "https://axxzywastaken.github.io/aurora-feed/"
     },
     {
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "link": "https://status.ansible.community"
+      "title": "NetHack 5.0.1",
+      "link": "https://www.nethack.org/common/index.html"
     },
     {
-      "title": "Pulling up the ladder, locking down the future",
-      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+      "title": "I Give Up on Games",
+      "link": "https://ivysly.com/blog/i-give-up-on-games"
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "link": "http://chunkofcoal.com/posts/gpu-json/"
-    },
-    {
-      "title": "New Collision Attacks on SHA-512",
-      "link": "https://eprint.iacr.org/2026/3595"
-    },
-    {
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "link": "https://echo.ls/smb1-ace/"
-    },
-    {
-      "title": "Everything I know about arithmetic tensor geometry",
-      "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html"
-    },
-    {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+      "title": "Joining Thinking Machines",
+      "link": "https://www.andyrdt.com/posts/joining-thinking-machines"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -4.0,
     "label": "Cloudy ",
-    "wind_kmh": 8.0,
+    "wind_kmh": 17.0,
     "days": [
-      {
-        "date": "2026-12-27",
-        "label": "Sunny",
-        "high": -1.0,
-        "low": -6.0
-      },
       {
         "date": "2026-12-28",
         "label": "Overcast ",
-        "high": -0.0,
+        "high": -1.0,
         "low": -5.0
       },
       {
         "date": "2026-12-29",
         "label": "Partly Cloudy ",
-        "high": 0.0,
+        "high": -0.0,
         "low": -5.0
+      },
+      {
+        "date": "2026-12-30",
+        "label": "Overcast ",
+        "high": -3.0,
+        "low": -7.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-28T02:04:54.833546+00:00"
+  "timestamp": "2026-12-28T13:54:04.219231+00:00"
 }
