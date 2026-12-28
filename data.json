@@ -1,6 +1,18 @@
 {
   "headlines": [
     {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+    },
+    {
+      "title": "Time to DeClaude",
+      "link": "https://de-claude.net/"
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+    },
+    {
       "title": "Claymation with Three.js",
       "link": "https://github.com/fournarin/claymation"
     },
@@ -9,53 +21,41 @@
       "link": "https://lava.security/blog/ansible-galaxy-compromise"
     },
     {
-      "title": "What Will Enter the Public Domain in 2027?",
-      "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+      "title": "Check if Claude's trojan ran on your device",
+      "link": "https://github.com/LayoutXML/Umber-Finch-check"
     },
     {
-      "title": "I am still not convinced",
-      "link": "https://news.ycombinator.com/item?id=51092820"
+      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "link": "https://lamaterial.com/p/x2-six-flags-investigation"
     },
     {
       "title": "OpenSSH 10.7",
       "link": "https://www.openssh.org/releasenotes.html"
-    },
-    {
-      "title": "QBasically",
-      "link": "https://www.qbasically.com/"
-    },
-    {
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
-    },
-    {
-      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
-      "link": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -2.0,
-    "label": "Overcast ",
+    "now_c": -1.0,
+    "label": "Cloudy ",
     "wind_kmh": 17.0,
     "days": [
       {
         "date": "2026-12-28",
-        "label": "Overcast ",
-        "high": -0.0,
+        "label": "Cloudy ",
+        "high": 0.0,
         "low": -5.0
       },
       {
         "date": "2026-12-29",
         "label": "Partly Cloudy ",
-        "high": -0.0,
-        "low": -5.0
+        "high": 1.0,
+        "low": -4.0
       },
       {
         "date": "2026-12-30",
         "label": "Overcast ",
         "high": -2.0,
-        "low": -8.0
+        "low": -6.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-28T20:05:01.675021+00:00"
+  "timestamp": "2026-12-28T21:05:10.954948+00:00"
 }
