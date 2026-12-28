@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-28T14:04:47Z",
+  "generated_utc": "2026-12-28T14:21:53Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -362,6 +362,12 @@
   ],
   "proofs": [
     {
+      "ts": "2026-12-28T07:04:41",
+      "title": "recover",
+      "hash": "8007cc6e3604",
+      "status": ""
+    },
+    {
       "ts": "2026-12-28T02:54:28",
       "title": "fail",
       "hash": "2501aca5a9d1",
@@ -473,12 +479,6 @@
       "ts": "2026-12-21T05:14:15",
       "title": "recover",
       "hash": "a490102e59b4",
-      "status": ""
-    },
-    {
-      "ts": "2026-12-21T03:09:04",
-      "title": "fail",
-      "hash": "d481f29dcc76",
       "status": ""
     }
   ],
