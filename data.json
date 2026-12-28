@@ -1,12 +1,16 @@
 {
   "headlines": [
     {
+      "title": "Time to DeClaude",
+      "link": "https://de-claude.net/"
+    },
+    {
       "title": "Linux man-pages are no longer maintained due to lack of funding",
       "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
     },
     {
-      "title": "Time to DeClaude",
-      "link": "https://de-claude.net/"
+      "title": "Check if Claude's trojan ran on your device",
+      "link": "https://github.com/LayoutXML/Umber-Finch-check"
     },
     {
       "title": "What will enter the public domain in 2027?",
@@ -21,16 +25,12 @@
       "link": "https://lava.security/blog/ansible-galaxy-compromise"
     },
     {
-      "title": "Check if Claude's trojan ran on your device",
-      "link": "https://github.com/LayoutXML/Umber-Finch-check"
-    },
-    {
       "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
       "link": "https://lamaterial.com/p/x2-six-flags-investigation"
     },
     {
-      "title": "OpenSSH 10.7",
-      "link": "https://www.openssh.org/releasenotes.html"
+      "title": "The Mind of a DeepSeek Engineer",
+      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-28T21:05:10.954948+00:00"
+  "timestamp": "2026-12-28T22:04:43.194706+00:00"
 }
