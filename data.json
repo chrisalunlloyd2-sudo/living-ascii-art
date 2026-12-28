@@ -29,15 +29,15 @@
       "link": "https://events.ccc.de/congress/2026/infos/startpage.html"
     },
     {
-      "title": "MASS: Music Assistant Shelf Selector",
-      "link": "https://beyondtheveg.co.uk/mass/"
+      "title": "Everything Wrong With Anubis's default configuration",
+      "link": "https://hackerdude.tech/vault/Anubis/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -2.0,
-    "label": "Partly Cloudy ",
-    "wind_kmh": 9.0,
+    "now_c": -4.0,
+    "label": "Cloudy ",
+    "wind_kmh": 8.0,
     "days": [
       {
         "date": "2026-12-27",
@@ -253,7 +253,7 @@
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
-      "blocks_total": 15,
+      "blocks_total": 17,
       "blocks_last_24h": 2
     },
     "courier": "swarm_pages_courier"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-28T00:05:19.548079+00:00"
+  "timestamp": "2026-12-28T01:04:49.511568+00:00"
 }
