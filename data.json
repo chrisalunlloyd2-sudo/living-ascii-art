@@ -9,8 +9,20 @@
       "link": "https://lava.security/blog/ansible-galaxy-compromise"
     },
     {
+      "title": "What Will Enter the Public Domain in 2027?",
+      "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+    },
+    {
+      "title": "I am still not convinced",
+      "link": "https://news.ycombinator.com/item?id=51092820"
+    },
+    {
       "title": "OpenSSH 10.7",
       "link": "https://www.openssh.org/releasenotes.html"
+    },
+    {
+      "title": "QBasically",
+      "link": "https://www.qbasically.com/"
     },
     {
       "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
@@ -19,18 +31,6 @@
     {
       "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
       "link": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
-    },
-    {
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "link": "https://twitter.com/centendwiz/status/2137249654743941211"
-    },
-    {
-      "title": "QBasically",
-      "link": "https://www.qbasically.com/"
-    },
-    {
-      "title": "Writing Leads to Thinking",
-      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-28T19:04:37.991669+00:00"
+  "timestamp": "2026-12-28T20:05:01.675021+00:00"
 }
