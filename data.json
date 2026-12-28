@@ -17,32 +17,32 @@
       "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
     },
     {
-      "title": "Writing Leads to Thinking",
-      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
-    },
-    {
       "title": "Anthropic is stealing researchers' work worldwide\u2013and banning their accounts",
       "link": "https://twitter.com/centendwiz/status/2137249654743941211"
     },
     {
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "link": "https://fastapi.tiangolo.com/tutorial/mcp/"
-    },
-    {
       "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
       "link": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+    },
+    {
+      "title": "Writing Leads to Thinking",
+      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
+    },
+    {
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "link": "https://fastapi.tiangolo.com/tutorial/mcp/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -4.0,
-    "label": "Cloudy ",
+    "label": "Partly Cloudy ",
     "wind_kmh": 17.0,
     "days": [
       {
         "date": "2026-12-28",
         "label": "Overcast ",
-        "high": -1.0,
+        "high": -0.0,
         "low": -5.0
       },
       {
@@ -54,8 +54,8 @@
       {
         "date": "2026-12-30",
         "label": "Overcast ",
-        "high": -3.0,
-        "low": -7.0
+        "high": -2.0,
+        "low": -8.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-28T15:05:27.079237+00:00"
+  "timestamp": "2026-12-28T16:04:51.987902+00:00"
 }
