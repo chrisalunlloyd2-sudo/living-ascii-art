@@ -1,8 +1,16 @@
 {
   "headlines": [
     {
+      "title": "Claymation with Three.js",
+      "link": "https://github.com/fournarin/claymation"
+    },
+    {
       "title": "OpenSSH 10.7",
       "link": "https://www.openssh.org/releasenotes.html"
+    },
+    {
+      "title": "Major Breach of Ansible's Official Registry",
+      "link": "https://lava.security/blog/ansible-galaxy-compromise"
     },
     {
       "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
@@ -23,14 +31,6 @@
     {
       "title": "Magic the Gathering and D&D staff have unionized",
       "link": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory"
-    },
-    {
-      "title": "Writing Leads to Thinking",
-      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
-    },
-    {
-      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
-      "link": "https://axxzywastaken.github.io/aurora-feed/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-28T17:04:58.147251+00:00"
+  "timestamp": "2026-12-28T18:05:02.218375+00:00"
 }
