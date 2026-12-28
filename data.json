@@ -13,24 +13,24 @@
       "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html"
     },
     {
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
-    },
-    {
       "title": "New Collision Attacks on SHA-512",
       "link": "https://eprint.iacr.org/2026/3595"
     },
     {
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028"
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "link": "https://tinyapps.org/"
     },
     {
       "title": "Model_Citizens: 40th Chaos Communication Congress",
       "link": "https://events.ccc.de/congress/2026/infos/startpage.html"
     },
     {
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "link": "https://tinyapps.org/"
+      "title": "MASS: Music Assistant Shelf Selector",
+      "link": "https://beyondtheveg.co.uk/mass/"
     }
   ],
   "weather": {
@@ -269,10 +269,10 @@
   "walkthroughs": [],
   "daily_flex": {
     "type": "stats",
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "title": "Kernel // Live Stats Board",
     "description": "Programmatic flex: live BDI-FSM fleet stats rendered as ASCII, pulled from the real agent state. No static sine wave - this board reads what the fleet actually did.",
-    "seed": 20261227,
+    "seed": 20261228,
     "vote_options": [
       "ascii_sine",
       "fractal_tree",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-27T23:04:43.921206+00:00"
+  "timestamp": "2026-12-28T00:05:19.548079+00:00"
 }
