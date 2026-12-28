@@ -1,5 +1,15 @@
 [
   {
+    "title": "vital moe_server DOWN",
+    "kind": "transition",
+    "agent": "swarm_pages_courier",
+    "ts": "2026-12-28T00:28:32Z",
+    "hash": "daccccbe17ec",
+    "status": "auto",
+    "detail": "moe_server :8765 via  -> down",
+    "ref": "supervisor.py run"
+  },
+  {
     "title": "vital moe_server back UP",
     "kind": "transition",
     "agent": "swarm_pages_courier",
