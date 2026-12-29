@@ -9,8 +9,16 @@
       "link": "https://github.com/simeronAI/marlin"
     },
     {
+      "title": "Europe's Electricity, Live",
+      "link": "https://380kv.eu/"
+    },
+    {
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    },
+    {
+      "title": "Building language models from scratch [video]",
+      "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
     },
     {
       "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
@@ -23,14 +31,6 @@
     {
       "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
       "link": "https://twitter.com/dennisivy11/status/2137618379943084101"
-    },
-    {
-      "title": "Times the US military tried to shoot down the planet Venus",
-      "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
-    },
-    {
-      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-29T17:05:21.198334+00:00"
+  "timestamp": "2026-12-29T18:05:02.104656+00:00"
 }
