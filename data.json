@@ -1,16 +1,24 @@
 {
   "headlines": [
     {
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
     },
     {
-      "title": "Those times the US military tried to shoot down the planet Venus",
-      "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "link": "https://github.com/constantterm/gln/tree/main"
     },
     {
       "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
       "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    },
+    {
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
     },
     {
       "title": "Removing a fraud prevention test from Claude",
@@ -23,20 +31,12 @@
     {
       "title": "OpenRouter for Uncensored Models",
       "link": "https://openuncensored.com"
-    },
-    {
-      "title": "Langlands reciprocity for GL\u2099 over number fields and Grand Riemann Hypothesis",
-      "link": "https://github.com/constantterm/gln"
-    },
-    {
-      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-      "link": "https://github.com/ReBIOS-Project/ReBIOS"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -9.0,
-    "label": "Clear",
+    "now_c": -10.0,
+    "label": "Partly cloudy",
     "wind_kmh": 4.0,
     "days": [
       {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-29T14:04:48.871783+00:00"
+  "timestamp": "2026-12-29T15:05:34.408622+00:00"
 }
