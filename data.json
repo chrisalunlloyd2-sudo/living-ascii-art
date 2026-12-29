@@ -9,28 +9,28 @@
       "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
     },
     {
-      "title": "Removing a fraud prevention test from Claude",
-      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
     },
     {
-      "title": "OpenRouter for Uncensored Models",
-      "link": "https://openuncensored.com"
+      "title": "Removing a fraud prevention test from Claude",
+      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
     },
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
     },
     {
-      "title": "The Mind of a DeepSeek Engineer",
-      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+      "title": "OpenRouter for Uncensored Models",
+      "link": "https://openuncensored.com"
+    },
+    {
+      "title": "Langlands reciprocity for GL\u2099 over number fields and Grand Riemann Hypothesis",
+      "link": "https://github.com/constantterm/gln"
     },
     {
       "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
       "link": "https://github.com/ReBIOS-Project/ReBIOS"
-    },
-    {
-      "title": "Claymation with Three.js",
-      "link": "https://github.com/fournarin/claymation"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-29T13:06:05.260368+00:00"
+  "timestamp": "2026-12-29T14:04:48.871783+00:00"
 }
