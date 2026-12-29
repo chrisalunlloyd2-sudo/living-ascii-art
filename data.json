@@ -1,12 +1,16 @@
 {
   "headlines": [
     {
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "title": "Unauthorized exfiltration from a testing environment",
       "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
       "title": "Europe's Electricity, Live",
       "link": "https://380kv.eu/"
+    },
+    {
+      "title": "SBCL 2.7.0 Released",
+      "link": "https://sbcl.org/news.html#2.7.0"
     },
     {
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
@@ -25,19 +29,15 @@
       "link": "https://github.com/kpdyer/dualcoll"
     },
     {
-      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
-      "link": "https://kantiai.com/"
-    },
-    {
-      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-      "link": "https://github.com/constantterm/gln"
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "link": "https://osano.ai/words/anthropic-is-evil"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -10.0,
+    "now_c": -6.0,
     "label": "Sunny",
-    "wind_kmh": 5.0,
+    "wind_kmh": 6.0,
     "days": [
       {
         "date": "2026-12-29",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-29T19:05:08.035733+00:00"
+  "timestamp": "2026-12-29T20:05:26.654720+00:00"
 }
