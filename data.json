@@ -17,27 +17,27 @@
       "link": "https://edison-land.github.io/fraude/?lang=en"
     },
     {
-      "title": "What will enter the public domain in 2027?",
-      "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "link": "https://www.petervijeh.com/projects/cuba-strike"
     },
     {
       "title": "Claymation with Three.js",
       "link": "https://github.com/fournarin/claymation"
     },
     {
-      "title": "Major breach of Ansible's official registry",
-      "link": "https://lava.security/blog/ansible-galaxy-compromise"
+      "title": "What will enter the public domain in 2027?",
+      "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
     },
     {
-      "title": "The Mind of a DeepSeek Engineer",
-      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+      "title": "Major breach of Ansible's official registry",
+      "link": "https://lava.security/blog/ansible-galaxy-compromise"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -1.0,
-    "label": "Cloudy ",
-    "wind_kmh": 17.0,
+    "label": "Cloudy",
+    "wind_kmh": 15.0,
     "days": [
       {
         "date": "2026-12-28",
@@ -269,10 +269,10 @@
   "walkthroughs": [],
   "daily_flex": {
     "type": "stats",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "title": "Kernel // Live Stats Board",
     "description": "Programmatic flex: live BDI-FSM fleet stats rendered as ASCII, pulled from the real agent state. No static sine wave - this board reads what the fleet actually did.",
-    "seed": 20261228,
+    "seed": 20261229,
     "vote_options": [
       "ascii_sine",
       "fractal_tree",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-28T23:07:15.379324+00:00"
+  "timestamp": "2026-12-29T00:04:48.637939+00:00"
 }
