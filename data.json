@@ -5,12 +5,12 @@
       "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "link": "https://github.com/simeronAI/marlin"
-    },
-    {
       "title": "Europe's Electricity, Live",
       "link": "https://380kv.eu/"
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "link": "https://github.com/simeronAI/marlin"
     },
     {
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
@@ -21,16 +21,16 @@
       "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
     },
     {
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "link": "https://github.com/kpdyer/dualcoll"
+    },
+    {
       "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
       "link": "https://kantiai.com/"
     },
     {
       "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
       "link": "https://github.com/constantterm/gln"
-    },
-    {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "link": "https://twitter.com/dennisivy11/status/2137618379943084101"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-29T18:05:02.104656+00:00"
+  "timestamp": "2026-12-29T19:05:08.035733+00:00"
 }
