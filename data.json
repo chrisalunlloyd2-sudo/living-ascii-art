@@ -13,24 +13,24 @@
       "link": "https://github.com/constantterm/gln/tree/main"
     },
     {
+      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
+      "link": "https://kantiai.com/"
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "link": "https://github.com/simeronAI/marlin"
+    },
+    {
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "link": "https://twitter.com/dennisivy11/status/2137618379943084101"
+    },
+    {
       "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
       "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
     },
     {
       "title": "Those times the US military tried to shoot down the planet Venus",
       "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
-    },
-    {
-      "title": "Removing a fraud prevention test from Claude",
-      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-    },
-    {
-      "title": "OpenRouter for Uncensored Models",
-      "link": "https://openuncensored.com"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-29T15:05:34.408622+00:00"
+  "timestamp": "2026-12-29T16:05:06.298911+00:00"
 }
