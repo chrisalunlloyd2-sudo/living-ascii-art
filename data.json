@@ -1,26 +1,6 @@
 {
   "headlines": [
     {
-      "title": "Time to DeClaude",
-      "link": "https://de-claude.net/"
-    },
-    {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
-    },
-    {
-      "title": "Check if Claude's trojan ran on your device",
-      "link": "https://github.com/LayoutXML/Umber-Finch-check"
-    },
-    {
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "link": "https://www.petervijeh.com/projects/cuba-strike"
-    },
-    {
-      "title": "Fraude \u2013 Anthropic Wall of Shame",
-      "link": "https://edison-land.github.io/fraude/?lang=en"
-    },
-    {
       "title": "Claymation with Three.js",
       "link": "https://github.com/fournarin/claymation"
     },
@@ -29,15 +9,35 @@
       "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
     },
     {
+      "title": "Springer Nature websites offline for days after cyberattack",
+      "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
+    },
+    {
+      "title": "Time to DeClaude",
+      "link": "https://de-claude.net/"
+    },
+    {
       "title": "Major breach of Ansible's official registry",
       "link": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "link": "https://github.com/LayoutXML/Umber-Finch-check"
+    },
+    {
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -1.0,
-    "label": "Cloudy",
-    "wind_kmh": 15.0,
+    "now_c": -6.0,
+    "label": "Clear",
+    "wind_kmh": 13.0,
     "days": [
       {
         "date": "2026-12-28",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-29T01:05:17.732381+00:00"
+  "timestamp": "2026-12-29T02:04:58.238574+00:00"
 }
