@@ -13,12 +13,12 @@
       "link": "https://github.com/LayoutXML/Umber-Finch-check"
     },
     {
-      "title": "Fraude \u2013 Anthropic Wall of Shame",
-      "link": "https://edison-land.github.io/fraude/?lang=en"
-    },
-    {
       "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
       "link": "https://www.petervijeh.com/projects/cuba-strike"
+    },
+    {
+      "title": "Fraude \u2013 Anthropic Wall of Shame",
+      "link": "https://edison-land.github.io/fraude/?lang=en"
     },
     {
       "title": "Claymation with Three.js",
@@ -254,7 +254,7 @@
       "vital_up": 7,
       "vital_total": 7,
       "blocks_total": 17,
-      "blocks_last_24h": 2
+      "blocks_last_24h": 0
     },
     "courier": "swarm_pages_courier"
   },
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-29T00:04:48.637939+00:00"
+  "timestamp": "2026-12-29T01:05:17.732381+00:00"
 }
