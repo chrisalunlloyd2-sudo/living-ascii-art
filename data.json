@@ -5,15 +5,15 @@
       "link": "https://news.ycombinator.com/item?id=51090202"
     },
     {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "link": "https://wakefield.co/research/glibc-local-privilege-escalation"
-    },
-    {
       "title": "Show HN: Websites that closed for the holidays for security reasons",
       "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
     },
     {
-      "title": "Why is it so hard to buy things that work?",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "link": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+      "title": "Why is it so hard to buy things that work? (2022)",
       "link": "https://danluu.com/nothing-works/"
     },
     {
@@ -29,8 +29,8 @@
       "link": "https://trinkle23897.github.io/beating-neural-nets/"
     },
     {
-      "title": "Ttf.wtf \u2013 Lying with Ligatures",
-      "link": "https://ttf.wtf/"
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-30T13:05:10.120614+00:00"
+  "timestamp": "2026-12-30T14:04:56.884611+00:00"
 }
