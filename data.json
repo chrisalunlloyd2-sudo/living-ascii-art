@@ -5,15 +5,11 @@
       "link": "https://ladybird.org/posts/windows-alpha/"
     },
     {
-      "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
-      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
-    },
-    {
       "title": "How LLMs work, an intuitive and visual guide",
       "link": "https://www.jonathanlhuang.com/llms/"
     },
     {
-      "title": "Embracing USB-C",
+      "title": "Down the USB-C rabbit hole",
       "link": "https://chuck.is/usb-c/"
     },
     {
@@ -25,12 +21,16 @@
       "link": "https://github.com/xraymemory/shrooms.md"
     },
     {
-      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
-      "link": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/"
+      "title": "SpaceX covertly used Anthropic AI to train Grok",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
     },
     {
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "title": "A list of websites that are closed for the holidays",
       "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+    },
+    {
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "link": "https://fractalfir.github.io/generated_html/jazelle.html"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-30T19:04:57.254945+00:00"
+  "timestamp": "2026-12-30T20:05:13.415576+00:00"
 }
