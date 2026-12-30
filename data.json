@@ -9,6 +9,10 @@
       "link": "https://news.ycombinator.com/item?id=51090202"
     },
     {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "link": "https://www.jonathanlhuang.com/llms/"
+    },
+    {
       "title": "Show HN: Websites that closed for the holidays for security reasons",
       "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
     },
@@ -27,10 +31,6 @@
     {
       "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
       "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html"
-    },
-    {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "link": "https://wakefield.co/research/glibc-local-privilege-escalation"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-30T16:59:39.649651+00:00"
+  "timestamp": "2026-12-30T17:18:34.608704+00:00"
 }
