@@ -5,20 +5,20 @@
       "link": "https://wakefield.co/research/glibc-local-privilege-escalation"
     },
     {
-      "title": "Ask HN: Best short but information dense books?",
-      "link": "https://news.ycombinator.com/item?id=51109767"
-    },
-    {
-      "title": "Why is everyone making the same game?",
-      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
-    },
-    {
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
       "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
     },
     {
+      "title": "Ask HN: Best short but information dense books?",
+      "link": "https://news.ycombinator.com/item?id=51109767"
+    },
+    {
       "title": "Unauthorized exfiltration from a testing environment",
       "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "title": "Why is everyone making the same game?",
+      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
     },
     {
       "title": "Europe's Electricity, Live",
@@ -29,15 +29,15 @@
       "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
     },
     {
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+      "title": "Building a joyful and extensive font-testing machine",
+      "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -5.0,
-    "label": "Sunny",
-    "wind_kmh": 7.0,
+    "now_c": -6.0,
+    "label": "Cloudy",
+    "wind_kmh": 9.0,
     "days": [
       {
         "date": "2026-12-29",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-30T00:04:45.911843+00:00"
+  "timestamp": "2026-12-30T01:04:45.873323+00:00"
 }
