@@ -5,6 +5,14 @@
       "link": "https://ladybird.org/posts/windows-alpha/"
     },
     {
+      "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+      "link": "https://csrc.nist.gov/projects/crypto-transitions"
+    },
+    {
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
+    },
+    {
       "title": "How LLMs work, an intuitive and visual guide",
       "link": "https://www.jonathanlhuang.com/llms/"
     },
@@ -13,30 +21,22 @@
       "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
     },
     {
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "link": "https://news.ycombinator.com/item?id=51090202"
-    },
-    {
-      "title": "Shrooms.md \u2013 recreational drugs for your agent",
-      "link": "https://github.com/xraymemory/shrooms.md"
-    },
-    {
-      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "link": "https://massr.net/maths/two-synthetic-rh/"
-    },
-    {
       "title": "Down the USB-C rabbit hole",
       "link": "https://chuck.is/usb-c/"
     },
     {
-      "title": "My Dinner with Rasputin (1924)",
-      "link": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/"
+      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
+      "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
+    },
+    {
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "link": "https://github.com/xraymemory/shrooms.md"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -9.0,
-    "label": "Cloudy",
+    "now_c": -8.0,
+    "label": "Partly cloudy",
     "wind_kmh": 4.0,
     "days": [
       {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-30T22:04:48.735976+00:00"
+  "timestamp": "2026-12-30T23:04:53.809746+00:00"
 }
