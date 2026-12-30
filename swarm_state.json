@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-30T09:12:54Z",
+  "generated_utc": "2026-12-30T09:31:25Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -66,7 +66,7 @@
         "port": 8800,
         "role": "gateway",
         "alive": true,
-        "pid": 10448,
+        "pid": 4668,
         "health": "",
         "via": "100.126.6.101"
       }
