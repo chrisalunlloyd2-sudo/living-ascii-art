@@ -17,20 +17,20 @@
       "link": "https://arxiv.org/abs/2612.42643"
     },
     {
-      "title": "Beating Neural Nets with Code",
-      "link": "https://trinkle23897.github.io/beating-neural-nets/"
-    },
-    {
       "title": "Ask HN: Best short but information dense books?",
       "link": "https://news.ycombinator.com/item?id=51109767"
     },
     {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+      "title": "Beating Neural Nets with Code",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/"
     },
     {
-      "title": "Europe's Electricity, Live",
-      "link": "https://380kv.eu/"
+      "title": "Ttf.wtf \u2013 Lying with Ligatures",
+      "link": "https://ttf.wtf/"
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-30T11:33:01.170756+00:00"
+  "timestamp": "2026-12-30T12:04:52.944359+00:00"
 }
