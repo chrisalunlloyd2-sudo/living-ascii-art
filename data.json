@@ -1,61 +1,61 @@
 {
   "headlines": [
     {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "link": "https://news.ycombinator.com/item?id=51090202"
+    },
+    {
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "link": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "link": "https://arxiv.org/abs/2612.42643"
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/"
     },
     {
       "title": "Ask HN: Best short but information dense books?",
       "link": "https://news.ycombinator.com/item?id=51109767"
     },
     {
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+    },
+    {
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
       "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
-    },
-    {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-    },
-    {
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
-    },
-    {
-      "title": "Europe's Electricity, Live",
-      "link": "https://380kv.eu/"
-    },
-    {
-      "title": "Why is everyone making the same game?",
-      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
-    },
-    {
-      "title": "The next wave of software innovation will come from removing layers",
-      "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -10.0,
+    "now_c": -14.0,
     "label": "Clear",
     "wind_kmh": 5.0,
     "days": [
       {
-        "date": "2026-12-29",
-        "label": "Cloudy ",
-        "high": -1.0,
-        "low": -5.0
-      },
-      {
         "date": "2026-12-30",
         "label": "Cloudy ",
-        "high": -2.0,
+        "high": -3.0,
         "low": -9.0
       },
       {
         "date": "2026-12-31",
-        "label": "Heavy snow",
+        "label": "Moderate snow",
         "high": -6.0,
         "low": -11.0
+      },
+      {
+        "date": "2027-01-01",
+        "label": "Partly Cloudy ",
+        "high": -7.0,
+        "low": -12.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-30T04:05:02.319284+00:00"
+  "timestamp": "2026-12-30T10:54:35.805202+00:00"
 }
