@@ -5,6 +5,10 @@
       "link": "https://ladybird.org/posts/windows-alpha/"
     },
     {
+      "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
+    },
+    {
       "title": "How LLMs work, an intuitive and visual guide",
       "link": "https://www.jonathanlhuang.com/llms/"
     },
@@ -17,20 +21,16 @@
       "link": "https://news.ycombinator.com/item?id=51090202"
     },
     {
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
-    },
-    {
       "title": "Shrooms.md \u2013 recreational drugs for your agent",
       "link": "https://github.com/xraymemory/shrooms.md"
     },
     {
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
+      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+      "link": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/"
     },
     {
-      "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
-      "link": "https://github.com/xorvoid/sectorc"
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-30T18:04:44.667224+00:00"
+  "timestamp": "2026-12-30T19:04:57.254945+00:00"
 }
