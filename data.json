@@ -5,6 +5,10 @@
       "link": "https://news.ycombinator.com/item?id=51090202"
     },
     {
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+    },
+    {
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "link": "https://wakefield.co/research/glibc-local-privilege-escalation"
     },
@@ -21,16 +25,12 @@
       "link": "https://news.ycombinator.com/item?id=51109767"
     },
     {
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
-    },
-    {
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
     },
     {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+      "title": "Europe's Electricity, Live",
+      "link": "https://380kv.eu/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-30T10:54:35.805202+00:00"
+  "timestamp": "2026-12-30T11:33:01.170756+00:00"
 }
