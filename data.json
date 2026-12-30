@@ -1,16 +1,16 @@
 {
   "headlines": [
     {
-      "title": "RSS is the best social media network/platform/protocol",
-      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
-    },
-    {
       "title": "Ladybird is now available for Windows",
       "link": "https://ladybird.org/posts/windows-alpha/"
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
       "link": "https://www.jonathanlhuang.com/llms/"
+    },
+    {
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
     },
     {
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
@@ -21,16 +21,16 @@
       "link": "https://github.com/xraymemory/shrooms.md"
     },
     {
-      "title": "Hollowing out the entirety of society and economy",
-      "link": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/"
+      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "link": "https://massr.net/maths/two-synthetic-rh/"
     },
     {
       "title": "Down the USB-C rabbit hole",
       "link": "https://chuck.is/usb-c/"
     },
     {
-      "title": "SpaceX covertly used Anthropic AI to train Grok",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+      "title": "My Dinner with Rasputin (1924)",
+      "link": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-30T21:06:20.135720+00:00"
+  "timestamp": "2026-12-30T22:04:48.735976+00:00"
 }
