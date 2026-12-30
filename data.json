@@ -5,38 +5,38 @@
       "link": "https://ladybird.org/posts/windows-alpha/"
     },
     {
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "link": "https://news.ycombinator.com/item?id=51090202"
-    },
-    {
       "title": "How LLMs work, an intuitive and visual guide",
       "link": "https://www.jonathanlhuang.com/llms/"
+    },
+    {
+      "title": "Embracing USB-C",
+      "link": "https://chuck.is/usb-c/"
+    },
+    {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "link": "https://news.ycombinator.com/item?id=51090202"
     },
     {
       "title": "Show HN: Websites that closed for the holidays for security reasons",
       "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
     },
     {
-      "title": "Debunking the cats vs. snakes response time myth",
-      "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/"
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "link": "https://github.com/xraymemory/shrooms.md"
     },
     {
       "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
       "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
     },
     {
-      "title": "Who Gets the Moon's Radio Spectrum?",
-      "link": "https://spectrum.ieee.org/moon-radio-spectrum"
-    },
-    {
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-      "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html"
+      "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+      "link": "https://github.com/xorvoid/sectorc"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -14.0,
-    "label": "Clear",
+    "now_c": -11.0,
+    "label": "Cloudy",
     "wind_kmh": 6.0,
     "days": [
       {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-30T17:18:34.608704+00:00"
+  "timestamp": "2026-12-30T18:04:44.667224+00:00"
 }
