@@ -1,6 +1,10 @@
 {
   "headlines": [
     {
+      "title": "Ladybird is now available for Windows",
+      "link": "https://ladybird.org/posts/windows-alpha/"
+    },
+    {
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
       "link": "https://news.ycombinator.com/item?id=51090202"
     },
@@ -9,53 +13,49 @@
       "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
     },
     {
+      "title": "Debunking the cats vs. snakes response time myth",
+      "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/"
+    },
+    {
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
+    },
+    {
+      "title": "Who Gets the Moon's Radio Spectrum?",
+      "link": "https://spectrum.ieee.org/moon-radio-spectrum"
+    },
+    {
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html"
+    },
+    {
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "link": "https://wakefield.co/research/glibc-local-privilege-escalation"
-    },
-    {
-      "title": "Why is it so hard to buy things that work? (2022)",
-      "link": "https://danluu.com/nothing-works/"
-    },
-    {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "link": "https://arxiv.org/abs/2612.42643"
-    },
-    {
-      "title": "Ask HN: Best short but information dense books?",
-      "link": "https://news.ycombinator.com/item?id=51109767"
-    },
-    {
-      "title": "Beating Neural Nets with Code",
-      "link": "https://trinkle23897.github.io/beating-neural-nets/"
-    },
-    {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -14.0,
     "label": "Clear",
-    "wind_kmh": 5.0,
+    "wind_kmh": 6.0,
     "days": [
       {
         "date": "2026-12-30",
-        "label": "Cloudy ",
+        "label": "Overcast ",
         "high": -3.0,
-        "low": -9.0
+        "low": -10.0
       },
       {
         "date": "2026-12-31",
-        "label": "Moderate snow",
+        "label": "Heavy snow",
         "high": -6.0,
         "low": -11.0
       },
       {
         "date": "2027-01-01",
-        "label": "Partly Cloudy ",
-        "high": -7.0,
-        "low": -12.0
+        "label": "Light freezing rain",
+        "high": -6.0,
+        "low": -13.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-30T14:04:56.884611+00:00"
+  "timestamp": "2026-12-30T16:59:39.649651+00:00"
 }
