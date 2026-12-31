@@ -9,28 +9,28 @@
       "link": "https://news.ycombinator.com/item?id=51130763"
     },
     {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
-    },
-    {
       "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
       "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/"
+    },
+    {
+      "title": "Performance Prompts",
+      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
     },
     {
       "title": "Cryptographic Algorithm Transitions",
       "link": "https://csrc.nist.gov/projects/crypto-transitions"
     },
     {
+      "title": "ARTEX attacks and how to stop them",
+      "link": "https://stopartex.com/ttps"
+    },
+    {
       "title": "Ladybird is now available for Windows",
       "link": "https://ladybird.org/posts/windows-alpha/"
     },
     {
-      "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-      "link": "https://github.com/sunmodza/picgrep"
-    },
-    {
-      "title": "Dark Magic with Matrix",
-      "link": "https://www.nijho.lt/post/dark-magic-with-matrix/"
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-31T12:04:54.540642+00:00"
+  "timestamp": "2026-12-31T13:04:50.821713+00:00"
 }
