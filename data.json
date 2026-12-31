@@ -1,36 +1,36 @@
 {
   "headlines": [
     {
-      "title": "Ladybird is now available for Windows",
-      "link": "https://ladybird.org/posts/windows-alpha/"
-    },
-    {
       "title": "NIST \u2013 Cryptographic Algorithm Transitions",
       "link": "https://csrc.nist.gov/projects/crypto-transitions"
     },
     {
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
+      "title": "Ladybird is now available for Windows",
+      "link": "https://ladybird.org/posts/windows-alpha/"
+    },
+    {
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "link": "https://arxiv.org/abs/2612.40127"
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
       "link": "https://www.jonathanlhuang.com/llms/"
     },
     {
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
-    },
-    {
-      "title": "Down the USB-C rabbit hole",
-      "link": "https://chuck.is/usb-c/"
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
     },
     {
       "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
       "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
     },
     {
-      "title": "Shrooms.md \u2013 recreational drugs for your agent",
-      "link": "https://github.com/xraymemory/shrooms.md"
+      "title": "How to Install Anubis on SteamOS",
+      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/"
+    },
+    {
+      "title": "Down the USB-C rabbit hole",
+      "link": "https://chuck.is/usb-c/"
     }
   ],
   "weather": {
@@ -269,10 +269,10 @@
   "walkthroughs": [],
   "daily_flex": {
     "type": "stats",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "title": "Kernel // Live Stats Board",
     "description": "Programmatic flex: live BDI-FSM fleet stats rendered as ASCII, pulled from the real agent state. No static sine wave - this board reads what the fleet actually did.",
-    "seed": 20261230,
+    "seed": 20261231,
     "vote_options": [
       "ascii_sine",
       "fractal_tree",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-30T23:04:53.809746+00:00"
+  "timestamp": "2026-12-31T00:05:37.501593+00:00"
 }
