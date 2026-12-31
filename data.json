@@ -1,12 +1,20 @@
 {
   "headlines": [
     {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    },
+    {
       "title": "Claude Sift Beacon Evidence",
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
     },
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+    },
+    {
+      "title": "Niri 26.12 Released",
+      "link": "https://lwn.net/Articles/1117144/"
     },
     {
       "title": "Performance Prompts",
@@ -17,20 +25,12 @@
       "link": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
     },
     {
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
-    },
-    {
       "title": "Tell HN: Happy New Year",
       "link": "https://news.ycombinator.com/item?id=51130763"
     },
     {
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "link": "https://ghuntley.com/quine/"
-    },
-    {
-      "title": "Maybe We're All a Bit Liable?",
-      "link": "https://leejo.github.io/2026/12/31/liability/"
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-31T15:13:09.216586+00:00"
+  "timestamp": "2026-12-31T16:04:57.383932+00:00"
 }
