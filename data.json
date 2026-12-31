@@ -1,61 +1,61 @@
 {
   "headlines": [
     {
-      "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+      "title": "Cryptographic Algorithm Transitions",
       "link": "https://csrc.nist.gov/projects/crypto-transitions"
+    },
+    {
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "link": "https://symbolic.software/blog/2026-12-30-whatsapp/"
     },
     {
       "title": "Ladybird is now available for Windows",
       "link": "https://ladybird.org/posts/windows-alpha/"
     },
     {
-      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
-      "link": "https://arxiv.org/abs/2612.40127"
+      "title": "Computer, Please",
+      "link": "https://computerplease.dev/"
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "link": "https://www.jonathanlhuang.com/llms/"
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
     },
     {
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
-    },
-    {
-      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
-      "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
-    },
-    {
-      "title": "How to Install Anubis on SteamOS",
-      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/"
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "link": "https://github.com/xraymemory/shrooms.md"
     },
     {
       "title": "Down the USB-C rabbit hole",
       "link": "https://chuck.is/usb-c/"
+    },
+    {
+      "title": "Why I love Julia",
+      "link": "https://blog.ofdisorder.de/blogs/006.html"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -8.0,
-    "label": "Partly cloudy",
+    "now_c": -14.0,
+    "label": "Mist",
     "wind_kmh": 4.0,
     "days": [
       {
-        "date": "2026-12-30",
-        "label": "Overcast ",
-        "high": -4.0,
-        "low": -10.0
-      },
-      {
         "date": "2026-12-31",
-        "label": "Overcast ",
+        "label": "Light snow",
         "high": -7.0,
         "low": -11.0
       },
       {
         "date": "2027-01-01",
-        "label": "Cloudy ",
-        "high": -5.0,
-        "low": -10.0
+        "label": "Sunny",
+        "high": -7.0,
+        "low": -12.0
+      },
+      {
+        "date": "2027-01-02",
+        "label": "Overcast ",
+        "high": -8.0,
+        "low": -14.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-31T00:05:37.501593+00:00"
+  "timestamp": "2026-12-31T09:04:48.676092+00:00"
 }
