@@ -5,38 +5,38 @@
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
     },
     {
-      "title": "Tell HN: Happy New Year",
-      "link": "https://news.ycombinator.com/item?id=51130763"
-    },
-    {
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/"
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
     },
     {
       "title": "Performance Prompts",
       "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
     },
     {
-      "title": "Cryptographic Algorithm Transitions",
-      "link": "https://csrc.nist.gov/projects/crypto-transitions"
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "link": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
     },
     {
-      "title": "ARTEX attacks and how to stop them",
-      "link": "https://stopartex.com/ttps"
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
     },
     {
-      "title": "Ladybird is now available for Windows",
-      "link": "https://ladybird.org/posts/windows-alpha/"
+      "title": "Tell HN: Happy New Year",
+      "link": "https://news.ycombinator.com/item?id=51130763"
     },
     {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "link": "https://ghuntley.com/quine/"
+    },
+    {
+      "title": "Maybe We're All a Bit Liable?",
+      "link": "https://leejo.github.io/2026/12/31/liability/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -14.0,
-    "label": "Clear",
+    "now_c": -13.0,
+    "label": "Cloudy",
     "wind_kmh": 4.0,
     "days": [
       {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-31T13:04:50.821713+00:00"
+  "timestamp": "2026-12-31T15:13:09.216586+00:00"
 }
