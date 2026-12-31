@@ -1,6 +1,14 @@
 {
   "headlines": [
     {
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+      "title": "River-1-Base (2.66T-parameter open-weight model)",
+      "link": "https://river.ai/river-1-base"
+    },
+    {
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
     },
@@ -9,24 +17,16 @@
       "link": "https://awfulaitools.com/blog"
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-    },
-    {
       "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
       "link": "https://nimony.org/version_6_0_0.html"
-    },
-    {
-      "title": "Niri 26.12 Released",
-      "link": "https://lwn.net/Articles/1117144/"
     },
     {
       "title": "\"Good Enough\" Local Inference on Mac",
       "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
     },
     {
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/"
+      "title": "Niri 26.12 Released",
+      "link": "https://lwn.net/Articles/1117144/"
     },
     {
       "title": "Performance Prompts",
@@ -35,9 +35,9 @@
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -12.0,
-    "label": "Overcast",
-    "wind_kmh": 6.0,
+    "now_c": -9.0,
+    "label": "Moderate snow",
+    "wind_kmh": 8.0,
     "days": [
       {
         "date": "2026-12-31",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-31T18:04:43.930586+00:00"
+  "timestamp": "2026-12-31T19:38:05.116109+00:00"
 }
