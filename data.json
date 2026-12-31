@@ -1,10 +1,6 @@
 {
   "headlines": [
     {
-      "title": "Grok 5",
-      "link": "https://spacexsi.com/news/grok-5"
-    },
-    {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "link": "https://river.ai/river-1-base"
     },
@@ -13,49 +9,53 @@
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
     },
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
-    },
-    {
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "link": "https://orlp.net/blog/anchorsort/"
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5"
     },
     {
       "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
       "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf"
     },
     {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    },
+    {
       "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
       "link": "https://nimony.org/version_6_0_0.html"
     },
     {
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished"
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "link": "https://orlp.net/blog/anchorsort/"
+    },
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "link": "https://twitter.com/thdxr/status/2138493207973376212"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -9.0,
-    "label": "Moderate snow",
+    "now_c": -7.0,
+    "label": "Moderate or heavy snow showers",
     "wind_kmh": 8.0,
     "days": [
       {
         "date": "2026-12-31",
-        "label": "Moderate snow",
-        "high": -6.0,
-        "low": -11.0
+        "label": "Light snow showers",
+        "high": -7.0,
+        "low": -12.0
       },
       {
         "date": "2027-01-01",
-        "label": "Sunny",
-        "high": -6.0,
-        "low": -13.0
+        "label": "Partly Cloudy ",
+        "high": -7.0,
+        "low": -11.0
       },
       {
         "date": "2027-01-02",
         "label": "Overcast ",
         "high": -8.0,
-        "low": -14.0
+        "low": -13.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-31T21:04:48.307310+00:00"
+  "timestamp": "2026-12-31T22:06:37.868525+00:00"
 }
