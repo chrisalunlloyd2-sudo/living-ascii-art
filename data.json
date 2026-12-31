@@ -9,28 +9,28 @@
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
     },
     {
-      "title": "Grok 5",
-      "link": "https://spacexsi.com/news/grok-5"
+      "title": "Open Problems in History",
+      "link": "https://historyproblems.com/about"
     },
     {
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
-      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf"
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+    },
+    {
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5"
     },
     {
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
     },
     {
-      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
-      "link": "https://nimony.org/version_6_0_0.html"
-    },
-    {
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "link": "https://orlp.net/blog/anchorsort/"
-    },
-    {
       "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
       "link": "https://twitter.com/thdxr/status/2138493207973376212"
+    },
+    {
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf"
     }
   ],
   "weather": {
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-31T22:06:37.868525+00:00"
+  "timestamp": "2026-12-31T23:04:47.267967+00:00"
 }
