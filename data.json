@@ -1,36 +1,36 @@
 {
   "headlines": [
     {
-      "title": "Claude Sift Beacon Evidence",
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5"
     },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "link": "https://river.ai/river-1-base"
     },
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
     },
     {
-      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
-      "link": "https://nimony.org/version_6_0_0.html"
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
     },
     {
       "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
       "link": "https://orlp.net/blog/anchorsort/"
     },
     {
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf"
     },
     {
-      "title": "Niri 26.12 Released",
-      "link": "https://lwn.net/Articles/1117144/"
+      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
+      "link": "https://nimony.org/version_6_0_0.html"
     },
     {
-      "title": "Performance Prompts",
-      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-31T20:05:01.929389+00:00"
+  "timestamp": "2026-12-31T21:04:48.307310+00:00"
 }
