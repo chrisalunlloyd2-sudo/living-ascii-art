@@ -17,39 +17,39 @@
       "link": "https://lwn.net/Articles/1117144/"
     },
     {
-      "title": "Performance Prompts",
-      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/"
     },
     {
-      "title": "JD.com to train 100k engineers to run robots remotely",
-      "link": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
+      "title": "Performance Prompts",
+      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
     },
     {
       "title": "Tell HN: Happy New Year",
       "link": "https://news.ycombinator.com/item?id=51130763"
     },
     {
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/"
+      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
+      "link": "https://nimony.org/version_6_0_0.html"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -13.0,
-    "label": "Cloudy",
-    "wind_kmh": 4.0,
+    "now_c": -12.0,
+    "label": "Overcast",
+    "wind_kmh": 6.0,
     "days": [
       {
         "date": "2026-12-31",
-        "label": "Light snow",
-        "high": -7.0,
+        "label": "Moderate snow",
+        "high": -6.0,
         "low": -11.0
       },
       {
         "date": "2027-01-01",
         "label": "Sunny",
-        "high": -7.0,
-        "low": -12.0
+        "high": -6.0,
+        "low": -13.0
       },
       {
         "date": "2027-01-02",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-31T16:04:57.383932+00:00"
+  "timestamp": "2026-12-31T17:04:58.010452+00:00"
 }
