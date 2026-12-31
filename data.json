@@ -5,16 +5,24 @@
       "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
     },
     {
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "link": "https://awfulaitools.com/blog"
+    },
+    {
       "title": "Claude Sift Beacon Evidence",
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
     },
     {
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
+      "link": "https://nimony.org/version_6_0_0.html"
     },
     {
       "title": "Niri 26.12 Released",
       "link": "https://lwn.net/Articles/1117144/"
+    },
+    {
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
     },
     {
       "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
@@ -23,14 +31,6 @@
     {
       "title": "Performance Prompts",
       "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
-    },
-    {
-      "title": "Tell HN: Happy New Year",
-      "link": "https://news.ycombinator.com/item?id=51130763"
-    },
-    {
-      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
-      "link": "https://nimony.org/version_6_0_0.html"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-31T17:04:58.010452+00:00"
+  "timestamp": "2026-12-31T18:04:43.930586+00:00"
 }
