@@ -1,16 +1,16 @@
 {
   "headlines": [
     {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "link": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
       "title": "TRELLIS.3",
       "link": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
       "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
       "link": "https://ooopsie.dev/"
-    },
-    {
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "link": "https://news.ycombinator.com/item?id=51147014"
     },
     {
       "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
@@ -25,12 +25,12 @@
       "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
     },
     {
-      "title": "localhost has automatic subdomains",
-      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
     },
     {
-      "title": "Is there anything left in the dream of cold fusion?",
-      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "link": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T23:46:13.908420+00:00"
+  "timestamp": "2027-01-01T23:56:00.904109+00:00"
 }
