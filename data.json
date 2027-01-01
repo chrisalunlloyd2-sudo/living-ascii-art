@@ -9,16 +9,20 @@
       "link": "https://ooopsie.dev/"
     },
     {
-      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
-      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
-    },
-    {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014"
     },
     {
+      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
+    },
+    {
       "title": "Detecting speech without AI in just 18 KiB of C",
       "link": "https://arxiv.org/abs/2612.49265"
+    },
+    {
+      "title": "Is there anything left in the dream of cold fusion?",
+      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
     },
     {
       "title": "What if the bottleneck is software demand, not supply?",
@@ -27,10 +31,6 @@
     {
       "title": "localhost has automatic subdomains",
       "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
-    },
-    {
-      "title": "Is there anything left in the dream of cold fusion?",
-      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T23:10:13.082922+00:00"
+  "timestamp": "2027-01-01T23:25:50.815302+00:00"
 }
