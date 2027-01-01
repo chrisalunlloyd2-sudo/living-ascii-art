@@ -21,16 +21,16 @@
       "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
     },
     {
-      "title": "Public Domain Day 2027 in Literature",
-      "link": "https://standardebooks.org/blog/public-domain-day-2027"
-    },
-    {
       "title": "The Bell: A Muon Detecting Christmas Ornament",
       "link": "https://github.com/idlehandsdev/the-bell"
     },
     {
-      "title": "Functor, Applicative, Monad",
-      "link": "https://vitez.me/functor-applicative-monad"
+      "title": "Public Domain Day 2027 in Literature",
+      "link": "https://standardebooks.org/blog/public-domain-day-2027"
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "link": "https://news.ycombinator.com/item?id=51146328"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T18:38:08.793697+00:00"
+  "timestamp": "2027-01-01T18:48:21.622417+00:00"
 }
