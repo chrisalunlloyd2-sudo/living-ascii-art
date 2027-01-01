@@ -824,7 +824,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[4].title"
       }
     ],
     "2027-01-01": [
@@ -944,6 +944,13 @@
         "path": "$.proofs[16].ts"
       }
     ],
+    "274603": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
+      }
+    ],
     "278af9f67de5": [
       {
         "count": 1,
@@ -976,6 +983,11 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "28940fb85024": [
@@ -1047,13 +1059,6 @@
         "path": "$.vitals_history[12].ts"
       }
     ],
-    "33": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "34": [
       {
         "count": 1,
@@ -1070,7 +1075,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[5].title"
       }
     ],
     "35z": [
@@ -1083,13 +1088,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.vitals_history[10].ts"
-      }
-    ],
-    "36": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "36z": [
@@ -1173,7 +1171,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].link"
+        "path": "$.headlines[6].link"
       }
     ],
     "40": [
@@ -1313,6 +1311,13 @@
         "path": "$.reviews[4].summary"
       }
     ],
+    "46": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
+      }
+    ],
     "46z": [
       {
         "count": 1,
@@ -1427,7 +1432,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].link"
+        "path": "$.headlines[4].link"
       }
     ],
     "519009d826bd": [
@@ -1566,13 +1571,6 @@
         "count": 1,
         "doc": 2,
         "path": "$.votes.daily-flex-mc-1.reasoning.viper-kernel"
-      }
-    ],
-    "624989": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "66c1edfa2e74": [
@@ -3052,7 +3050,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[4].title"
       },
       {
         "count": 1,
@@ -3215,14 +3213,14 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[5].title"
       }
     ],
     "chongqing-on-cyberpunk-35mm": [
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].link"
+        "path": "$.headlines[5].link"
       }
     ],
     "chris": [
@@ -3311,7 +3309,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[4].title"
       }
     ],
     "classical": [
@@ -3330,7 +3328,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].title"
+        "path": "$.headlines[6].title"
       },
       {
         "count": 1,
@@ -3487,7 +3485,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].link"
+        "path": "$.headlines[6].link"
       },
       {
         "count": 1,
@@ -3826,7 +3824,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[5].title"
       }
     ],
     "d3349d09f022": [
@@ -4362,7 +4360,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[4].title"
       }
     ],
     "download": [
@@ -5682,6 +5680,13 @@
         "path": "$.reviews[3].body"
       }
     ],
+    "hn": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[4].title"
+      }
+    ],
     "homelab": [
       {
         "count": 1,
@@ -5822,7 +5827,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].link"
+        "path": "$.headlines[4].link"
       }
     ],
     "ideal": [
@@ -5913,7 +5918,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].title"
+        "path": "$.headlines[6].title"
       }
     ],
     "import": [
@@ -6208,7 +6213,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].link"
+        "path": "$.headlines[4].link"
       }
     ],
     "items": [
@@ -6305,7 +6310,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[4].title"
       }
     ],
     "just": [
@@ -6545,7 +6550,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].link"
+        "path": "$.headlines[6].link"
       }
     ],
     "lever": [
@@ -7269,7 +7274,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].title"
+        "path": "$.headlines[6].title"
       },
       {
         "count": 1,
@@ -7399,7 +7404,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].link"
+        "path": "$.headlines[5].link"
       }
     ],
     "network": [
@@ -7477,21 +7482,21 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].title"
+        "path": "$.headlines[6].title"
       }
     ],
     "newer-claude-seems-more-willing-to-implement-user-tracking": [
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].link"
+        "path": "$.headlines[6].link"
       }
     ],
     "news": [
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].link"
+        "path": "$.headlines[4].link"
       }
     ],
     "no": [
@@ -7732,7 +7737,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[5].title"
       },
       {
         "count": 1,
@@ -8333,7 +8338,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].link"
+        "path": "$.headlines[6].link"
       }
     ],
     "power": [
@@ -9576,7 +9581,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].title"
+        "path": "$.headlines[6].title"
       }
     ],
     "self-contained": [
@@ -9677,7 +9682,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].link"
+        "path": "$.headlines[5].link"
       }
     ],
     "shines": [
@@ -9818,7 +9823,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[4].title"
       }
     ],
     "sibling": [
@@ -10757,6 +10762,13 @@
         "path": "$.votes.daily-flex-mc-1.reasoning.hermes"
       }
     ],
+    "tell": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[4].title"
+      }
+    ],
     "terminal": [
       {
         "count": 1,
@@ -10891,7 +10903,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].title"
+        "path": "$.headlines[6].title"
       },
       {
         "count": 1,
@@ -10983,7 +10995,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].title"
+        "path": "$.headlines[6].title"
       }
     ],
     "trails": [
@@ -11081,7 +11093,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[4].title"
       }
     ],
     "trellis": [
@@ -11371,7 +11383,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].title"
+        "path": "$.headlines[6].title"
       }
     ],
     "users": [
@@ -12053,7 +12065,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].title"
+        "path": "$.headlines[6].title"
       }
     ],
     "wins": [
@@ -12215,7 +12227,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].link"
+        "path": "$.headlines[6].link"
       }
     ],
     "x3430": [
@@ -12251,7 +12263,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].link"
+        "path": "$.headlines[4].link"
       }
     ],
     "yet": [
