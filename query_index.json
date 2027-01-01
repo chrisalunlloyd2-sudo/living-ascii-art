@@ -812,7 +812,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       },
       {
         "count": 1,
@@ -935,13 +935,6 @@
         "path": "$.vitals_history[5].ts"
       }
     ],
-    "261284": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "27": [
       {
         "count": 1,
@@ -1052,6 +1045,13 @@
         "path": "$.vitals_history[12].ts"
       }
     ],
+    "332243": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
+      }
+    ],
     "34": [
       {
         "count": 1,
@@ -1081,6 +1081,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.vitals_history[10].ts"
+      }
+    ],
+    "36": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "36z": [
@@ -1182,11 +1189,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[18].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "404-alive": [
@@ -1295,11 +1297,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.vitals_history[2].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "45-model": [
@@ -1428,7 +1425,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[2].link"
       }
     ],
     "519009d826bd": [
@@ -1500,6 +1497,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[10].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "56": [
@@ -2503,7 +2505,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "automation": [
@@ -2730,7 +2732,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       }
     ],
     "board": [
@@ -3039,7 +3041,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       },
       {
         "count": 1,
@@ -3176,7 +3178,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       }
     ],
     "chat": [
@@ -3298,7 +3300,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "classical": [
@@ -3464,7 +3466,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[2].link"
       },
       {
         "count": 1,
@@ -4060,7 +4062,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       }
     ],
     "device": [
@@ -4337,7 +4339,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "download": [
@@ -5373,7 +5375,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "have": [
@@ -5668,7 +5670,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "homelab": [
@@ -5811,7 +5813,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[2].link"
       }
     ],
     "ideal": [
@@ -6190,7 +6192,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[2].link"
       }
     ],
     "items": [
@@ -6287,7 +6289,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "just": [
@@ -6887,7 +6889,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "locally": [
@@ -7340,7 +7342,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       }
     ],
     "need": [
@@ -7485,7 +7487,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[2].link"
       }
     ],
     "no": [
@@ -8322,7 +8324,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       },
       {
         "count": 1,
@@ -9812,7 +9814,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "sibling": [
@@ -10258,14 +10260,14 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "subdomains-of-localhost": [
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       }
     ],
     "submits": [
@@ -10755,7 +10757,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "terminal": [
@@ -10873,7 +10875,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       }
     ],
     "to": [
@@ -11075,7 +11077,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "trellis": [
@@ -12245,7 +12247,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[2].link"
       }
     ],
     "yet": [

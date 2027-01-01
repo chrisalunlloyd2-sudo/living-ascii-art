@@ -9,12 +9,12 @@
       "link": "https://ooopsie.dev/#program=sum-array"
     },
     {
-      "title": "localhost has automatic subdomains",
-      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
-    },
-    {
       "title": "Tell HN: Travis CI shutting down by July 2027",
       "link": "https://news.ycombinator.com/item?id=51150413"
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
     },
     {
       "title": "What if the bottleneck is software demand, not supply?",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T20:45:40.261284+00:00"
+  "timestamp": "2027-01-01T20:55:36.332243+00:00"
 }
