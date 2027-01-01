@@ -9,12 +9,16 @@
       "link": "https://github.com/openai/codex/issues/71902"
     },
     {
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+    },
+    {
       "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
       "link": "https://thelastshelf.org/"
     },
     {
-      "title": "How not to release historic source code (2024)",
-      "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "link": "https://news.ycombinator.com/item?id=51145835"
     },
     {
       "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
@@ -25,12 +29,8 @@
       "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
     },
     {
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "link": "https://news.ycombinator.com/item?id=51145835"
-    },
-    {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "link": "https://river.ai/river-1-base"
+      "title": "How not to release historic source code (2024)",
+      "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T15:04:44.482298+00:00"
+  "timestamp": "2027-01-01T15:43:46.338449+00:00"
 }

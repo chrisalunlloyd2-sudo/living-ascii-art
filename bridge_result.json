@@ -1,0 +1,90 @@
+{
+  "ballots": {
+    "daily-flex-mc-1": {
+      "abstains": 0,
+      "ballot": "daily-flex-mc-1",
+      "cast": 6,
+      "distribution": [
+        {
+          "position": "stats",
+          "share_of_cast": 0.5,
+          "share_of_seats": 0.4286,
+          "votes": 3
+        },
+        {
+          "position": "hex_swirl",
+          "share_of_cast": 0.3333,
+          "share_of_seats": 0.2857,
+          "votes": 2
+        },
+        {
+          "position": "boids",
+          "share_of_cast": 0.1667,
+          "share_of_seats": 0.1429,
+          "votes": 1
+        }
+      ],
+      "invalid_votes": [],
+      "positions": {
+        "aegis": "stats",
+        "hermes": "stats",
+        "kai9000ce": "boids",
+        "moe": "stats",
+        "quantum-asm": "hex_swirl",
+        "viper-kernel": "hex_swirl"
+      },
+      "reason": "no position over 50% of seats yet; ballot stays open",
+      "rule": "fifty_fifty",
+      "seat_count": 7,
+      "seats": [
+        "aegis",
+        "hermes",
+        "kai9000ce",
+        "moe",
+        "muse",
+        "quantum-asm",
+        "viper-kernel"
+      ],
+      "status": "open",
+      "turnout_share": 0.8571,
+      "unseated_voters_ignored": [],
+      "winner": null
+    },
+    "repo-priority-2026-07-15": {
+      "abstains": 0,
+      "ballot": "repo-priority-2026-07-15",
+      "cast": 2,
+      "distribution": [
+        {
+          "position": "new-foundry-kernel",
+          "share_of_cast": 1.0,
+          "share_of_seats": 0.2857,
+          "votes": 2
+        }
+      ],
+      "invalid_votes": [],
+      "positions": {
+        "quantum-asm": "new-foundry-kernel",
+        "viper-kernel": "new-foundry-kernel"
+      },
+      "reason": "turnout 2/7 below half of seats",
+      "rule": "fifty_fifty",
+      "seat_count": 7,
+      "seats": [
+        "aegis",
+        "hermes",
+        "kai9000ce",
+        "moe",
+        "muse",
+        "quantum-asm",
+        "viper-kernel"
+      ],
+      "status": "no_quorum",
+      "turnout_share": 0.2857,
+      "unseated_voters_ignored": [],
+      "winner": null
+    }
+  },
+  "rule": "fifty_fifty",
+  "schema": "bridge-result/v2"
+}
