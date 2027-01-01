@@ -21,16 +21,16 @@
       "link": "https://arxiv.org/abs/2612.49265"
     },
     {
-      "title": "Is there anything left in the dream of cold fusion?",
-      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
-    },
-    {
       "title": "What if the bottleneck is software demand, not supply?",
       "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
     },
     {
       "title": "localhost has automatic subdomains",
       "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+    },
+    {
+      "title": "Is there anything left in the dream of cold fusion?",
+      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T22:55:28.644697+00:00"
+  "timestamp": "2027-01-01T23:10:13.082922+00:00"
 }
