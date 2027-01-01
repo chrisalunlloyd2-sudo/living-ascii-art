@@ -13,12 +13,16 @@
       "link": "https://thelastshelf.org/"
     },
     {
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+      "title": "How not to release historic source code (2024)",
+      "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
     },
     {
       "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
       "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
     },
     {
       "title": "Tell HN: You can't ever change your Anthropic email",
@@ -27,23 +31,19 @@
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "link": "https://river.ai/river-1-base"
-    },
-    {
-      "title": "How not to release historic source code (2024)",
-      "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -9.0,
+    "now_c": -10.0,
     "label": "Clear ",
-    "wind_kmh": 10.0,
+    "wind_kmh": 9.0,
     "days": [
       {
         "date": "2027-01-01",
         "label": "Sunny",
-        "high": -5.0,
-        "low": -10.0
+        "high": -6.0,
+        "low": -11.0
       },
       {
         "date": "2027-01-02",
@@ -54,7 +54,7 @@
       {
         "date": "2027-01-03",
         "label": "Light freezing rain",
-        "high": -5.0,
+        "high": -6.0,
         "low": -9.0
       }
     ],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T14:33:24.152649+00:00"
+  "timestamp": "2027-01-01T15:04:44.482298+00:00"
 }
