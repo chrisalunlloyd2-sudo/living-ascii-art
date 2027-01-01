@@ -13,6 +13,10 @@
       "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
     },
     {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "link": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
       "title": "Detecting speech without AI in just 18 KiB of C",
       "link": "https://arxiv.org/abs/2612.49265"
     },
@@ -27,10 +31,6 @@
     {
       "title": "localhost has automatic subdomains",
       "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
-    },
-    {
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "link": "https://news.ycombinator.com/item?id=51150413"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T22:45:26.957458+00:00"
+  "timestamp": "2027-01-01T22:55:28.644697+00:00"
 }
