@@ -1,61 +1,61 @@
 {
   "headlines": [
     {
+      "title": "localhost has automatic subdomains",
+      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "link": "https://github.com/openai/codex/issues/71902"
+    },
+    {
+      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+      "link": "https://thelastshelf.org/"
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "link": "https://news.ycombinator.com/item?id=51145835"
+    },
+    {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "link": "https://river.ai/river-1-base"
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-    },
-    {
-      "title": "The $25B Eigenvector [pdf]",
-      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf"
-    },
-    {
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-      "link": "https://news.ycombinator.com/item?id=51139671"
-    },
-    {
-      "title": "Open Problems in History",
-      "link": "https://historyproblems.com/about"
-    },
-    {
-      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "link": "https://pathguided.com/reports/workhorses"
-    },
-    {
-      "title": "Grok 5",
-      "link": "https://spacexsi.com/news/grok-5"
-    },
-    {
-      "title": "Grok 5 and River-1-Base",
-      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+      "title": "How not to release historic source code (2024)",
+      "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -7.0,
-    "label": "Heavy snow",
-    "wind_kmh": 11.0,
+    "now_c": -9.0,
+    "label": "Clear ",
+    "wind_kmh": 10.0,
     "days": [
       {
-        "date": "2026-12-31",
-        "label": "Light snow showers",
-        "high": -7.0,
-        "low": -12.0
-      },
-      {
         "date": "2027-01-01",
-        "label": "Partly Cloudy ",
-        "high": -7.0,
-        "low": -11.0
+        "label": "Sunny",
+        "high": -5.0,
+        "low": -10.0
       },
       {
         "date": "2027-01-02",
         "label": "Overcast ",
-        "high": -8.0,
-        "low": -13.0
+        "high": -7.0,
+        "low": -12.0
+      },
+      {
+        "date": "2027-01-03",
+        "label": "Light freezing rain",
+        "high": -5.0,
+        "low": -9.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T03:05:09.632343+00:00"
+  "timestamp": "2027-01-01T14:33:24.152649+00:00"
 }
