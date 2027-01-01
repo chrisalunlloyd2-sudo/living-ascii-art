@@ -13,24 +13,24 @@
       "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
     },
     {
-      "title": "What if the bottleneck is software demand, not supply?",
-      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
-    },
-    {
       "title": "Tell HN: Travis CI shutting down by July 2027",
       "link": "https://news.ycombinator.com/item?id=51150413"
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
     },
     {
       "title": "Newer Claude seems more willing to implement user tracking",
       "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
     },
     {
-      "title": "Chongqing on Cyberpunk 35mm",
-      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
-    },
-    {
       "title": "Fil-C's Legacy Capability Models",
       "link": "https://fil-c.org/legacy_capability_models"
+    },
+    {
+      "title": "Chongqing on Cyberpunk 35mm",
+      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T20:36:30.045210+00:00"
+  "timestamp": "2027-01-01T20:45:40.261284+00:00"
 }
