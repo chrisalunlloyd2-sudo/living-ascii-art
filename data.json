@@ -5,6 +5,10 @@
       "link": "https://river.ai/river-1-base"
     },
     {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+    },
+    {
       "title": "Claude Sift Beacon Evidence",
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
     },
@@ -13,31 +17,27 @@
       "link": "https://historyproblems.com/about"
     },
     {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
-    },
-    {
       "title": "Grok 5",
       "link": "https://spacexsi.com/news/grok-5"
     },
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "link": "https://news.ycombinator.com/item?id=51139671"
     },
     {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "link": "https://twitter.com/thdxr/status/2138493207973376212"
+      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "link": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/"
     },
     {
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf"
+      "title": "Fil-C Forks",
+      "link": "https://fil-c.org/forks"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
     "now_c": -7.0,
-    "label": "Moderate or heavy snow showers",
-    "wind_kmh": 8.0,
+    "label": "Heavy snow",
+    "wind_kmh": 10.0,
     "days": [
       {
         "date": "2026-12-31",
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "stale",
+    "status": "live",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,17 +262,17 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "stale"
+    "swarm_status": "live"
   },
   "seo": {},
   "workflow_cards": [],
   "walkthroughs": [],
   "daily_flex": {
     "type": "stats",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "title": "Kernel // Live Stats Board",
     "description": "Programmatic flex: live BDI-FSM fleet stats rendered as ASCII, pulled from the real agent state. No static sine wave - this board reads what the fleet actually did.",
-    "seed": 20261231,
+    "seed": 20270101,
     "vote_options": [
       "ascii_sine",
       "fractal_tree",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2026-12-31T23:04:47.267967+00:00"
+  "timestamp": "2027-01-01T00:05:04.031919+00:00"
 }
