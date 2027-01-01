@@ -5,16 +5,20 @@
       "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
     },
     {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "link": "https://github.com/openai/codex/issues/71902"
-    },
-    {
       "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
       "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
     },
     {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "link": "https://github.com/openai/codex/issues/71902"
+    },
+    {
       "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
       "link": "https://thelastshelf.org/"
+    },
+    {
+      "title": "Public Domain Day 2027 in Literature",
+      "link": "https://standardebooks.org/blog/public-domain-day-2027"
     },
     {
       "title": "Tell HN: You can't ever change your Anthropic email",
@@ -27,10 +31,6 @@
     {
       "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
       "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
-    },
-    {
-      "title": "How not to release historic source code (2024)",
-      "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T15:43:46.338449+00:00"
+  "timestamp": "2027-01-01T15:54:50.859442+00:00"
 }
