@@ -25,12 +25,12 @@
       "link": "https://thelastshelf.org/"
     },
     {
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
+      "title": "Functor, Applicative, Monad",
+      "link": "https://vitez.me/functor-applicative-monad"
     },
     {
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "link": "https://news.ycombinator.com/item?id=51145835"
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T16:36:22.921893+00:00"
+  "timestamp": "2027-01-01T16:46:09.086716+00:00"
 }
