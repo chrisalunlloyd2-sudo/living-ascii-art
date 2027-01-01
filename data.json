@@ -21,12 +21,12 @@
       "link": "https://news.ycombinator.com/item?id=51150413"
     },
     {
-      "title": "Chongqing on Cyberpunk 35mm",
-      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
-    },
-    {
       "title": "Newer Claude seems more willing to implement user tracking",
       "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    },
+    {
+      "title": "Chongqing on Cyberpunk 35mm",
+      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
     },
     {
       "title": "The Bell: A Muon Detecting Christmas Ornament",
@@ -35,27 +35,27 @@
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -9.0,
+    "now_c": -7.0,
     "label": "Sunny",
-    "wind_kmh": 8.0,
+    "wind_kmh": 9.0,
     "days": [
       {
         "date": "2027-01-01",
         "label": "Sunny",
         "high": -6.0,
-        "low": -11.0
+        "low": -10.0
       },
       {
         "date": "2027-01-02",
         "label": "Overcast ",
         "high": -7.0,
-        "low": -12.0
+        "low": -13.0
       },
       {
         "date": "2027-01-03",
         "label": "Light freezing rain",
-        "high": -6.0,
-        "low": -9.0
+        "high": -5.0,
+        "low": -8.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T19:46:28.274603+00:00"
+  "timestamp": "2027-01-01T20:11:15.083902+00:00"
 }
