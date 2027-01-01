@@ -17,16 +17,16 @@
       "link": "https://standardebooks.org/blog/public-domain-day-2027"
     },
     {
-      "title": "Crusader Kings III and AI Use",
-      "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/"
-    },
-    {
       "title": "Chongqing on Cyberpunk 35mm",
       "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
     },
     {
-      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    },
+    {
+      "title": "Functor, Applicative, Monad",
+      "link": "https://vitez.me/functor-applicative-monad"
     },
     {
       "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T17:55:09.373468+00:00"
+  "timestamp": "2027-01-01T18:12:10.243196+00:00"
 }
