@@ -5,12 +5,16 @@
       "link": "https://river.ai/river-1-base"
     },
     {
-      "title": "What Do People Do All Day?",
-      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"
+      "title": "The $25B Eigenvector [pdf]",
+      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf"
     },
     {
       "title": "Claude Sift Beacon Evidence",
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+      "title": "What Do People Do All Day?",
+      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"
     },
     {
       "title": "Open Problems in History",
@@ -21,16 +25,12 @@
       "link": "https://news.ycombinator.com/item?id=51139671"
     },
     {
-      "title": "The $25B Eigenvector [pdf]",
-      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf"
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
     },
     {
       "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
-    },
-    {
-      "title": "Grok 5",
-      "link": "https://spacexsi.com/news/grok-5"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T01:04:48.381422+00:00"
+  "timestamp": "2027-01-01T02:07:19.629788+00:00"
 }
