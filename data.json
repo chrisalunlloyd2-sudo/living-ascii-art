@@ -5,8 +5,8 @@
       "link": "https://river.ai/river-1-base"
     },
     {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+      "title": "What Do People Do All Day?",
+      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"
     },
     {
       "title": "Claude Sift Beacon Evidence",
@@ -17,20 +17,20 @@
       "link": "https://historyproblems.com/about"
     },
     {
-      "title": "Grok 5",
-      "link": "https://spacexsi.com/news/grok-5"
-    },
-    {
       "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
       "link": "https://news.ycombinator.com/item?id=51139671"
     },
     {
-      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-      "link": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/"
+      "title": "The $25B Eigenvector [pdf]",
+      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf"
     },
     {
-      "title": "Fil-C Forks",
-      "link": "https://fil-c.org/forks"
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+    },
+    {
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T00:05:04.031919+00:00"
+  "timestamp": "2027-01-01T01:04:48.381422+00:00"
 }
