@@ -1,43 +1,43 @@
 {
   "headlines": [
     {
-      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
-    },
-    {
-      "title": "The frustrations of Show HN in the AI age",
-      "link": "https://timjansen.id/p/feed/post/21"
-    },
-    {
       "title": "localhost has automatic subdomains",
       "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
     },
     {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "link": "https://github.com/openai/codex/issues/71902"
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
-      "title": "Chongqing on Cyberpunk 35mm",
-      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
     },
     {
       "title": "Public Domain Day 2027 in Literature",
       "link": "https://standardebooks.org/blog/public-domain-day-2027"
     },
     {
+      "title": "Crusader Kings III and AI Use",
+      "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/"
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+    },
+    {
       "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
       "link": "https://www.workatastartup.com/jobs/130666"
     },
     {
-      "title": "What If the Bottleneck Is Software Demand, Not Supply?",
-      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+      "title": "Chongqing on Cyberpunk 35mm",
+      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
     }
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -10.0,
-    "label": "Clear ",
-    "wind_kmh": 9.0,
+    "now_c": -9.0,
+    "label": "Sunny",
+    "wind_kmh": 8.0,
     "days": [
       {
         "date": "2027-01-01",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T17:20:17.915011+00:00"
+  "timestamp": "2027-01-01T17:35:52.691831+00:00"
 }
