@@ -21,16 +21,16 @@
       "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
     },
     {
-      "title": "Chongqing on Cyberpunk 35mm",
-      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
-    },
-    {
       "title": "Travis CI shutting down by July 2027",
       "link": "https://news.ycombinator.com/item?id=51150413"
     },
     {
-      "title": "Public Domain Day 2027 in Literature",
-      "link": "https://standardebooks.org/blog/public-domain-day-2027"
+      "title": "Chongqing on Cyberpunk 35mm",
+      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
+    },
+    {
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "link": "https://github.com/idlehandsdev/the-bell"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T19:20:29.221592+00:00"
+  "timestamp": "2027-01-01T19:36:33.624989+00:00"
 }
