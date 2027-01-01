@@ -82,6 +82,13 @@
         "path": "$.proofs[10].ts"
       }
     ],
+    "02z": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
+      }
+    ],
     "04": [
       {
         "count": 1,
@@ -120,23 +127,11 @@
         "path": "$.proofs[7].ts"
       }
     ],
-    "086716": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "09": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.proofs[6].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "0a97427544e9": [
@@ -420,6 +415,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
+      }
+    ],
+    "20": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "200": [
@@ -1059,6 +1061,13 @@
         "path": "$.proofs[19].ts"
       }
     ],
+    "35mm": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].title"
+      }
+    ],
     "35z": [
       {
         "count": 1,
@@ -1091,13 +1100,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.vitals_history[8].ts"
-      }
-    ],
-    "37": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
       }
     ],
     "37z": [
@@ -1292,13 +1294,6 @@
         "path": "$.reviews[4].summary"
       }
     ],
-    "46": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "46z": [
       {
         "count": 1,
@@ -1463,6 +1458,11 @@
       {
         "count": 1,
         "doc": 0,
+        "path": "$.generated_utc"
+      },
+      {
+        "count": 1,
+        "doc": 0,
         "path": "$.proofs[5].ts"
       }
     ],
@@ -1478,6 +1478,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[10].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "56": [
@@ -1485,13 +1490,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[3].ts"
-      }
-    ],
-    "56z": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
       }
     ],
     "57": [
@@ -1552,6 +1550,13 @@
         "count": 1,
         "doc": 2,
         "path": "$.votes.daily-flex-mc-1.reasoning.viper-kernel"
+      }
+    ],
+    "639690": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "66c1edfa2e74": [
@@ -2091,13 +2096,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[1].body"
-      }
-    ],
-    "amount": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
       }
     ],
     "an": [
@@ -3122,13 +3120,6 @@
         "path": "$.reviews[4].body"
       }
     ],
-    "cancer-causing": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
-      }
-    ],
     "candidate": [
       {
         "count": 1,
@@ -3240,6 +3231,20 @@
         "count": 1,
         "doc": 1,
         "path": "$.forums.categories[0].description"
+      }
+    ],
+    "chongqing": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].title"
+      }
+    ],
+    "chongqing-on-cyberpunk-35mm": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].link"
       }
     ],
     "chris": [
@@ -3817,6 +3822,13 @@
         "path": "$.reviews[1].body"
       }
     ],
+    "cyberpunk": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].title"
+      }
+    ],
     "d3349d09f022": [
       {
         "count": 1,
@@ -4305,20 +4317,6 @@
         "path": "$.reviews[4].body"
       }
     ],
-    "dow": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
-      }
-    ],
-    "dow-dioxane-mississippi-river-louisiana": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].link"
-      }
-    ],
     "down": [
       {
         "count": 1,
@@ -4412,13 +4410,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[13].detail"
-      }
-    ],
-    "dumped": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
       }
     ],
     "e-waste": [
@@ -4937,13 +4928,6 @@
         "count": 1,
         "doc": 2,
         "path": "$.votes.daily-flex-mc-1.reasoning.kai9000ce"
-      }
-    ],
-    "floodlightnews": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].link"
       }
     ],
     "floor": [
@@ -6134,11 +6118,6 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[7].title"
-      },
-      {
-        "count": 1,
-        "doc": 1,
         "path": "$.reviews[3].body"
       }
     ],
@@ -6633,11 +6612,6 @@
       }
     ],
     "likely": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
-      },
       {
         "count": 1,
         "doc": 1,
@@ -7213,13 +7187,6 @@
         "path": "$.reviews[4].body"
       }
     ],
-    "mississippi": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
-      }
-    ],
     "mit": [
       {
         "count": 1,
@@ -7479,6 +7446,13 @@
         "path": "$.votes.repo-priority-2026-07-15.reasoning.viper-kernel"
       }
     ],
+    "net": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].link"
+      }
+    ],
     "network": [
       {
         "count": 1,
@@ -7709,11 +7683,6 @@
         "path": "$.headlines[2].title"
       },
       {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
-      },
-      {
         "count": 2,
         "doc": 1,
         "path": "$.reviews[0].body"
@@ -7791,6 +7760,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[13].detail"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].title"
       },
       {
         "count": 1,
@@ -8042,11 +8016,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.headlines[5].link"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].link"
       }
     ],
     "organic": [
@@ -9099,13 +9068,6 @@
         "path": "$.blocks[13].detail"
       }
     ],
-    "record": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
-      }
-    ],
     "recover": [
       {
         "count": 1,
@@ -9379,13 +9341,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
-      }
-    ],
-    "river": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
       }
     ],
     "rough": [
@@ -9776,6 +9731,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[5].body"
+      }
+    ],
+    "shellzine": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].link"
       }
     ],
     "shines": [
@@ -11089,13 +11051,6 @@
         "count": 1,
         "doc": 2,
         "path": "$.votes.daily-flex-mc-1.reasoning.quantum-asm"
-      }
-    ],
-    "toxin": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
       }
     ],
     "trails": [
