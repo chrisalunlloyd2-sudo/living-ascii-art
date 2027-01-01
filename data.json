@@ -21,16 +21,16 @@
       "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
     },
     {
-      "title": "The Bell: A Muon Detecting Christmas Ornament",
-      "link": "https://github.com/idlehandsdev/the-bell"
-    },
-    {
       "title": "Public Domain Day 2027 in Literature",
       "link": "https://standardebooks.org/blog/public-domain-day-2027"
     },
     {
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "link": "https://news.ycombinator.com/item?id=51146328"
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "link": "https://github.com/idlehandsdev/the-bell"
+    },
+    {
+      "title": "Oopsie: A new project from Matt Godbolt",
+      "link": "https://ooopsie.dev/#program=sum-array"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T18:48:21.622417+00:00"
+  "timestamp": "2027-01-01T18:57:09.254659+00:00"
 }
