@@ -77,23 +77,11 @@
         "path": "$.headlines[3].link"
       }
     ],
-    "018343": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "02": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.blocks[14].detail"
-      },
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
       },
       {
         "count": 1,
@@ -106,11 +94,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[4].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "05": [
@@ -177,11 +160,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[15].detail"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "100": [
@@ -378,6 +356,13 @@
         "path": "$.growth.pending[0].proposed_at"
       }
     ],
+    "15z": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
+      }
+    ],
     "16": [
       {
         "count": 1,
@@ -425,6 +410,13 @@
         "path": "$.proofs[2].ts"
       }
     ],
+    "19": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
+      }
+    ],
     "1a15df740b3a": [
       {
         "count": 1,
@@ -437,6 +429,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
+      }
+    ],
+    "20": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "200": [
@@ -832,6 +831,11 @@
       {
         "count": 1,
         "doc": 1,
+        "path": "$.headlines[6].title"
+      },
+      {
+        "count": 1,
+        "doc": 1,
         "path": "$.headlines[7].title"
       }
     ],
@@ -907,6 +911,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.vitals_history[3].ts"
+      }
+    ],
+    "221592": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "24": [
@@ -1003,6 +1014,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[14].title"
+      }
+    ],
+    "29": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "2c88d569fba4": [
@@ -1417,6 +1435,13 @@
         "path": "$.growth.pending[0].proposed_at"
       }
     ],
+    "51150413": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].link"
+      }
+    ],
     "519009d826bd": [
       {
         "count": 1,
@@ -1532,13 +1557,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.vitals_history[7].ts"
-      }
-    ],
-    "59z": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
       }
     ],
     "5da888c8f936": [
@@ -2635,13 +2653,6 @@
         "path": "$.reviews[4].body"
       }
     ],
-    "bell": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[6].title"
-      }
-    ],
     "below": [
       {
         "count": 1,
@@ -3044,6 +3055,11 @@
       {
         "count": 1,
         "doc": 1,
+        "path": "$.headlines[6].title"
+      },
+      {
+        "count": 1,
+        "doc": 1,
         "path": "$.reviews[0].body"
       }
     ],
@@ -3280,18 +3296,18 @@
         "path": "$.seats[9].name"
       }
     ],
-    "christmas": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[6].title"
-      }
-    ],
     "churn": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.blocks[13].title"
+      }
+    ],
+    "ci": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].title"
       }
     ],
     "classical": [
@@ -4030,13 +4046,6 @@
         "path": "$.seats[10].name"
       }
     ],
-    "detecting": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[6].title"
-      }
-    ],
     "deterministic": [
       {
         "count": 1,
@@ -4347,6 +4356,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[9].title"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].title"
       }
     ],
     "download": [
@@ -5174,11 +5188,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.headlines[0].link"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[6].link"
       }
     ],
     "give": [
@@ -5802,6 +5811,13 @@
         "path": "$.reviews[0].body"
       }
     ],
+    "id": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].link"
+      }
+    ],
     "ideal": [
       {
         "count": 1,
@@ -5860,13 +5876,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[16].detail"
-      }
-    ],
-    "idlehandsdev": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[6].link"
       }
     ],
     "if": [
@@ -6186,6 +6195,13 @@
         "path": "$.votes.repo-priority-2026-07-15.reasoning.quantum-asm"
       }
     ],
+    "item": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].link"
+      }
+    ],
     "items": [
       {
         "count": 1,
@@ -6274,6 +6290,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
+      }
+    ],
+    "july": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].title"
       }
     ],
     "just": [
@@ -7276,13 +7299,6 @@
         "path": "$.votes.daily-flex-mc-1.reasoning.kai9000ce"
       }
     ],
-    "muon": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[6].title"
-      }
-    ],
     "muse": [
       {
         "count": 1,
@@ -7460,6 +7476,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.headlines[4].link"
+      }
+    ],
+    "news": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].link"
       }
     ],
     "no": [
@@ -7959,13 +7982,6 @@
         "count": 1,
         "doc": 2,
         "path": "$.votes.daily-flex-mc-1.reasoning.viper-kernel"
-      }
-    ],
-    "ornament": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[6].title"
       }
     ],
     "other": [
@@ -9803,6 +9819,13 @@
         "path": "$.forums.categories[2].title"
       }
     ],
+    "shutting": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].title"
+      }
+    ],
     "sibling": [
       {
         "count": 1,
@@ -10805,13 +10828,6 @@
         "path": "$.reviews[5].body"
       }
     ],
-    "the-bell": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[6].link"
-      }
-    ],
     "their": [
       {
         "count": 1,
@@ -11064,6 +11080,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[9].kind"
+      }
+    ],
+    "travis": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].title"
       }
     ],
     "trellis": [
@@ -12227,6 +12250,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].title"
+      }
+    ],
+    "ycombinator": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].link"
       }
     ],
     "yet": [
