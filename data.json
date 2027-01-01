@@ -29,8 +29,8 @@
       "link": "https://www.heliosinc.ai/engineer"
     },
     {
-      "title": "Fil-C's Legacy Capability Models",
-      "link": "https://fil-c.org/legacy_capability_models"
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "link": "https://arxiv.org/abs/2612.49265"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T21:29:05.919336+00:00"
+  "timestamp": "2027-01-01T21:38:37.957525+00:00"
 }
