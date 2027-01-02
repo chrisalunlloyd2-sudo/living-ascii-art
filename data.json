@@ -1,6 +1,10 @@
 {
   "headlines": [
     {
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "link": "https://data.pewdiepie.com/"
+    },
+    {
       "title": "Stewart Brand has died",
       "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
     },
@@ -13,6 +17,10 @@
       "link": "https://font.subf.dev/?v=8"
     },
     {
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "link": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/"
+    },
+    {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014"
     },
@@ -23,14 +31,6 @@
     {
       "title": "3D printing: How we print our own server parts",
       "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
-    },
-    {
-      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
-      "link": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/"
-    },
-    {
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T12:14:40.677768+00:00"
+  "timestamp": "2027-01-02T12:27:55.140098+00:00"
 }
