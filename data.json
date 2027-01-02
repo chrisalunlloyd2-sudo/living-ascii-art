@@ -29,8 +29,8 @@
       "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
     },
     {
-      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
-      "link": "https://ooopsie.dev/"
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T06:34:54.540205+00:00"
+  "timestamp": "2027-01-02T06:46:17.504319+00:00"
 }
