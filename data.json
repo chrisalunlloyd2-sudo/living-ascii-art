@@ -13,16 +13,16 @@
       "link": "https://ooopsie.dev/"
     },
     {
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+    },
+    {
       "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
       "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
     },
     {
       "title": "Detecting speech without AI in just 18 KiB of C",
       "link": "https://arxiv.org/abs/2612.49265"
-    },
-    {
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
     },
     {
       "title": "What if the bottleneck is software demand, not supply?",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T00:55:56.824598+00:00"
+  "timestamp": "2027-01-02T01:12:15.542206+00:00"
 }
