@@ -75,6 +75,11 @@
         "count": 2,
         "doc": 1,
         "path": "$.headlines[0].link"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "02": [
@@ -87,6 +92,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[11].ts"
+      }
+    ],
+    "0265407518761225": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].link"
       }
     ],
     "04": [
@@ -127,13 +139,6 @@
         "path": "$.proofs[8].ts"
       }
     ],
-    "080842": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "09": [
       {
         "count": 1,
@@ -172,6 +177,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[15].detail"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].link"
       }
     ],
     "100": [
@@ -213,6 +223,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[3].ts"
+      }
+    ],
+    "1177": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].link"
       }
     ],
     "12": [
@@ -387,11 +404,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[10].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "17-year-old": [
@@ -952,11 +964,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.vitals_history[5].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "27": [
@@ -1122,6 +1129,20 @@
         "count": 1,
         "doc": 0,
         "path": "$.vitals_history[8].ts"
+      }
+    ],
+    "37": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
+      }
+    ],
+    "376417": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "37z": [
@@ -3473,6 +3494,11 @@
         "count": 1,
         "doc": 1,
         "path": "$.headlines[5].link"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].link"
       }
     ],
     "command": [
@@ -4021,13 +4047,6 @@
         "path": "$.reviews[4].body"
       }
     ],
-    "dev": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].link"
-      }
-    ],
     "developers": [
       {
         "count": 1,
@@ -4160,6 +4179,11 @@
       {
         "count": 1,
         "doc": 1,
+        "path": "$.headlines[7].title"
+      },
+      {
+        "count": 1,
+        "doc": 1,
         "path": "$.reviews[0].body"
       },
       {
@@ -4186,6 +4210,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[5].body"
+      }
+    ],
+    "doi": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].link"
       }
     ],
     "doing": [
@@ -4494,6 +4525,13 @@
         "path": "$.blocks[14].ref"
       }
     ],
+    "epub": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].link"
+      }
+    ],
     "event": [
       {
         "count": 1,
@@ -4596,13 +4634,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[14].detail"
-      }
-    ],
-    "explorer": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
       }
     ],
     "exposure": [
@@ -4961,6 +4992,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[1].summary"
+      }
+    ],
+    "friend": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].title"
       }
     ],
     "front": [
@@ -5708,11 +5746,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.headlines[3].title"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
       }
     ],
     "homelab": [
@@ -5743,11 +5776,23 @@
         "path": "$.reviews[2].body"
       }
     ],
+    "hours": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].title"
+      }
+    ],
     "how": [
       {
         "count": 1,
         "doc": 1,
         "path": "$.headlines[5].title"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].title"
       },
       {
         "count": 1,
@@ -6086,11 +6131,6 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[7].title"
-      },
-      {
-        "count": 1,
-        "doc": 1,
         "path": "$.reviews[4].body"
       }
     ],
@@ -6187,6 +6227,11 @@
       }
     ],
     "it": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].title"
+      },
       {
         "count": 5,
         "doc": 1,
@@ -6299,6 +6344,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[15].detail"
+      }
+    ],
+    "journals": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].link"
       }
     ],
     "js": [
@@ -7034,11 +7086,25 @@
         "path": "$.about.links.Walkthroughs guide"
       }
     ],
+    "make": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].title"
+      }
+    ],
     "manual": [
       {
         "count": 1,
         "doc": 2,
         "path": "$.growth.repo_adds[0].source"
+      }
+    ],
+    "many": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].title"
       }
     ],
     "marker": [
@@ -7802,18 +7868,6 @@
         "path": "$.reviews[4].body"
       }
     ],
-    "ooopsie": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].link"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
-      }
-    ],
     "open": [
       {
         "count": 1,
@@ -8021,13 +8075,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[5].body"
-      }
-    ],
-    "out-of-order": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
       }
     ],
     "output": [
@@ -8290,11 +8337,6 @@
       }
     ],
     "pipeline": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
-      },
       {
         "count": 1,
         "doc": 2,
@@ -9465,6 +9507,13 @@
         "path": "$.blocks[14].detail"
       }
     ],
+    "sagepub": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].link"
+      }
+    ],
     "sandbox": [
       {
         "count": 1,
@@ -9818,13 +9867,6 @@
         "path": "$.reviews[5].body"
       }
     ],
-    "show": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
-      }
-    ],
     "showcase": [
       {
         "count": 1,
@@ -9863,13 +9905,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.headlines[4].link"
-      }
-    ],
-    "simulator": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
       }
     ],
     "sine": [
@@ -10706,6 +10741,11 @@
       {
         "count": 1,
         "doc": 1,
+        "path": "$.headlines[7].title"
+      },
+      {
+        "count": 1,
+        "doc": 1,
         "path": "$.reviews[0].body"
       },
       {
@@ -10917,6 +10957,11 @@
         "count": 1,
         "doc": 1,
         "path": "$.headlines[3].title"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[7].title"
       },
       {
         "count": 1,

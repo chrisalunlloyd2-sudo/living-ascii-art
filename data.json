@@ -29,8 +29,8 @@
       "link": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
-      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
-      "link": "https://ooopsie.dev/"
+      "title": "How many hours does it take to make a friend?",
+      "link": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T08:26:17.080842+00:00"
+  "timestamp": "2027-01-02T08:37:01.376417+00:00"
 }
