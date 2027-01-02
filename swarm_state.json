@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": "2027-01-02T08:45:24Z",
+  "generated_utc": "2027-01-02T09:05:03Z",
   "courier": {
     "name": "swarm_pages_courier",
     "host": "viper-main"
@@ -57,7 +57,7 @@
         "port": 9444,
         "role": "vitals",
         "alive": true,
-        "pid": 32032,
+        "pid": 81912,
         "health": "404-alive",
         "via": "100.126.6.101"
       },
@@ -362,6 +362,12 @@
   ],
   "proofs": [
     {
+      "ts": "2027-01-02T01:49:43",
+      "title": "recover",
+      "hash": "346b5c12c94f",
+      "status": ""
+    },
+    {
       "ts": "2027-01-01T23:44:35",
       "title": "fail",
       "hash": "e6f73f988fd1",
@@ -473,12 +479,6 @@
       "ts": "2026-12-23T03:41:38",
       "title": "recover",
       "hash": "9e62725cb0ed",
-      "status": ""
-    },
-    {
-      "ts": "2026-12-23T01:40:34",
-      "title": "fail",
-      "hash": "e4148dae326f",
       "status": ""
     }
   ],
