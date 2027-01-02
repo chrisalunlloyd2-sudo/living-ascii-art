@@ -21,12 +21,12 @@
       "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
     },
     {
-      "title": "TRELLIS.3",
-      "link": "https://microsoft.github.io/TRELLIS.3/"
-    },
-    {
       "title": "3D printing: How we print our own server parts",
       "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
+    },
+    {
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
       "title": "Vim flaw allows Linux, macOS command execution when opening files",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T07:36:15.402569+00:00"
+  "timestamp": "2027-01-02T07:46:17.417922+00:00"
 }
