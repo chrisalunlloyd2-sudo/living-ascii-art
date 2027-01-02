@@ -13,12 +13,12 @@
       "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
     },
     {
-      "title": "OpenAudible has been discontinued",
-      "link": "https://openaudible.org/"
-    },
-    {
       "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
       "link": "https://ooopsie.dev/"
+    },
+    {
+      "title": "OpenAudible has been discontinued",
+      "link": "https://openaudible.org/"
     },
     {
       "title": "Vim flaw allows Linux, macOS command execution when opening files",
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "stale",
+    "status": "live",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "stale"
+    "swarm_status": "live"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T02:56:55.833136+00:00"
+  "timestamp": "2027-01-02T03:13:40.845174+00:00"
 }
