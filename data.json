@@ -5,12 +5,12 @@
       "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
     },
     {
-      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
-      "link": "https://data.pewdiepie.com/"
-    },
-    {
       "title": "Blood language: More sweat and tears than proper benchmarking",
       "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
+    },
+    {
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "link": "https://data.pewdiepie.com/"
     },
     {
       "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T12:56:27.219483+00:00"
+  "timestamp": "2027-01-02T13:10:13.739695+00:00"
 }
