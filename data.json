@@ -25,12 +25,12 @@
       "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
     },
     {
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "link": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/"
     },
     {
-      "title": "TRELLIS.3",
-      "link": "https://microsoft.github.io/TRELLIS.3/"
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T11:56:23.256920+00:00"
+  "timestamp": "2027-01-02T12:14:40.677768+00:00"
 }

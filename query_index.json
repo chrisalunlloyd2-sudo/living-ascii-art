@@ -200,6 +200,11 @@
       {
         "count": 1,
         "doc": 0,
+        "path": "$.generated_utc"
+      },
+      {
+        "count": 1,
+        "doc": 0,
         "path": "$.proofs[4].ts"
       }
     ],
@@ -320,6 +325,11 @@
         "count": 3,
         "doc": 1,
         "path": "$.reviews[4].body"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "14th": [
@@ -440,7 +450,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[7].title"
       }
     ],
     "2026-07-15t16": [
@@ -798,7 +808,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].link"
+        "path": "$.headlines[7].link"
       }
     ],
     "2027": [
@@ -810,7 +820,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].link"
+        "path": "$.headlines[7].link"
       }
     ],
     "2027-01-01t23": [
@@ -839,7 +849,7 @@
         "path": "$.proofs[0].ts"
       }
     ],
-    "2027-01-02t11": [
+    "2027-01-02t12": [
       {
         "count": 1,
         "doc": 0,
@@ -901,13 +911,6 @@
         "path": "$.vitals_history[3].ts"
       }
     ],
-    "23": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "24": [
       {
         "count": 1,
@@ -925,13 +928,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[7].hash"
-      }
-    ],
-    "256920": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "26": [
@@ -1009,6 +1005,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[14].title"
+      }
+    ],
+    "28z": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
       }
     ],
     "2c88d569fba4": [
@@ -1181,6 +1184,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[2].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "404-alive": [
@@ -1321,11 +1329,6 @@
       }
     ],
     "47z": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
-      },
       {
         "count": 1,
         "doc": 0,
@@ -1494,11 +1497,6 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.generated_utc"
-      },
-      {
-        "count": 1,
-        "doc": 0,
         "path": "$.proofs[7].ts"
       }
     ],
@@ -1521,11 +1519,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[5].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "57": [
@@ -1593,6 +1586,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[2].hash"
+      }
+    ],
+    "677768": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "6ac1357f5b5c": [
@@ -1787,6 +1787,13 @@
         "path": "$.reviews[4].body"
       }
     ],
+    "acm": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].link"
+      }
+    ],
     "across": [
       {
         "count": 2,
@@ -1951,11 +1958,23 @@
         "path": "$.agents.viper-kernel.role"
       }
     ],
+    "agentic": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].title"
+      }
+    ],
     "ai": [
       {
         "count": 1,
         "doc": 1,
         "path": "$.headlines[3].title"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].title"
       },
       {
         "count": 1,
@@ -3106,6 +3125,13 @@
         "path": "$.blocks[13].detail"
       }
     ],
+    "cacm": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].link"
+      }
+    ],
     "calendar": [
       {
         "count": 1,
@@ -3586,6 +3612,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
+      }
+    ],
+    "computing": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].title"
       }
     ],
     "connection": [
@@ -4492,6 +4525,13 @@
         "path": "$.blocks[14].ref"
       }
     ],
+    "era": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].title"
+      }
+    ],
     "event": [
       {
         "count": 1,
@@ -5190,11 +5230,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.headlines[1].link"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].link"
       }
     ],
     "give": [
@@ -5954,9 +5989,14 @@
         "path": "$.headlines[3].title"
       },
       {
-        "count": 2,
+        "count": 1,
         "doc": 1,
         "path": "$.headlines[6].title"
+      },
+      {
+        "count": 2,
+        "doc": 1,
+        "path": "$.headlines[7].title"
       },
       {
         "count": 2,
@@ -6115,11 +6155,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.about.links.Interactive swarm view"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].link"
       }
     ],
     "is": [
@@ -6265,7 +6300,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].link"
+        "path": "$.headlines[7].link"
       }
     ],
     "javascript": [
@@ -6802,7 +6837,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[7].title"
       }
     ],
     "lloyd": [
@@ -6979,7 +7014,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[7].title"
       },
       {
         "count": 1,
@@ -7147,13 +7182,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[13].detail"
-      }
-    ],
-    "microsoft": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].link"
       }
     ],
     "min": [
@@ -7431,7 +7459,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].link"
+        "path": "$.headlines[7].link"
       }
     ],
     "network": [
@@ -7638,6 +7666,13 @@
         "path": "$.votes.daily-flex-mc-1.reasoning.quantum-asm"
       }
     ],
+    "novice": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].title"
+      }
+    ],
     "now": [
       {
         "count": 1,
@@ -7668,7 +7703,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[7].title"
       },
       {
         "count": 2,
@@ -7902,6 +7937,13 @@
         "path": "$.reviews[5].summary"
       }
     ],
+    "opinion": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].link"
+      }
+    ],
     "option": [
       {
         "count": 1,
@@ -7987,6 +8029,13 @@
         "count": 1,
         "doc": 2,
         "path": "$.agents.hermes.role"
+      }
+    ],
+    "org": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].link"
       }
     ],
     "organic": [
@@ -8563,6 +8612,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.daily_flex.description"
+      }
+    ],
+    "programming": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].title"
       }
     ],
     "project": [
@@ -9859,7 +9915,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].link"
+        "path": "$.headlines[7].link"
       }
     ],
     "sine": [
@@ -10760,6 +10816,20 @@
         "path": "$.reviews[4].body"
       }
     ],
+    "teaching": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].title"
+      }
+    ],
+    "teaching-novice-computing-and-programming-in-the-agentic-ai-era": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[6].link"
+      }
+    ],
     "tears": [
       {
         "count": 1,
@@ -10986,7 +11056,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[7].title"
       },
       {
         "count": 1,
@@ -11100,18 +11170,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[9].kind"
-      }
-    ],
-    "trellis": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].link"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[7].title"
       }
     ],
     "trigger": [
@@ -12284,7 +12342,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[7].title"
       }
     ],
     "yet": [
