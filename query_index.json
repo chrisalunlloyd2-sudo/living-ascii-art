@@ -8,7 +8,7 @@
       "stale": false
     },
     {
-      "age_hours": 0.0,
+      "age_hours": 0.18,
       "id": 1,
       "leaves": 171,
       "source": "data.json",
@@ -201,13 +201,6 @@
         "path": "$.house.services[6].via"
       }
     ],
-    "10z": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
-      }
-    ],
     "11": [
       {
         "count": 1,
@@ -311,11 +304,6 @@
       }
     ],
     "13": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
-      },
       {
         "count": 1,
         "doc": 1,
@@ -894,6 +882,13 @@
         "path": "$.weather.days[2].date"
       }
     ],
+    "20z": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
+      }
+    ],
     "210991": [
       {
         "count": 1,
@@ -1060,6 +1055,11 @@
       }
     ],
     "32": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
+      },
       {
         "count": 1,
         "doc": 1,
