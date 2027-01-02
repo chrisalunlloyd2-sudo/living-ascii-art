@@ -17,6 +17,10 @@
       "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
     },
     {
+      "title": "I don't get the 'Weight-Space Programming' hype",
+      "link": "https://char.lt/blog/2027/01/on-weight-space-programming/"
+    },
+    {
       "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
       "link": "https://font.subf.dev/?v=8"
     },
@@ -27,10 +31,6 @@
     {
       "title": "StarCraft Ghost Full Game Restored (Mostly)",
       "link": "https://ghost.hack.build"
-    },
-    {
-      "title": "I don't get the 'Weight-Space Programming' hype",
-      "link": "https://char.lt/blog/2027/01/on-weight-space-programming/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T14:47:43.854122+00:00"
+  "timestamp": "2027-01-02T14:57:05.206428+00:00"
 }
