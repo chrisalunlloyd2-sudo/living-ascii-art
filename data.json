@@ -1,6 +1,10 @@
 {
   "headlines": [
     {
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
+    },
+    {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014"
     },
@@ -11,10 +15,6 @@
     {
       "title": "TRELLIS.3",
       "link": "https://microsoft.github.io/TRELLIS.3/"
-    },
-    {
-      "title": "Stewart Brand has died",
-      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
     },
     {
       "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T03:46:52.558056+00:00"
+  "timestamp": "2027-01-02T03:56:19.291212+00:00"
 }
