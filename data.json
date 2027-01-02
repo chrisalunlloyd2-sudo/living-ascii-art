@@ -1,10 +1,6 @@
 {
   "headlines": [
     {
-      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-      "link": "https://www.petervijeh.com/projects/iran-strike"
-    },
-    {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014"
     },
@@ -13,7 +9,7 @@
       "link": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
-      "title": "OpenAudible Has Been Discontinued",
+      "title": "OpenAudible has been discontinued",
       "link": "https://openaudible.org/"
     },
     {
@@ -31,6 +27,10 @@
     {
       "title": "Detecting speech without AI in just 18 KiB of C",
       "link": "https://arxiv.org/abs/2612.49265"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T02:15:46.964216+00:00"
+  "timestamp": "2027-01-02T02:28:54.221818+00:00"
 }
