@@ -9,12 +9,12 @@
       "link": "https://ghost.hack.build"
     },
     {
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "link": "https://news.ycombinator.com/item?id=51147014"
-    },
-    {
       "title": "Blood language: More sweat and tears than proper benchmarking",
       "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "link": "https://news.ycombinator.com/item?id=51147014"
     },
     {
       "title": "2026 in LLMs: The year of tools in a loop",
@@ -35,16 +35,10 @@
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -10.0,
-    "label": "Clear ",
-    "wind_kmh": 6.0,
+    "now_c": -11.0,
+    "label": "Smoky haze",
+    "wind_kmh": 8.0,
     "days": [
-      {
-        "date": "2027-01-01",
-        "label": "Sunny",
-        "high": -6.0,
-        "low": -10.0
-      },
       {
         "date": "2027-01-02",
         "label": "Overcast ",
@@ -54,8 +48,14 @@
       {
         "date": "2027-01-03",
         "label": "Overcast ",
-        "high": -6.0,
+        "high": -5.0,
         "low": -8.0
+      },
+      {
+        "date": "2027-01-04",
+        "label": "Heavy snow",
+        "high": -5.0,
+        "low": -10.0
       }
     ],
     "source": "wttr.in"
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T08:12:57.609284+00:00"
+  "timestamp": "2027-01-02T08:26:17.080842+00:00"
 }
