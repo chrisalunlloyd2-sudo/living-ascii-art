@@ -25,12 +25,12 @@
       "link": "https://arxiv.org/abs/2612.49265"
     },
     {
-      "title": "What if the bottleneck is software demand, not supply?",
-      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+      "title": "OpenAudible Has Been Discontinued",
+      "link": "https://openaudible.org/"
     },
     {
-      "title": "localhost has automatic subdomains",
-      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T01:12:15.542206+00:00"
+  "timestamp": "2027-01-02T01:48:35.414197+00:00"
 }
