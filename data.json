@@ -21,16 +21,16 @@
       "link": "https://ghost.hack.build"
     },
     {
+      "title": "Universities are dead. You just haven't noticed yet",
+      "link": "https://dusted.codes/universities-are-already-dead"
+    },
+    {
       "title": "3D printing: How we print our own server parts",
       "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
     },
     {
       "title": "2026 in LLMs: The year of tools in a loop",
       "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
-    },
-    {
-      "title": "TRELLIS.3",
-      "link": "https://microsoft.github.io/TRELLIS.3/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T11:09:18.479360+00:00"
+  "timestamp": "2027-01-02T11:19:12.437026+00:00"
 }
