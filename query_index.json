@@ -464,7 +464,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "2026-07-15t16": [
@@ -836,14 +836,14 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[2].link"
       }
     ],
     "2027": [
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[2].link"
       },
       {
         "count": 1,
@@ -1218,11 +1218,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.vitals_history[6].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "4296cadc280d": [
@@ -1319,13 +1314,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[8].ts"
-      }
-    ],
-    "47": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "47z": [
@@ -1502,13 +1490,6 @@
         "path": "$.proofs[5].ts"
       }
     ],
-    "545459": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "54z": [
       {
         "count": 1,
@@ -1521,6 +1502,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[10].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "56": [
@@ -1528,6 +1514,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[3].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "57": [
@@ -1659,6 +1650,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
+      }
+    ],
+    "833136": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "83ce5e611799": [
@@ -2714,7 +2712,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "before": [
@@ -4168,7 +4166,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "discussion": [
@@ -5438,7 +5436,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "have": [
@@ -5979,7 +5977,7 @@
       {
         "count": 2,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       },
       {
         "count": 2,
@@ -6312,7 +6310,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[2].link"
       }
     ],
     "javascript": [
@@ -6702,22 +6700,12 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.metrics.swarm_status"
-      },
-      {
-        "count": 1,
-        "doc": 1,
         "path": "$.reviews[1].body"
       },
       {
         "count": 1,
         "doc": 1,
         "path": "$.reviews[5].body"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.swarm.status"
       }
     ],
     "living": [
@@ -6865,7 +6853,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "lloyd": [
@@ -7042,7 +7030,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       },
       {
         "count": 1,
@@ -7468,7 +7456,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[2].link"
       }
     ],
     "network": [
@@ -7710,7 +7698,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       },
       {
         "count": 1,
@@ -7915,12 +7903,12 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       },
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "openclaw": [
@@ -8067,7 +8055,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       },
       {
         "count": 1,
@@ -9947,7 +9935,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[2].link"
       }
     ],
     "simulator": [
@@ -10181,6 +10169,16 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[15].detail"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.metrics.swarm_status"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.swarm.status"
       }
     ],
     "stalled": [
@@ -11039,7 +11037,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       },
       {
         "count": 1,
@@ -12325,7 +12323,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "yet": [
