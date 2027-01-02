@@ -25,12 +25,12 @@
       "link": "https://font.subf.dev/?v=8"
     },
     {
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "link": "https://news.ycombinator.com/item?id=51147014"
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "link": "https://data.pewdiepie.com/"
     },
     {
-      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
-      "link": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/"
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "link": "https://news.ycombinator.com/item?id=51147014"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T13:45:22.978138+00:00"
+  "timestamp": "2027-01-02T13:54:38.968427+00:00"
 }
