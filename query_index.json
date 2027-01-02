@@ -8,7 +8,7 @@
       "stale": false
     },
     {
-      "age_hours": 0.31,
+      "age_hours": 0.0,
       "id": 1,
       "leaves": 171,
       "source": "data.json",
@@ -964,11 +964,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[16].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "278af9f67de5": [
@@ -1096,13 +1091,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.vitals_history[10].ts"
-      }
-    ],
-    "36": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "36z": [
@@ -1512,6 +1500,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[10].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "56": [
@@ -1519,6 +1512,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[3].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "57": [
@@ -1645,6 +1643,13 @@
         "path": "$.reviews[4].body"
       }
     ],
+    "824598": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
+      }
+    ],
     "83ce5e611799": [
       {
         "count": 1,
@@ -1703,13 +1708,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[3].title"
-      }
-    ],
-    "934791": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "9444": [
@@ -3400,6 +3398,13 @@
         "count": 1,
         "doc": 2,
         "path": "$.votes.repo-priority-2026-07-15.reasoning.viper-kernel"
+      }
+    ],
+    "clear": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.weather.label"
       }
     ],
     "cli": [
@@ -10400,11 +10405,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.weather.days[0].label"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.weather.label"
       }
     ],
     "supervisor": [
