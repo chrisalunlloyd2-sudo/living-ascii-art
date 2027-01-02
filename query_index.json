@@ -74,7 +74,7 @@
       {
         "count": 2,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[0].link"
       }
     ],
     "02": [
@@ -125,6 +125,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[9].ts"
+      }
+    ],
+    "08z": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
       }
     ],
     "09": [
@@ -197,11 +204,6 @@
       }
     ],
     "11": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
-      },
       {
         "count": 1,
         "doc": 0,
@@ -796,7 +798,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[0].link"
       }
     ],
     "2027-01-01t23": [
@@ -851,13 +853,6 @@
         "path": "$.weather.days[2].date"
       }
     ],
-    "21": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "210991": [
       {
         "count": 1,
@@ -875,6 +870,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[14].detail"
+      }
+    ],
+    "219483": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "22": [
@@ -935,6 +937,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[18].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "278af9f67de5": [
@@ -988,13 +995,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[14].title"
-      }
-    ],
-    "28z": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
       }
     ],
     "2c88d569fba4": [
@@ -1188,13 +1188,6 @@
         "path": "$.proofs[6].ts"
       }
     ],
-    "417200": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "42": [
       {
         "count": 1,
@@ -1313,13 +1306,6 @@
         "path": "$.blocks[8].ts"
       }
     ],
-    "47": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "47z": [
       {
         "count": 1,
@@ -1351,6 +1337,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[3].ts"
+      },
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
       },
       {
         "count": 1,
@@ -1511,6 +1502,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[5].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "57": [
@@ -1720,7 +1716,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[0].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "9d2e9700c028": [
@@ -2062,7 +2058,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[0].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "alert_20261206t190905_fail": [
@@ -2897,7 +2893,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].title"
+        "path": "$.headlines[0].title"
       }
     ],
     "breakdown": [
@@ -3918,7 +3914,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[0].link"
+        "path": "$.headlines[1].link"
       },
       {
         "count": 1,
@@ -4134,7 +4130,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].title"
+        "path": "$.headlines[0].title"
       }
     ],
     "directive": [
@@ -4876,7 +4872,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[0].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "fleet": [
@@ -5442,7 +5438,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].title"
+        "path": "$.headlines[0].title"
       }
     ],
     "have": [
@@ -5828,7 +5824,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[0].link"
       },
       {
         "count": 1,
@@ -6177,7 +6173,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[0].title"
+        "path": "$.headlines[1].title"
       },
       {
         "count": 3,
@@ -7686,7 +7682,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[0].link"
       }
     ],
     "of": [
@@ -8282,12 +8278,12 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[0].link"
+        "path": "$.headlines[1].link"
       },
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[0].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "phase-tracker": [
@@ -8935,7 +8931,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[0].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "race": [
@@ -10302,14 +10298,14 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].title"
+        "path": "$.headlines[0].title"
       }
     ],
     "stewart-brand-dead": [
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[0].link"
       }
     ],
     "streak": [
@@ -11349,7 +11345,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[0].link"
       },
       {
         "count": 1,
@@ -12286,7 +12282,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[0].link"
       },
       {
         "count": 1,
