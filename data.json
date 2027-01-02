@@ -13,12 +13,12 @@
       "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
     },
     {
-      "title": "TRELLIS.3",
-      "link": "https://microsoft.github.io/TRELLIS.3/"
-    },
-    {
       "title": "StarCraft Ghost Full Game Restored (Mostly)",
       "link": "https://ghost.hack.build"
+    },
+    {
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
       "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T05:12:01.474080+00:00"
+  "timestamp": "2027-01-02T05:25:29.946086+00:00"
 }
