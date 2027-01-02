@@ -17,12 +17,12 @@
       "link": "https://news.ycombinator.com/item?id=51147014"
     },
     {
-      "title": "3D printing: How we print our own server parts",
-      "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
-    },
-    {
       "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
       "link": "https://font.subf.dev/?v=8"
+    },
+    {
+      "title": "3D printing: How we print our own server parts",
+      "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
     },
     {
       "title": "2026 in LLMs: The year of tools in a loop",
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T09:46:13.236494+00:00"
+  "timestamp": "2027-01-02T09:55:36.546013+00:00"
 }
