@@ -21,12 +21,12 @@
       "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
     },
     {
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
-    },
-    {
       "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
       "link": "https://font.subf.dev/?v=8"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
     },
     {
       "title": "How many hours does it take to make a friend?",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T09:25:24.087580+00:00"
+  "timestamp": "2027-01-02T09:46:13.236494+00:00"
 }
