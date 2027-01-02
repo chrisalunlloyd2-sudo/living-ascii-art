@@ -425,13 +425,6 @@
         "path": "$.proofs[4].ts"
       }
     ],
-    "19": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "1a15df740b3a": [
       {
         "count": 1,
@@ -1012,6 +1005,11 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "28940fb85024": [
@@ -1165,13 +1163,6 @@
         "path": "$.blocks[16].hash"
       }
     ],
-    "39": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "3d": [
       {
         "count": 1,
@@ -1203,6 +1194,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[2].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "404-alive": [
@@ -1461,7 +1457,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].link"
+        "path": "$.headlines[6].link"
       }
     ],
     "519009d826bd": [
@@ -1481,6 +1477,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[3].ts"
+      }
+    ],
+    "520105": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "52z": [
@@ -1621,13 +1624,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[15].detail"
-      }
-    ],
-    "767833": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "7766": [
@@ -1812,7 +1808,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].link"
+        "path": "$.headlines[5].link"
       }
     ],
     "across": [
@@ -1983,7 +1979,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[5].title"
       }
     ],
     "ai": [
@@ -2400,7 +2396,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[6].title"
       }
     ],
     "asks": [
@@ -2617,7 +2613,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[6].title"
       }
     ],
     "avx": [
@@ -3155,7 +3151,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].link"
+        "path": "$.headlines[5].link"
       }
     ],
     "calendar": [
@@ -3531,7 +3527,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].link"
+        "path": "$.headlines[6].link"
       }
     ],
     "comaps": [
@@ -3658,7 +3654,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[5].title"
       }
     ],
     "connection": [
@@ -4583,7 +4579,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[5].title"
       }
     ],
     "event": [
@@ -5780,7 +5776,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[6].title"
       }
     ],
     "homelab": [
@@ -5928,7 +5924,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].link"
+        "path": "$.headlines[6].link"
       }
     ],
     "ideal": [
@@ -6302,7 +6298,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].link"
+        "path": "$.headlines[6].link"
       }
     ],
     "items": [
@@ -6983,7 +6979,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[6].title"
       }
     ],
     "lock-in": [
@@ -7562,7 +7558,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].link"
+        "path": "$.headlines[6].link"
       }
     ],
     "no": [
@@ -7700,7 +7696,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[5].title"
       }
     ],
     "now": [
@@ -7971,7 +7967,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].link"
+        "path": "$.headlines[5].link"
       }
     ],
     "option": [
@@ -8065,7 +8061,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].link"
+        "path": "$.headlines[5].link"
       }
     ],
     "organic": [
@@ -8617,7 +8613,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[5].title"
       }
     ],
     "project": [
@@ -10814,14 +10810,14 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].title"
+        "path": "$.headlines[5].title"
       }
     ],
     "teaching-novice-computing-and-programming-in-the-agentic-ai-era": [
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[6].link"
+        "path": "$.headlines[5].link"
       }
     ],
     "tears": [
@@ -10977,7 +10973,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[6].title"
       },
       {
         "count": 1,
@@ -11045,7 +11041,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[6].title"
       },
       {
         "count": 1,
@@ -11463,7 +11459,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[6].title"
       }
     ],
     "uss": [
@@ -12011,7 +12007,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[6].title"
       },
       {
         "count": 1,
@@ -12333,7 +12329,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].link"
+        "path": "$.headlines[6].link"
       }
     ],
     "yet": [
@@ -12354,7 +12350,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[5].title"
+        "path": "$.headlines[6].title"
       },
       {
         "count": 1,
