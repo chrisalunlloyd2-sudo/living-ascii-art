@@ -9,8 +9,16 @@
       "link": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
+      "title": "Gemini 4 Neon is in a sustained nerf",
+      "link": "https://www.nerfcheck.com"
+    },
+    {
       "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
       "link": "https://ooopsie.dev/"
+    },
+    {
+      "title": "OpenAudible Has Been Discontinued",
+      "link": "https://openaudible.org/"
     },
     {
       "title": "Vim flaw allows Linux, macOS command execution when opening files",
@@ -23,14 +31,6 @@
     {
       "title": "Detecting speech without AI in just 18 KiB of C",
       "link": "https://arxiv.org/abs/2612.49265"
-    },
-    {
-      "title": "OpenAudible Has Been Discontinued",
-      "link": "https://openaudible.org/"
-    },
-    {
-      "title": "What if the bottleneck is software demand, not supply?",
-      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T01:48:35.414197+00:00"
+  "timestamp": "2027-01-02T01:57:57.185889+00:00"
 }
