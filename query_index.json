@@ -382,11 +382,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[9].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "17-year-old": [
@@ -1325,13 +1320,6 @@
         "path": "$.generated_utc"
       }
     ],
-    "46": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "46z": [
       {
         "count": 1,
@@ -1415,13 +1403,6 @@
         "path": "$.ballots.daily-flex-mc-1.reason"
       }
     ],
-    "504319": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "51": [
       {
         "count": 1,
@@ -1492,6 +1473,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[13].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "53z": [
@@ -1525,6 +1511,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[10].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "56": [
@@ -1728,6 +1719,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[9].detail"
+      }
+    ],
+    "954142": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "95ad04af12d7": [
@@ -6703,22 +6701,12 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.metrics.swarm_status"
-      },
-      {
-        "count": 1,
-        "doc": 1,
         "path": "$.reviews[1].body"
       },
       {
         "count": 1,
         "doc": 1,
         "path": "$.reviews[5].body"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.swarm.status"
       }
     ],
     "living": [
@@ -10155,6 +10143,16 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[15].detail"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.metrics.swarm_status"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.swarm.status"
       }
     ],
     "stalled": [
