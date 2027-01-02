@@ -1,6 +1,10 @@
 {
   "headlines": [
     {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike"
+    },
+    {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014"
     },
@@ -9,16 +13,12 @@
       "link": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
-      "title": "Gemini 4 Neon is in a sustained nerf",
-      "link": "https://www.nerfcheck.com"
+      "title": "OpenAudible Has Been Discontinued",
+      "link": "https://openaudible.org/"
     },
     {
       "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
       "link": "https://ooopsie.dev/"
-    },
-    {
-      "title": "OpenAudible Has Been Discontinued",
-      "link": "https://openaudible.org/"
     },
     {
       "title": "Vim flaw allows Linux, macOS command execution when opening files",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T01:57:57.185889+00:00"
+  "timestamp": "2027-01-02T02:15:46.964216+00:00"
 }
