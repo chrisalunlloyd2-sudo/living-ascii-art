@@ -13,12 +13,12 @@
       "link": "https://font.subf.dev/?v=8"
     },
     {
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "link": "https://ghost.hack.build"
-    },
-    {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "link": "https://ghost.hack.build"
     },
     {
       "title": "3D printing: How we print our own server parts",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T10:25:38.990990+00:00"
+  "timestamp": "2027-01-02T10:36:13.640461+00:00"
 }
