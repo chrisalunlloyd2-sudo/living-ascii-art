@@ -8,7 +8,7 @@
       "stale": false
     },
     {
-      "age_hours": 0.16,
+      "age_hours": 0.0,
       "id": 1,
       "leaves": 171,
       "source": "data.json",
@@ -839,14 +839,12 @@
         "path": "$.proofs[0].ts"
       }
     ],
-    "2027-01-02t10": [
+    "2027-01-02t11": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.generated_utc"
-      }
-    ],
-    "2027-01-02t11": [
+      },
       {
         "count": 1,
         "doc": 1,
@@ -903,6 +901,13 @@
         "path": "$.vitals_history[3].ts"
       }
     ],
+    "23": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
+      }
+    ],
     "24": [
       {
         "count": 1,
@@ -920,6 +925,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[7].hash"
+      }
+    ],
+    "256920": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "26": [
@@ -951,13 +963,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[11].hash"
-      }
-    ],
-    "27z": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
       }
     ],
     "28": [
@@ -1104,13 +1109,6 @@
         "path": "$.vitals_history[8].ts"
       }
     ],
-    "37": [
-      {
-        "count": 2,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "37z": [
       {
         "count": 1,
@@ -1178,11 +1176,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[15].ts"
-      },
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
       },
       {
         "count": 1,
@@ -1328,6 +1321,11 @@
       }
     ],
     "47z": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
+      },
       {
         "count": 1,
         "doc": 0,
@@ -1496,6 +1494,11 @@
       {
         "count": 1,
         "doc": 0,
+        "path": "$.generated_utc"
+      },
+      {
+        "count": 1,
+        "doc": 0,
         "path": "$.proofs[7].ts"
       }
     ],
@@ -1518,6 +1521,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[5].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "57": [
@@ -1635,13 +1643,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[6].hash"
-      }
-    ],
-    "807349": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "807mb": [
@@ -6638,12 +6639,22 @@
       {
         "count": 1,
         "doc": 1,
+        "path": "$.metrics.swarm_status"
+      },
+      {
+        "count": 1,
+        "doc": 1,
         "path": "$.reviews[1].body"
       },
       {
         "count": 1,
         "doc": 1,
         "path": "$.reviews[5].body"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.swarm.status"
       }
     ],
     "living": [
@@ -10089,16 +10100,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[15].detail"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.metrics.swarm_status"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.swarm.status"
       }
     ],
     "stalled": [
