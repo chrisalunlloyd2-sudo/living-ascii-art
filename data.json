@@ -25,12 +25,12 @@
       "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
     },
     {
-      "title": "How many hours does it take to make a friend?",
-      "link": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225"
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "link": "https://font.subf.dev/?v=8"
     },
     {
-      "title": "TRELLIS.3",
-      "link": "https://microsoft.github.io/TRELLIS.3/"
+      "title": "How many hours does it take to make a friend?",
+      "link": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T09:11:35.048687+00:00"
+  "timestamp": "2027-01-02T09:25:24.087580+00:00"
 }
