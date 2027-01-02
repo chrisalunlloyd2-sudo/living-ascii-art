@@ -13,6 +13,10 @@
       "link": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
+    },
+    {
       "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
       "link": "https://ooopsie.dev/"
     },
@@ -27,10 +31,6 @@
     {
       "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
       "link": "https://www.petervijeh.com/projects/iran-strike"
-    },
-    {
-      "title": "localhost has automatic subdomains",
-      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T03:38:02.943629+00:00"
+  "timestamp": "2027-01-02T03:46:52.558056+00:00"
 }
