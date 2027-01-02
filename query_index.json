@@ -131,11 +131,6 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.generated_utc"
-      },
-      {
-        "count": 1,
-        "doc": 0,
         "path": "$.proofs[8].ts"
       }
     ],
@@ -165,6 +160,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[15].detail"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].link"
       }
     ],
     "100": [
@@ -182,6 +182,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.house.services[6].via"
+      }
+    ],
+    "1001": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].link"
       }
     ],
     "101": [
@@ -206,6 +213,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[4].ts"
+      }
+    ],
+    "11z": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
       }
     ],
     "12": [
@@ -311,13 +325,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.house.services[4].via"
-      }
-    ],
-    "12z": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
       }
     ],
     "13": [
@@ -463,6 +470,11 @@
         "count": 1,
         "doc": 1,
         "path": "$.headlines[0].title"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].link"
       }
     ],
     "2026-07-15t16": [
@@ -1005,11 +1017,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "28940fb85024": [
@@ -1050,6 +1057,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[16].ts"
+      }
+    ],
+    "31": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
       }
     ],
     "32z": [
@@ -1120,6 +1134,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.vitals_history[8].ts"
+      }
+    ],
+    "37": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "37z": [
@@ -1194,11 +1215,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[2].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "404-alive": [
@@ -1426,6 +1442,13 @@
         "path": "$.ballots.daily-flex-mc-1.reason"
       }
     ],
+    "50838": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].link"
+      }
+    ],
     "51": [
       {
         "count": 1,
@@ -1477,9 +1500,7 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[3].ts"
-      }
-    ],
-    "520105": [
+      },
       {
         "count": 1,
         "doc": 1,
@@ -1648,6 +1669,13 @@
         "path": "$.blocks[7].detail"
       }
     ],
+    "798457": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
+      }
+    ],
     "7b": [
       {
         "count": 2,
@@ -1802,13 +1830,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
-      }
-    ],
-    "acm": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[5].link"
       }
     ],
     "across": [
@@ -1975,19 +1996,7 @@
         "path": "$.agents.viper-kernel.role"
       }
     ],
-    "agentic": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[5].title"
-      }
-    ],
     "ai": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[5].title"
-      },
       {
         "count": 1,
         "doc": 1,
@@ -3103,6 +3112,11 @@
       {
         "count": 1,
         "doc": 1,
+        "path": "$.headlines[5].title"
+      },
+      {
+        "count": 1,
+        "doc": 1,
         "path": "$.reviews[1].verdict"
       },
       {
@@ -3145,13 +3159,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[13].detail"
-      }
-    ],
-    "cacm": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[5].link"
       }
     ],
     "calendar": [
@@ -3650,13 +3657,6 @@
         "path": "$.reviews[4].body"
       }
     ],
-    "computing": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[5].title"
-      }
-    ],
     "connection": [
       {
         "count": 1,
@@ -3895,6 +3895,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[1].hash"
+      }
+    ],
+    "daily": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].title"
       }
     ],
     "daily-flex-mc-1": [
@@ -4269,6 +4276,13 @@
         "path": "$.reviews[5].body"
       }
     ],
+    "doi": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].link"
+      }
+    ],
     "doing": [
       {
         "count": 1,
@@ -4573,13 +4587,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.headlines[1].title"
-      }
-    ],
-    "era": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[5].title"
       }
     ],
     "event": [
@@ -6079,6 +6086,13 @@
         "path": "$.reviews[4].summary"
       }
     ],
+    "increase": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].title"
+      }
+    ],
     "indoor": [
       {
         "count": 1,
@@ -6329,6 +6343,13 @@
         "path": "$.about.description"
       }
     ],
+    "jamanetworkopen": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].link"
+      }
+    ],
     "javascript": [
       {
         "count": 1,
@@ -6497,6 +6518,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
+      }
+    ],
+    "kg": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].title"
       }
     ],
     "kills": [
@@ -6669,6 +6697,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[3].body"
+      }
+    ],
+    "linked": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].title"
       }
     ],
     "live": [
@@ -7041,6 +7076,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[3].body"
+      }
+    ],
+    "loss": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].title"
       }
     ],
     "low": [
@@ -7580,6 +7622,11 @@
       {
         "count": 1,
         "doc": 1,
+        "path": "$.headlines[5].title"
+      },
+      {
+        "count": 1,
+        "doc": 1,
         "path": "$.reviews[2].body"
       },
       {
@@ -7690,13 +7737,6 @@
         "count": 1,
         "doc": 2,
         "path": "$.votes.daily-flex-mc-1.reasoning.quantum-asm"
-      }
-    ],
-    "novice": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[5].title"
       }
     ],
     "now": [
@@ -7961,13 +8001,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[5].summary"
-      }
-    ],
-    "opinion": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[5].link"
       }
     ],
     "option": [
@@ -8607,13 +8640,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.daily_flex.description"
-      }
-    ],
-    "programming": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[5].title"
       }
     ],
     "project": [
@@ -9680,6 +9706,13 @@
         "path": "$.reviews[2].verdict"
       }
     ],
+    "semaglutide": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].title"
+      }
+    ],
     "senior": [
       {
         "count": 1,
@@ -10291,6 +10324,13 @@
         "path": "$.ballots.daily-flex-mc-1.reason"
       }
     ],
+    "steps": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].title"
+      }
+    ],
     "stewart": [
       {
         "count": 1,
@@ -10806,20 +10846,6 @@
         "path": "$.reviews[4].body"
       }
     ],
-    "teaching": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[5].title"
-      }
-    ],
-    "teaching-novice-computing-and-programming-in-the-agentic-ai-era": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.headlines[5].link"
-      }
-    ],
     "tears": [
       {
         "count": 1,
@@ -10969,6 +10995,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[16].detail"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].title"
       },
       {
         "count": 1,
@@ -11984,6 +12015,11 @@
         "count": 1,
         "doc": 1,
         "path": "$.headlines[4].title"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.headlines[5].title"
       }
     ],
     "weights": [
