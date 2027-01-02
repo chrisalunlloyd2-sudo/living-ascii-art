@@ -13,16 +13,16 @@
       "link": "https://font.subf.dev/?v=8"
     },
     {
+      "title": "Universities are dead. You just haven't noticed yet",
+      "link": "https://dusted.codes/universities-are-already-dead"
+    },
+    {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014"
     },
     {
       "title": "StarCraft Ghost Full Game Restored (Mostly)",
       "link": "https://ghost.hack.build"
-    },
-    {
-      "title": "Universities are dead. You just haven't noticed yet",
-      "link": "https://dusted.codes/universities-are-already-dead"
     },
     {
       "title": "3D printing: How we print our own server parts",
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T11:19:12.437026+00:00"
+  "timestamp": "2027-01-02T11:28:15.328551+00:00"
 }
