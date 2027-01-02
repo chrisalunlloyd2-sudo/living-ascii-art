@@ -17,10 +17,6 @@
       "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
     },
     {
-      "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
-      "link": "https://doi.org/10.1001/jamanetworkopen.2026.50838"
-    },
-    {
       "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
       "link": "https://font.subf.dev/?v=8"
     },
@@ -31,6 +27,10 @@
     {
       "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
       "link": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/"
+    },
+    {
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "link": "https://ghost.hack.build"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T14:09:09.346309+00:00"
+  "timestamp": "2027-01-02T14:19:39.767833+00:00"
 }
