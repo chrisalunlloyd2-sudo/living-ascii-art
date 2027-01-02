@@ -5,12 +5,12 @@
       "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/"
     },
     {
-      "title": "Stewart Brand has died",
-      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
-    },
-    {
       "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
       "link": "https://42-decks.vercel.app/"
+    },
+    {
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
     },
     {
       "title": "Blood language: More sweat and tears than proper benchmarking",
@@ -25,12 +25,12 @@
       "link": "https://font.subf.dev/?v=8"
     },
     {
-      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
-      "link": "https://data.pewdiepie.com/"
-    },
-    {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "link": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T13:54:38.968427+00:00"
+  "timestamp": "2027-01-02T14:09:09.346309+00:00"
 }
