@@ -17,12 +17,12 @@
       "link": "https://font.subf.dev/?v=8"
     },
     {
-      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
-      "link": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/"
-    },
-    {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "link": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/"
     },
     {
       "title": "StarCraft Ghost Full Game Restored (Mostly)",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T12:27:55.140098+00:00"
+  "timestamp": "2027-01-02T12:37:47.677356+00:00"
 }
