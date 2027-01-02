@@ -9,16 +9,16 @@
       "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
     },
     {
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "link": "https://font.subf.dev/?v=8"
+    },
+    {
       "title": "StarCraft Ghost Full Game Restored (Mostly)",
       "link": "https://ghost.hack.build"
     },
     {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014"
-    },
-    {
-      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
-      "link": "https://font.subf.dev/?v=8"
     },
     {
       "title": "3D printing: How we print our own server parts",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T09:55:36.546013+00:00"
+  "timestamp": "2027-01-02T10:10:27.243465+00:00"
 }
