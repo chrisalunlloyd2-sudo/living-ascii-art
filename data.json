@@ -13,10 +13,6 @@
       "link": "https://news.ycombinator.com/item?id=51147014"
     },
     {
-      "title": "Stewart Brand Has Died",
-      "link": "http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html"
-    },
-    {
       "title": "2026 in LLMs: The year of tools in a loop",
       "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
     },
@@ -31,6 +27,10 @@
     {
       "title": "3D printing: How we print our own server parts",
       "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
+    },
+    {
+      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+      "link": "https://ooopsie.dev/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T06:17:45.365292+00:00"
+  "timestamp": "2027-01-02T06:34:54.540205+00:00"
 }
