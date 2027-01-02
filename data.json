@@ -13,6 +13,10 @@
       "link": "https://openaudible.org/"
     },
     {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    },
+    {
       "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
       "link": "https://ooopsie.dev/"
     },
@@ -27,10 +31,6 @@
     {
       "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
       "link": "https://www.petervijeh.com/projects/iran-strike"
-    },
-    {
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "link": "https://arxiv.org/abs/2612.49265"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T02:38:39.586903+00:00"
+  "timestamp": "2027-01-02T02:47:42.545459+00:00"
 }
