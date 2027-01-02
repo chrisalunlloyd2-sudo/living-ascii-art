@@ -96,13 +96,6 @@
         "path": "$.headlines[7].link"
       }
     ],
-    "03z": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
-      }
-    ],
     "04": [
       {
         "count": 1,
@@ -115,11 +108,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[2].ts"
-      },
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
       },
       {
         "count": 1,
@@ -184,11 +172,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.headlines[7].link"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "100": [
@@ -334,6 +317,13 @@
         "path": "$.house.services[4].via"
       }
     ],
+    "12z": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
+      }
+    ],
     "13": [
       {
         "count": 1,
@@ -451,6 +441,13 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
+      }
+    ],
+    "20": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
       }
     ],
     "200": [
@@ -875,14 +872,12 @@
         "path": "$.proofs[0].ts"
       }
     ],
-    "2027-01-02t09": [
+    "2027-01-02t10": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.generated_utc"
-      }
-    ],
-    "2027-01-02t10": [
+      },
       {
         "count": 1,
         "doc": 1,
@@ -951,7 +946,7 @@
         "path": "$.proofs[2].ts"
       }
     ],
-    "243465": [
+    "25": [
       {
         "count": 1,
         "doc": 1,
@@ -987,11 +982,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[18].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "278af9f67de5": [
@@ -1177,6 +1167,11 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "38794281b91a": [
@@ -1750,6 +1745,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[3].hash"
+      }
+    ],
+    "990990": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "9d2e9700c028": [
@@ -6705,12 +6707,22 @@
       {
         "count": 1,
         "doc": 1,
+        "path": "$.metrics.swarm_status"
+      },
+      {
+        "count": 1,
+        "doc": 1,
         "path": "$.reviews[1].body"
       },
       {
         "count": 1,
         "doc": 1,
         "path": "$.reviews[5].body"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.swarm.status"
       }
     ],
     "living": [
@@ -10170,16 +10182,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[15].detail"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.metrics.swarm_status"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.swarm.status"
       }
     ],
     "stalled": [
