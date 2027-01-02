@@ -21,16 +21,16 @@
       "link": "https://arxiv.org/abs/2612.49265"
     },
     {
-      "title": "What if the bottleneck is software demand, not supply?",
-      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
-    },
-    {
       "title": "Vim flaw allows Linux, macOS command execution when opening files",
       "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
     },
     {
-      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-      "link": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace"
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
     }
   ],
   "weather": {
@@ -269,10 +269,10 @@
   "walkthroughs": [],
   "daily_flex": {
     "type": "stats",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "title": "Kernel // Live Stats Board",
     "description": "Programmatic flex: live BDI-FSM fleet stats rendered as ASCII, pulled from the real agent state. No static sine wave - this board reads what the fleet actually did.",
-    "seed": 20270101,
+    "seed": 20270102,
     "vote_options": [
       "ascii_sine",
       "fractal_tree",
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-01T23:56:00.904109+00:00"
+  "timestamp": "2027-01-02T00:27:36.934791+00:00"
 }
