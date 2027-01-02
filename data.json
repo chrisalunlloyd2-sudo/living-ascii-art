@@ -17,20 +17,20 @@
       "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
     },
     {
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
-    },
-    {
       "title": "3D printing: How we print our own server parts",
       "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
     },
     {
-      "title": "TRELLIS.3",
-      "link": "https://microsoft.github.io/TRELLIS.3/"
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
     },
     {
       "title": "How many hours does it take to make a friend?",
       "link": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225"
+    },
+    {
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/"
     }
   ],
   "weather": {
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "live",
+    "status": "stale",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "live"
+    "swarm_status": "stale"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T08:46:33.055484+00:00"
+  "timestamp": "2027-01-02T08:55:59.554492+00:00"
 }
