@@ -86,7 +86,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[11].ts"
+        "path": "$.proofs[12].ts"
       }
     ],
     "0265407518761225": [
@@ -96,11 +96,25 @@
         "path": "$.headlines[6].link"
       }
     ],
+    "03z": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
+      }
+    ],
     "04": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[5].ts"
+        "path": "$.proofs[6].ts"
+      }
+    ],
+    "048687": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "05": [
@@ -112,7 +126,12 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[9].ts"
+        "path": "$.generated_utc"
+      },
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.proofs[10].ts"
       },
       {
         "count": 1,
@@ -131,33 +150,28 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[8].ts"
+        "path": "$.proofs[9].ts"
       }
     ],
     "09": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.generated_utc"
-      },
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.proofs[7].ts"
+        "path": "$.proofs[8].ts"
       }
     ],
     "0a97427544e9": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[7].hash"
+        "path": "$.proofs[8].hash"
       }
     ],
     "0cb808ab3841": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[17].hash"
+        "path": "$.proofs[18].hash"
       }
     ],
     "1-3b": [
@@ -217,7 +231,12 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[3].ts"
+        "path": "$.proofs[4].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "1177": [
@@ -357,7 +376,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[8].ts"
+        "path": "$.proofs[9].ts"
       },
       {
         "count": 1,
@@ -384,7 +403,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[2].ts"
+        "path": "$.proofs[3].ts"
       }
     ],
     "16gb": [
@@ -398,7 +417,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[10].ts"
+        "path": "$.proofs[11].ts"
       }
     ],
     "17-year-old": [
@@ -424,7 +443,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[3].ts"
+        "path": "$.proofs[4].ts"
       }
     ],
     "1a15df740b3a": [
@@ -648,93 +667,86 @@
         "path": "$.vitals_history[8].ts"
       }
     ],
-    "2026-12-23t01": [
+    "2026-12-23t03": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.proofs[19].ts"
       }
     ],
-    "2026-12-23t03": [
+    "2026-12-23t07": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.proofs[18].ts"
       }
     ],
-    "2026-12-23t07": [
+    "2026-12-23t09": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.proofs[17].ts"
       }
     ],
-    "2026-12-23t09": [
+    "2026-12-24t01": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.proofs[16].ts"
       }
     ],
-    "2026-12-24t01": [
+    "2026-12-24t17": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.proofs[15].ts"
       }
     ],
-    "2026-12-24t17": [
+    "2026-12-24t19": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.proofs[14].ts"
       }
     ],
-    "2026-12-24t19": [
+    "2026-12-24t21": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.proofs[13].ts"
       }
     ],
-    "2026-12-24t21": [
+    "2026-12-25t01": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.proofs[12].ts"
       }
     ],
-    "2026-12-25t01": [
+    "2026-12-25t02": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.proofs[11].ts"
       }
     ],
-    "2026-12-25t02": [
+    "2026-12-27t02": [
       {
         "count": 1,
         "doc": 0,
         "path": "$.proofs[10].ts"
       }
     ],
-    "2026-12-27t02": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.proofs[9].ts"
-      }
-    ],
     "2026-12-27t03": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[7].ts"
+        "path": "$.proofs[8].ts"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[8].ts"
+        "path": "$.proofs[9].ts"
       }
     ],
     "2026-12-27t13": [
@@ -787,42 +799,42 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[6].ts"
+        "path": "$.proofs[7].ts"
       }
     ],
     "2026-12-28t07": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[5].ts"
+        "path": "$.proofs[6].ts"
       }
     ],
     "2026-12-30t03": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[4].ts"
+        "path": "$.proofs[5].ts"
       }
     ],
     "2026-12-30t12": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[3].ts"
+        "path": "$.proofs[4].ts"
       }
     ],
     "2026-12-30t16": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[2].ts"
+        "path": "$.proofs[3].ts"
       }
     ],
     "2026-12-30t18": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[1].ts"
+        "path": "$.proofs[2].ts"
       }
     ],
     "2026-in-llms": [
@@ -848,7 +860,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[0].ts"
+        "path": "$.proofs[1].ts"
       }
     ],
     "2027-01-02": [
@@ -863,7 +875,14 @@
         "path": "$.weather.days[0].date"
       }
     ],
-    "2027-01-02t08": [
+    "2027-01-02t01": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.proofs[0].ts"
+      }
+    ],
+    "2027-01-02t09": [
       {
         "count": 1,
         "doc": 0,
@@ -917,7 +936,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[12].ts"
+        "path": "$.proofs[13].ts"
       },
       {
         "count": 1,
@@ -929,19 +948,19 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[1].ts"
+        "path": "$.proofs[10].ts"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[9].ts"
+        "path": "$.proofs[2].ts"
       }
     ],
     "2501aca5a9d1": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[6].hash"
+        "path": "$.proofs[7].hash"
       }
     ],
     "26": [
@@ -953,7 +972,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[14].ts"
+        "path": "$.proofs[15].ts"
       },
       {
         "count": 1,
@@ -965,7 +984,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[17].ts"
+        "path": "$.proofs[18].ts"
       }
     ],
     "278af9f67de5": [
@@ -984,12 +1003,12 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[13].ts"
+        "path": "$.proofs[14].ts"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[6].ts"
+        "path": "$.proofs[7].ts"
       },
       {
         "count": 1,
@@ -1006,7 +1025,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[3].hash"
+        "path": "$.proofs[4].hash"
       }
     ],
     "28954": [
@@ -1019,13 +1038,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[14].title"
-      }
-    ],
-    "28z": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
       }
     ],
     "2c88d569fba4": [
@@ -1078,18 +1090,23 @@
         "path": "$.vitals_history[12].ts"
       }
     ],
-    "34": [
+    "346b5c12c94f": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[19].ts"
+        "path": "$.proofs[0].hash"
       }
     ],
     "35": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[0].ts"
+        "path": "$.proofs[1].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "35z": [
@@ -1142,7 +1159,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[18].ts"
+        "path": "$.proofs[19].ts"
       },
       {
         "count": 1,
@@ -1197,12 +1214,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[19].ts"
-      },
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.proofs[1].ts"
+        "path": "$.proofs[2].ts"
       }
     ],
     "404-alive": [
@@ -1216,12 +1228,12 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[18].ts"
+        "path": "$.proofs[19].ts"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[5].ts"
+        "path": "$.proofs[6].ts"
       }
     ],
     "42": [
@@ -1240,7 +1252,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[10].hash"
+        "path": "$.proofs[11].hash"
       }
     ],
     "42z": [
@@ -1259,12 +1271,17 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[15].ts"
+        "path": "$.proofs[0].ts"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[17].ts"
+        "path": "$.proofs[16].ts"
+      },
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.proofs[18].ts"
       }
     ],
     "44": [
@@ -1276,12 +1293,12 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[0].ts"
+        "path": "$.proofs[1].ts"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[7].ts"
+        "path": "$.proofs[8].ts"
       },
       {
         "count": 1,
@@ -1310,7 +1327,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[16].ts"
+        "path": "$.proofs[17].ts"
       },
       {
         "count": 1,
@@ -1348,7 +1365,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[10].ts"
+        "path": "$.proofs[11].ts"
       }
     ],
     "48z": [
@@ -1368,6 +1385,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[3].ts"
+      },
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.proofs[0].ts"
       },
       {
         "count": 1,
@@ -1405,7 +1427,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[14].ts"
+        "path": "$.proofs[15].ts"
       },
       {
         "count": 1,
@@ -1427,7 +1449,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[13].ts"
+        "path": "$.proofs[14].ts"
       },
       {
         "count": 1,
@@ -1444,7 +1466,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       }
     ],
     "519009d826bd": [
@@ -1458,12 +1480,12 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[12].ts"
+        "path": "$.proofs[13].ts"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[2].ts"
+        "path": "$.proofs[3].ts"
       }
     ],
     "52z": [
@@ -1501,7 +1523,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[6].ts"
+        "path": "$.proofs[7].ts"
       }
     ],
     "54z": [
@@ -1515,33 +1537,21 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[11].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
-    "554492": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
+        "path": "$.proofs[12].ts"
       }
     ],
     "56": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[4].ts"
+        "path": "$.proofs[5].ts"
       }
     ],
     "57": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[16].ts"
+        "path": "$.proofs[17].ts"
       }
     ],
     "58": [
@@ -1558,12 +1568,12 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[15].ts"
+        "path": "$.proofs[16].ts"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[4].ts"
+        "path": "$.proofs[5].ts"
       },
       {
         "count": 1,
@@ -1576,25 +1586,18 @@
         "path": "$.vitals_history[7].ts"
       }
     ],
-    "59": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
-      }
-    ],
     "5da888c8f936": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[13].hash"
+        "path": "$.proofs[14].hash"
       }
     ],
     "5fa2c387dacc": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[11].hash"
+        "path": "$.proofs[12].hash"
       }
     ],
     "60x20": [
@@ -1608,14 +1611,14 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[1].hash"
+        "path": "$.proofs[2].hash"
       }
     ],
     "6ac1357f5b5c": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[8].hash"
+        "path": "$.proofs[9].hash"
       }
     ],
     "75min": [
@@ -1658,7 +1661,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[5].hash"
+        "path": "$.proofs[6].hash"
       }
     ],
     "807mb": [
@@ -1672,7 +1675,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[9].hash"
+        "path": "$.proofs[10].hash"
       }
     ],
     "8765": [
@@ -1744,7 +1747,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[2].hash"
+        "path": "$.proofs[3].hash"
       }
     ],
     "9d2e9700c028": [
@@ -1758,7 +1761,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[18].hash"
+        "path": "$.proofs[19].hash"
       }
     ],
     "a9f116f82603": [
@@ -1971,7 +1974,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       },
       {
         "count": 1,
@@ -2067,14 +2070,14 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[10].title"
+        "path": "$.proofs[11].title"
       }
     ],
     "alert_20261227t022405_fail": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[7].title"
+        "path": "$.proofs[8].title"
       }
     ],
     "alice": [
@@ -2364,7 +2367,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "asks": [
@@ -2581,7 +2584,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "avx": [
@@ -2621,7 +2624,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[16].hash"
+        "path": "$.proofs[17].hash"
       }
     ],
     "back": [
@@ -2707,7 +2710,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "benchmarks": [
@@ -2791,7 +2794,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "board": [
@@ -2876,7 +2879,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[10].status"
+        "path": "$.proofs[11].status"
       },
       {
         "count": 3,
@@ -2992,7 +2995,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[2].link"
       },
       {
         "count": 1,
@@ -3066,12 +3069,12 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[10].status"
+        "path": "$.proofs[11].status"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[7].status"
+        "path": "$.proofs[8].status"
       }
     ],
     "but": [
@@ -3197,7 +3200,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[14].hash"
+        "path": "$.proofs[15].hash"
       }
     ],
     "ceiling": [
@@ -3483,7 +3486,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[1].link"
       },
       {
         "count": 1,
@@ -3916,7 +3919,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[10].status"
+        "path": "$.proofs[11].status"
       }
     ],
     "decisions": [
@@ -4381,18 +4384,11 @@
         "path": "$.reviews[4].body"
       }
     ],
-    "e4148dae326f": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.proofs[19].hash"
-      }
-    ],
     "e6f73f988fd1": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[0].hash"
+        "path": "$.proofs[1].hash"
       }
     ],
     "eb5e5589db5d": [
@@ -4661,7 +4657,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[1].link"
       }
     ],
     "f713a41c": [
@@ -4675,14 +4671,14 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[4].hash"
+        "path": "$.proofs[5].hash"
       }
     ],
     "fa87efc9d316": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[12].hash"
+        "path": "$.proofs[13].hash"
       }
     ],
     "factory": [
@@ -4696,52 +4692,47 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[0].title"
+        "path": "$.proofs[10].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[11].title"
+        "path": "$.proofs[12].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[13].title"
+        "path": "$.proofs[14].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[15].title"
+        "path": "$.proofs[16].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[17].title"
+        "path": "$.proofs[18].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[19].title"
+        "path": "$.proofs[1].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[2].title"
+        "path": "$.proofs[3].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[4].title"
+        "path": "$.proofs[5].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[6].title"
-      },
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.proofs[9].title"
+        "path": "$.proofs[7].title"
       }
     ],
     "fallback": [
@@ -4820,7 +4811,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[15].hash"
+        "path": "$.proofs[16].hash"
       }
     ],
     "feature": [
@@ -5019,14 +5010,14 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[1].link"
       }
     ],
     "full": [
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].title"
+        "path": "$.headlines[2].title"
       },
       {
         "count": 1,
@@ -5069,7 +5060,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "gaps": [
@@ -5168,19 +5159,19 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[2].link"
       },
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "gist": [
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[1].link"
       }
     ],
     "git": [
@@ -5229,7 +5220,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[1].link"
       },
       {
         "count": 1,
@@ -5367,7 +5358,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[2].link"
       }
     ],
     "half": [
@@ -5745,7 +5736,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "homelab": [
@@ -5910,7 +5901,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       }
     ],
     "ideal": [
@@ -6003,7 +5994,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       },
       {
         "count": 2,
@@ -6287,7 +6278,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       }
     ],
     "items": [
@@ -6539,7 +6530,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[1].title"
       },
       {
         "count": 1,
@@ -6703,12 +6694,22 @@
       {
         "count": 1,
         "doc": 1,
+        "path": "$.metrics.swarm_status"
+      },
+      {
+        "count": 1,
+        "doc": 1,
         "path": "$.reviews[1].body"
       },
       {
         "count": 1,
         "doc": 1,
         "path": "$.reviews[5].body"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.swarm.status"
       }
     ],
     "living": [
@@ -6979,7 +6980,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "lock-in": [
@@ -7355,7 +7356,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[1].title"
       },
       {
         "count": 1,
@@ -7384,7 +7385,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "motion-art": [
@@ -7551,7 +7552,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       }
     ],
     "no": [
@@ -7621,12 +7622,12 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[10].status"
+        "path": "$.proofs[11].status"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[7].status"
+        "path": "$.proofs[8].status"
       },
       {
         "count": 1,
@@ -8569,7 +8570,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[7].status"
+        "path": "$.proofs[8].status"
       }
     ],
     "probes": [
@@ -8633,7 +8634,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "provider": [
@@ -9081,42 +9082,47 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[12].title"
+        "path": "$.proofs[0].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[14].title"
+        "path": "$.proofs[13].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[16].title"
+        "path": "$.proofs[15].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[18].title"
+        "path": "$.proofs[17].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[1].title"
+        "path": "$.proofs[19].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[3].title"
+        "path": "$.proofs[2].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[5].title"
+        "path": "$.proofs[4].title"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[8].title"
+        "path": "$.proofs[6].title"
+      },
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.proofs[9].title"
       }
     ],
     "recurring": [
@@ -9299,7 +9305,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "retired": [
@@ -9922,7 +9928,7 @@
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[7].status"
+        "path": "$.proofs[8].status"
       }
     ],
     "size": [
@@ -10135,16 +10141,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.blocks[15].detail"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.metrics.swarm_status"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.swarm.status"
       }
     ],
     "stalled": [
@@ -10158,19 +10154,19 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "starvation": [
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[10].status"
+        "path": "$.proofs[11].status"
       },
       {
         "count": 1,
         "doc": 0,
-        "path": "$.proofs[7].status"
+        "path": "$.proofs[8].status"
       }
     ],
     "state": [
@@ -10651,7 +10647,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "swiss-army-knife": [
@@ -10807,7 +10803,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "technical": [
@@ -10892,7 +10888,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "their": [
@@ -10956,7 +10952,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       },
       {
         "count": 1,
@@ -11029,7 +11025,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       },
       {
         "count": 1,
@@ -11464,7 +11460,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "usual": [
@@ -11989,7 +11985,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       },
       {
         "count": 1,
@@ -12311,7 +12307,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[3].link"
       }
     ],
     "year": [
@@ -12339,7 +12335,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[3].title"
       },
       {
         "count": 1,
