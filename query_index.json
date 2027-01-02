@@ -89,13 +89,6 @@
         "path": "$.proofs[10].ts"
       }
     ],
-    "03": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
-      }
-    ],
     "04": [
       {
         "count": 1,
@@ -210,13 +203,6 @@
         "path": "$.proofs[2].ts"
       }
     ],
-    "11z": [
-      {
-        "count": 1,
-        "doc": 0,
-        "path": "$.generated_utc"
-      }
-    ],
     "12": [
       {
         "count": 1,
@@ -317,11 +303,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "14": [
@@ -434,6 +415,13 @@
         "path": "$.headlines[7].title"
       }
     ],
+    "19": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
+      }
+    ],
     "1931": [
       {
         "count": 1,
@@ -478,7 +466,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "2026-07-15t16": [
@@ -850,14 +838,14 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[1].link"
       }
     ],
     "2027": [
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[1].link"
       },
       {
         "count": 1,
@@ -980,6 +968,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[16].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "278af9f67de5": [
@@ -1201,11 +1194,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[18].ts"
-      },
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "404-alive": [
@@ -1237,6 +1225,11 @@
         "count": 1,
         "doc": 0,
         "path": "$.vitals_history[6].ts"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
       }
     ],
     "4296cadc280d": [
@@ -1516,6 +1509,13 @@
         "path": "$.proofs[10].ts"
       }
     ],
+    "554900": [
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.timestamp"
+      }
+    ],
     "56": [
       {
         "count": 1,
@@ -1560,6 +1560,13 @@
         "count": 1,
         "doc": 0,
         "path": "$.vitals_history[7].ts"
+      }
+    ],
+    "59z": [
+      {
+        "count": 1,
+        "doc": 0,
+        "path": "$.generated_utc"
       }
     ],
     "5da888c8f936": [
@@ -1659,13 +1666,6 @@
         "count": 1,
         "doc": 0,
         "path": "$.proofs[8].hash"
-      }
-    ],
-    "845174": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.timestamp"
       }
     ],
     "8765": [
@@ -2714,7 +2714,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "before": [
@@ -4076,7 +4076,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[4].link"
       }
     ],
     "developers": [
@@ -4168,7 +4168,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "discussion": [
@@ -4676,7 +4676,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[4].title"
       }
     ],
     "exposure": [
@@ -5032,13 +5032,6 @@
         "path": "$.reviews[4].body"
       }
     ],
-    "freezing": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.weather.days[2].label"
-      }
-    ],
     "friction": [
       {
         "count": 1,
@@ -5243,7 +5236,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[2].link"
       },
       {
         "count": 1,
@@ -5438,7 +5431,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "have": [
@@ -5738,7 +5731,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[4].title"
       }
     ],
     "homelab": [
@@ -5979,7 +5972,7 @@
       {
         "count": 2,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[1].title"
       },
       {
         "count": 2,
@@ -6102,7 +6095,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[4].title"
       },
       {
         "count": 1,
@@ -6147,7 +6140,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[2].link"
       }
     ],
     "iran": [
@@ -6312,7 +6305,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[1].link"
       }
     ],
     "javascript": [
@@ -6638,13 +6631,6 @@
         "path": "$.reviews[4].body"
       }
     ],
-    "light": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.weather.days[2].label"
-      }
-    ],
     "lightweight": [
       {
         "count": 1,
@@ -6865,7 +6851,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "lloyd": [
@@ -7042,7 +7028,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[1].title"
       },
       {
         "count": 1,
@@ -7216,7 +7202,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[2].link"
       }
     ],
     "min": [
@@ -7468,7 +7454,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[1].link"
       }
     ],
     "network": [
@@ -7710,7 +7696,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[1].title"
       },
       {
         "count": 1,
@@ -7862,12 +7848,12 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].link"
+        "path": "$.headlines[4].link"
       },
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[4].title"
       }
     ],
     "open": [
@@ -7915,12 +7901,12 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].link"
+        "path": "$.headlines[3].link"
       },
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].title"
+        "path": "$.headlines[3].title"
       }
     ],
     "openclaw": [
@@ -8067,7 +8053,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[4].link"
+        "path": "$.headlines[3].link"
       },
       {
         "count": 1,
@@ -8112,7 +8098,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[4].title"
       }
     ],
     "output": [
@@ -8178,6 +8164,11 @@
         "count": 1,
         "doc": 1,
         "path": "$.weather.days[1].label"
+      },
+      {
+        "count": 1,
+        "doc": 1,
+        "path": "$.weather.days[2].label"
       }
     ],
     "overseer": [
@@ -8373,7 +8364,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[4].title"
       },
       {
         "count": 1,
@@ -8971,13 +8962,6 @@
         "count": 1,
         "doc": 1,
         "path": "$.reviews[4].body"
-      }
-    ],
-    "rain": [
-      {
-        "count": 1,
-        "doc": 1,
-        "path": "$.weather.days[2].label"
       }
     ],
     "ram": [
@@ -9907,7 +9891,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[4].title"
       }
     ],
     "showcase": [
@@ -9947,14 +9931,14 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].link"
+        "path": "$.headlines[1].link"
       }
     ],
     "simulator": [
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[3].title"
+        "path": "$.headlines[4].title"
       }
     ],
     "sine": [
@@ -11039,7 +11023,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[1].title"
       },
       {
         "count": 1,
@@ -11159,12 +11143,12 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].link"
+        "path": "$.headlines[2].link"
       },
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[1].title"
+        "path": "$.headlines[2].title"
       }
     ],
     "trigger": [
@@ -12325,7 +12309,7 @@
       {
         "count": 1,
         "doc": 1,
-        "path": "$.headlines[2].title"
+        "path": "$.headlines[1].title"
       }
     ],
     "yet": [

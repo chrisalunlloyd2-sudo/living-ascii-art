@@ -5,20 +5,20 @@
       "link": "https://news.ycombinator.com/item?id=51147014"
     },
     {
-      "title": "TRELLIS.3",
-      "link": "https://microsoft.github.io/TRELLIS.3/"
-    },
-    {
       "title": "2026 in LLMs: The year of tools in a loop",
       "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
     },
     {
-      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
-      "link": "https://ooopsie.dev/"
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
       "title": "OpenAudible has been discontinued",
       "link": "https://openaudible.org/"
+    },
+    {
+      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+      "link": "https://ooopsie.dev/"
     },
     {
       "title": "Vim flaw allows Linux, macOS command execution when opening files",
@@ -35,7 +35,7 @@
   ],
   "weather": {
     "place": "Edmonton, AB",
-    "now_c": -8.0,
+    "now_c": -9.0,
     "label": "Clear ",
     "wind_kmh": 8.0,
     "days": [
@@ -48,13 +48,13 @@
       {
         "date": "2027-01-02",
         "label": "Overcast ",
-        "high": -7.0,
+        "high": -8.0,
         "low": -13.0
       },
       {
         "date": "2027-01-03",
-        "label": "Light freezing rain",
-        "high": -5.0,
+        "label": "Overcast ",
+        "high": -6.0,
         "low": -8.0
       }
     ],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T03:13:40.845174+00:00"
+  "timestamp": "2027-01-02T03:27:42.554900+00:00"
 }
