@@ -21,16 +21,16 @@
       "link": "https://font.subf.dev/?v=8"
     },
     {
-      "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
-      "link": "https://doi.org/10.1001/jamanetworkopen.2026.50838"
-    },
-    {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014"
     },
     {
       "title": "StarCraft Ghost Full Game Restored (Mostly)",
       "link": "https://ghost.hack.build"
+    },
+    {
+      "title": "I don't get the 'Weight-Space Programming' hype",
+      "link": "https://char.lt/blog/2027/01/on-weight-space-programming/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T14:37:52.798457+00:00"
+  "timestamp": "2027-01-02T14:47:43.854122+00:00"
 }
