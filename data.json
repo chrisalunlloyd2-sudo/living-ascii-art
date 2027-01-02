@@ -21,12 +21,12 @@
       "link": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
-      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf"
-    },
-    {
       "title": "3D printing: How we print our own server parts",
       "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
+    },
+    {
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf"
     },
     {
       "title": "Vim flaw allows Linux, macOS command execution when opening files",
@@ -249,7 +249,7 @@
     "view": "swarm.html",
     "data": "swarm_state.json",
     "schema": 1,
-    "status": "stale",
+    "status": "live",
     "counts": {
       "vital_up": 7,
       "vital_total": 7,
@@ -262,7 +262,7 @@
   "tagline": "",
   "metrics": {
     "cards_count": 0,
-    "swarm_status": "stale"
+    "swarm_status": "live"
   },
   "seo": {},
   "workflow_cards": [],
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T06:55:53.954142+00:00"
+  "timestamp": "2027-01-02T07:11:38.381100+00:00"
 }
