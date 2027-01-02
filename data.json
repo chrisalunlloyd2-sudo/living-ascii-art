@@ -13,10 +13,6 @@
       "link": "https://font.subf.dev/?v=8"
     },
     {
-      "title": "Universities are dead. You just haven't noticed yet",
-      "link": "https://dusted.codes/universities-are-already-dead"
-    },
-    {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014"
     },
@@ -31,6 +27,10 @@
     {
       "title": "2026 in LLMs: The year of tools in a loop",
       "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    },
+    {
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/"
     }
   ],
   "weather": {
@@ -284,5 +284,5 @@
       "boids"
     ]
   },
-  "timestamp": "2027-01-02T11:28:15.328551+00:00"
+  "timestamp": "2027-01-02T11:37:37.807349+00:00"
 }
